@@ -48,7 +48,15 @@ def info_titel(titel):
 
 
 def info_suche(suche):
-    d = get_json({"action": "query", "generator": "search", "gsrsearch": suche + " filetype:bitmap",
+    for q in (suche + " filetype:bitmap", suche, suche.split()[0]):
+        p = _suche(q)
+        if p:
+            return p
+    return None
+
+
+def _suche(q):
+    d = get_json({"action": "query", "generator": "search", "gsrsearch": q,
                   "gsrnamespace": "6", "gsrlimit": "1", "prop": "imageinfo",
                   "iiprop": "url|extmetadata|mime", "iiurlwidth": BREITE})
     pages = d.get("query", {}).get("pages", [])
@@ -59,6 +67,16 @@ def text(meta, key):
     v = (meta.get(key) or {}).get("value", "")
     v = re.sub(r"<[^>]+>", "", v)
     return html.unescape(v).strip()
+
+
+def urheber(meta, b):
+    if b.get("urheber"):
+        return b["urheber"]
+    a = text(meta, "Artist") or text(meta, "Credit")
+    a = re.sub(r",?\s*\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(:\d{2})?", "", a).strip(" ,")
+    if not a or a.lower() in ("own work", "eigenes werk", "unknown", "unbekannt", "eu", "blogspot"):
+        return "siehe Dateiseite"
+    return a
 
 
 def main():
@@ -105,7 +123,7 @@ def main():
                 "lokal": lokal,
                 "datei": p["title"].replace("File:", "", 1),
                 "seite": ii.get("descriptionurl", ""),
-                "urheber": text(meta, "Artist") or text(meta, "Credit") or "siehe Dateiseite",
+                "urheber": urheber(meta, b),
                 "lizenz": text(meta, "LicenseShortName") or "siehe Dateiseite",
                 "lizenzUrl": text(meta, "LicenseUrl"),
             }
