@@ -1008,5 +1008,85 @@ GB.credits = {
   "urheber": "Carl Weinrother",
   "lizenz": "CC BY-SA 3.0 de",
   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "ermaechtigungsgesetz": {
+  "lokal": "img/ermaechtigungsgesetz.jpg",
+  "datei": "Bundesarchiv Bild 102-09067, Berlin, Kroll-Oper.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-09067,_Berlin,_Kroll-Oper.jpg",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "buecherverbrennung": {
+  "lokal": "img/buecherverbrennung.jpg",
+  "datei": "Bundesarchiv Bild 102-14597, Berlin, Opernplatz, Bücherverbrennung.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14597,_Berlin,_Opernplatz,_B%C3%BCcherverbrennung.jpg",
+  "urheber": "Georg Pahl (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "hitlerjugend": {
+  "lokal": "img/hitlerjugend.jpg",
+  "datei": "HJ Uniform.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:HJ_Uniform.jpg",
+  "urheber": "WerWil",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "volksempfaenger": {
+  "lokal": "img/volksempfaenger.jpg",
+  "datei": "Volksempfänger VE 301 Dyn, NG-2009-110.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Volksempf%C3%A4nger_VE_301_Dyn,_NG-2009-110.jpg",
+  "urheber": "Rijksmuseum Amsterdam",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "boykott_1933": {
+  "lokal": "img/boykott_1933.jpg",
+  "datei": "Bundesarchiv Bild 102-14468, Berlin, NS-Boykott gegen jüdische Geschäfte.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468,_Berlin,_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg",
+  "urheber": "Georg Pahl (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "polen_1939": {
+  "lokal": "img/polen_1939.jpg",
+  "datei": "Bundesarchiv Bild 183-E10457, Polen, Schlagbaum, deutsche Soldaten.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E10457,_Polen,_Schlagbaum,_deutsche_Soldaten.jpg",
+  "urheber": "Hans Sönnke (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "auschwitz_tor": {
+  "lokal": "img/auschwitz_tor.jpg",
+  "datei": "Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1b.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1b.jpg",
+  "urheber": "Bernhard Walter oder Ernst Hofmann (SS), Auschwitz-Album, Yad Vashem",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "grafeneck": {
+  "lokal": "img/grafeneck.jpg",
+  "datei": "Gedenkstätte Grafeneck - LABW - Staatsarchiv Ludwigsburg )PL 723 DK 12-62).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Grafeneck_-_LABW_-_Staatsarchiv_Ludwigsburg_)PL_723_DK_12-62).jpg",
+  "urheber": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg (PL 723 DK 12-62)",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "elser": {
+  "lokal": "img/elser.jpg",
+  "datei": "Georg Elser.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Georg_Elser.jpg",
+  "urheber": "Deutsche Post (Briefmarke 2003)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kapitulation": {
+  "lokal": "img/kapitulation.jpg",
+  "datei": "Field Marshal Keitel signs German surrender terms in Berlin 8 May 1945 - Restoration.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Field_Marshal_Keitel_signs_German_surrender_terms_in_Berlin_8_May_1945_-_Restoration.jpg",
+  "urheber": "Fotograf unbekannt, restauriert von Adam Cuerden",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
  }
 };

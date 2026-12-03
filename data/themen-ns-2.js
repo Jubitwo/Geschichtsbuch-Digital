@@ -6,7 +6,7 @@ var PW = function(w){ return {titel:'Planet Wissen', url:'https://www.planet-wis
 GB.themen['ns-krieg'] = {
   mira:'Am 1. September 1939 überfällt die deutsche Wehrmacht Polen. Fast sechs Jahre später liegen Europa und große Teile Asiens in Trümmern, etwa 60 Millionen Menschen sind tot – mehr als in jedem anderen Krieg der Geschichte. Diesen Krieg hat Deutschland gewollt und begonnen.',
   miraStimmung:'ernst',
-  bilder:['polen_1939','stalingrad'],
+  bilder:['polen_1939'],
   text:[
     '## Der Weg in den Krieg',
     'Hitler hatte von Anfang an einen Krieg geplant: um „**Lebensraum im Osten**“ zu erobern und die dortige Bevölkerung zu unterwerfen. Schritt für Schritt brach er den Versailler Vertrag: Einführung der Wehrpflicht (1935), Besetzung des entmilitarisierten Rheinlands (1936), „Anschluss“ **Österreichs** (März 1938), Besetzung des **Sudetenlands** (Herbst 1938) und der restlichen **Tschechoslowakei** (März 1939). Großbritannien und Frankreich gaben lange nach (**Appeasement**-Politik), um einen Krieg zu vermeiden. Im August 1939 schloss Hitler mit Stalin einen **Nichtangriffspakt**; in einem geheimen Zusatzprotokoll teilten sie Osteuropa unter sich auf.',
@@ -42,7 +42,6 @@ GB.themen['ns-krieg'] = {
   ],
   quelle:{
     titel:'Opfer des Zweiten Weltkriegs (Schätzungen)',
-    bild:'stalingrad',
     einleitung:'Ungefähre Zahl der Toten (Soldaten und Zivilisten) in ausgewählten Ländern: Sowjetunion ca. 27 Millionen · China ca. 15–20 Millionen · Deutschland ca. 6–7 Millionen · Polen ca. 5,6–6 Millionen (darunter etwa 3 Millionen Juden) · Japan ca. 3 Millionen · Jugoslawien ca. 1 Million · Frankreich ca. 550.000 · Italien ca. 450.000 · Großbritannien ca. 450.000 · USA ca. 420.000. Insgesamt weltweit: etwa 60–65 Millionen Menschen. Die Zahlen sind Schätzungen; sie unterscheiden sich je nach Quelle.',
     fragen:['Welche Länder hatten die meisten Opfer?', 'Setze die Zahlen in Beziehung: Polen hatte vor dem Krieg etwa 35 Millionen Einwohner. Welcher Anteil starb?', 'Warum hatten die Sowjetunion und Polen so viele zivile Opfer?', 'Warum sind die Zahlen nur Schätzungen?'],
     hilfe:'Sowjetunion, China, Deutschland, Polen. Polen: etwa 6 von 35 Millionen ≈ jeder sechste Mensch (ca. 17 %). Vernichtungskrieg und Besatzungsterror, Ermordung der Juden, Hunger, Zwangsarbeit, Kämpfe im eigenen Land. Schätzungen: Unterlagen zerstört, Grenzen verschoben, Menschen verschwunden, unterschiedliche Zählweisen.'

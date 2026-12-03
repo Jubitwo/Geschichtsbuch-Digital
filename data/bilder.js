@@ -804,92 +804,71 @@ GB.bilder =
  "ermaechtigungsgesetz": {
   "datei": "Bundesarchiv Bild 102-14439, Berlin, Reichstagssitzung, Rede Adolf Hitler.jpg",
   "suche": "Krolloper 23. März 1933 Reichstagssitzung Ermächtigungsgesetz",
-  "alt": "Schwarz-Weiß-Foto eines Sitzungssaals mit Hakenkreuzfahne",
-  "titel": "**Reichstagssitzung in der Krolloper** am 23. März 1933, bei der das Ermächtigungsgesetz beschlossen wurde. Bundesarchiv."
+  "alt": "Schwarz-Weiß-Foto eines großen klassizistischen Gebäudes mit Bäumen",
+  "titel": "**Die Krolloper in Berlin.** Nach dem Reichstagsbrand tagte der Reichstag hier; am 23. März 1933 wurde in diesem Gebäude das Ermächtigungsgesetz beschlossen. Bundesarchiv.",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)"
  },
  "buecherverbrennung": {
   "datei": "Bundesarchiv Bild 102-14597, Berlin, Opernplatz, Bücherverbrennung.jpg",
   "suche": "Bücherverbrennung 10. Mai 1933 Opernplatz Berlin",
   "alt": "Schwarz-Weiß-Foto: Menschen stehen um ein großes Feuer",
-  "titel": "**Bücherverbrennung** auf dem Berliner Opernplatz am 10. Mai 1933. Bundesarchiv."
+  "titel": "**Bücherverbrennung** auf dem Berliner Opernplatz am 10. Mai 1933. Bundesarchiv.",
+  "urheber": "Georg Pahl (Bundesarchiv)"
  },
  "hitlerjugend": {
   "datei": "Bundesarchiv Bild 133-075, Hitlerjugend.jpg",
   "suche": "Hitlerjugend Marsch Fahnen Bundesarchiv",
-  "alt": "Schwarz-Weiß-Foto marschierender Jugendlicher in Uniform",
-  "titel": "**Marschierende Hitlerjugend** in den 1930er-Jahren. Bundesarchiv."
+  "alt": "Braunes Uniformhemd mit Halstuch und Armbinde an einer Puppe in einer Vitrine",
+  "titel": "**Uniform der Hitlerjugend** – Ausstellungsstück in einem Museum."
  },
  "volksempfaenger": {
   "datei": "Volksempfänger VE 301 W.jpg",
   "suche": "Volksempfänger VE 301 Radio",
   "alt": "Altes schwarzes Radiogerät aus Bakelit",
-  "titel": "**Volksempfänger VE 301** – das billige Radio für die NS-Propaganda (Museumsstück)."
+  "titel": "**Volksempfänger VE 301** – das billige Radio für die NS-Propaganda (Museumsstück).",
+  "urheber": "Rijksmuseum Amsterdam"
  },
  "boykott_1933": {
   "datei": "Bundesarchiv Bild 102-14468, Berlin, NS-Boykott gegen jüdische Geschäfte.jpg",
   "suche": "Boykott jüdischer Geschäfte 1. April 1933 SA Schild",
   "alt": "Schwarz-Weiß-Foto: SA-Männer mit Schildern vor einem Geschäft",
-  "titel": "**SA-Männer vor einem jüdischen Geschäft** beim Boykott am 1. April 1933 in Berlin. Bundesarchiv."
- },
- "synagoge_1938": {
-  "datei": "Siegen Synagoge 1938.jpg",
-  "suche": "brennende Synagoge November 1938 Foto",
-  "alt": "Schwarz-Weiß-Foto einer brennenden Synagoge",
-  "titel": "**Brennende Synagoge** während der Novemberpogrome 1938."
+  "titel": "**SA-Männer vor einem jüdischen Geschäft** beim Boykott am 1. April 1933 in Berlin. Bundesarchiv.",
+  "urheber": "Georg Pahl (Bundesarchiv)"
  },
  "polen_1939": {
   "datei": "Bundesarchiv Bild 183-51909-0003, Polen, Schlagbaum, Grenzübergang.jpg",
   "suche": "1. September 1939 Wehrmacht Schlagbaum Polen",
-  "alt": "Schwarz-Weiß-Foto: Soldaten reißen einen Grenzbalken nieder",
-  "titel": "**Deutsche Soldaten entfernen einen polnischen Grenzschlagbaum** (Propagandafoto, September 1939). Bundesarchiv."
- },
- "stalingrad": {
-  "datei": "Bundesarchiv Bild 183-E0406-0022-011, Russland, Kesselschlacht Stalingrad.jpg",
-  "suche": "Stalingrad 1943 Ruinen Soldaten",
-  "alt": "Schwarz-Weiß-Foto zerstörter Häuser in Stalingrad",
-  "titel": "**Stalingrad 1942/43** – Ruinen der umkämpften Stadt. Bundesarchiv."
+  "alt": "Schwarz-Weiß-Foto: Reiter in Uniform passieren einen geöffneten Grenzschlagbaum",
+  "titel": "**Deutsche Soldaten überschreiten am 1. September 1939 die polnische Grenze.** Foto einer Propagandakompanie, Bundesarchiv.",
+  "urheber": "Hans Sönnke (Bundesarchiv)"
  },
  "auschwitz_tor": {
   "datei": "Auschwitz-Birkenau main track.JPG",
   "suche": "Auschwitz Birkenau Torhaus Gleis",
-  "alt": "Langes Backsteingebäude mit Torbogen, auf das Bahngleise zuführen",
-  "titel": "**Das Torhaus von Auschwitz-Birkenau** (heutiges Foto). Durch dieses Tor fuhren die Deportationszüge."
+  "alt": "Schwarz-Weiß-Foto: Viele Menschen stehen neben einem Güterzug, im Hintergrund ein Torgebäude",
+  "titel": "**Ankunft eines Deportationszugs mit Jüdinnen und Juden aus Ungarn** an der Rampe von Auschwitz-Birkenau, Mai 1944; im Hintergrund das Torhaus. Das Foto stammt aus dem „Auschwitz-Album“, das SS-Männer anlegten. Die Überlebende Lili Jacob fand es nach ihrer Befreiung; heute liegt es in Yad Vashem.",
+  "urheber": "Bernhard Walter oder Ernst Hofmann (SS), Auschwitz-Album, Yad Vashem"
  },
  "grafeneck": {
   "datei": "Gedenkstätte Grafeneck.jpg",
   "suche": "Gedenkstätte Grafeneck Gomadingen",
-  "alt": "Gedenkstätte mit Steintafeln und Bäumen",
-  "titel": "**Gedenkstätte Grafeneck** bei Gomadingen auf der Schwäbischen Alb."
+  "alt": "Schloss auf einer Anhöhe über einer Wiese, umgeben von Bäumen",
+  "titel": "**Schloss Grafeneck** bei Gomadingen. Hier war 1940 die erste Tötungsanstalt der „Euthanasie“-Morde eingerichtet; heute ist hier eine Gedenkstätte. Staatsarchiv Ludwigsburg.",
+  "urheber": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg (PL 723 DK 12-62)"
  },
  "elser": {
   "datei": "Georg Elser.jpg",
   "suche": "Georg Elser Foto",
-  "alt": "Schwarz-Weiß-Porträt eines jungen Mannes",
-  "titel": "**Georg Elser** (1903–1945) aus Königsbronn."
- },
- "stauffenberg": {
-  "datei": "Claus von Stauffenberg (1907-1944).jpg",
-  "suche": "Claus Schenk Graf von Stauffenberg Porträt",
-  "alt": "Schwarz-Weiß-Porträt eines Offiziers",
-  "titel": "**Claus Schenk Graf von Stauffenberg** (1907–1944)."
- },
- "scholl_denkmal": {
-  "datei": "Denkmal Weiße Rose München.jpg",
-  "suche": "Weiße Rose Denkmal Geschwister-Scholl-Platz Flugblätter Boden",
-  "alt": "In den Boden eingelassene Nachbildungen von Flugblättern",
-  "titel": "**Denkmal für die Weiße Rose** vor der Ludwig-Maximilians-Universität München: Flugblätter, in das Pflaster eingelassen."
+  "alt": "Schwarz-Weiß-Porträt eines jungen Mannes mit dunklem Haar",
+  "titel": "**Georg Elser** (1903–1945) aus Königsbronn – Porträt auf einer Briefmarke der Deutschen Post (2003).",
+  "urheber": "Deutsche Post (Briefmarke 2003)"
  },
  "kapitulation": {
   "datei": "Bundesarchiv Bild 183-R77799, Berlin-Karlshorst, Kapitulation, Keitel.jpg",
   "suche": "Keitel Unterzeichnung Kapitulation Karlshorst 1945",
-  "alt": "Schwarz-Weiß-Foto: Ein Offizier unterzeichnet ein Dokument an einem Tisch",
-  "titel": "**Unterzeichnung der bedingungslosen Kapitulation** in Berlin-Karlshorst, Nacht zum 9. Mai 1945. Bundesarchiv."
- },
- "stuttgart_1945": {
-  "datei": "Stuttgart 1945.jpg",
-  "suche": "Stuttgart 1945 zerstörte Innenstadt Luftaufnahme",
-  "alt": "Schwarz-Weiß-Foto einer zerstörten Stadt",
-  "titel": "**Die zerstörte Stuttgarter Innenstadt** 1945."
+  "alt": "Schwarz-Weiß-Foto: Ein Offizier unterschreibt an einem Tisch ein Dokument",
+  "titel": "**Generalfeldmarschall Keitel unterzeichnet die bedingungslose Kapitulation** in Berlin-Karlshorst (Nacht zum 9. Mai 1945).",
+  "urheber": "Fotograf unbekannt, restauriert von Adam Cuerden"
  }
 }
 ;

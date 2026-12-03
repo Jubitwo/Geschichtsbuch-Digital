@@ -195,7 +195,7 @@ GB.themen['ns-alltag'] = {
 GB.themen['ns-verfolgung'] = {
   mira:'1933 lebten in Deutschland etwa eine halbe Million Juden. Sie waren Ärztinnen, Viehhändler, Lehrer, Fußballer, Nachbarn. Schritt für Schritt nahm man ihnen ihre Rechte, ihre Arbeit, ihren Besitz. In der Nacht zum 10. November 1938 brannten überall in Deutschland Synagogen – auch in Laupheim, Buttenhausen und vielen anderen Orten bei uns.',
   miraStimmung:'ernst',
-  bilder:['boykott_1933','synagoge_1938'],
+  bilder:['boykott_1933'],
   text:[
     '## Antisemitismus als Programm',
     'Judenhass (**Antisemitismus**) war der Kern der NS-Ideologie. Die Nationalsozialisten behaupteten, Juden seien eine eigene „**Rasse**“, die die „arische Rasse“ bedrohe. Diese Behauptung war **erfunden** und wissenschaftlich falsch. Von Anfang an wurden Juden ausgegrenzt: Am **1. April 1933** riefen die Nationalsozialisten zum **Boykott** jüdischer Geschäfte, Arztpraxen und Kanzleien auf; SA-Männer standen davor. Ab April 1933 wurden jüdische **Beamte** entlassen, bald auch Juden in vielen anderen Berufen.',
@@ -230,7 +230,6 @@ GB.themen['ns-verfolgung'] = {
   ],
   quelle:{
     titel:'Gesetze gegen Juden – Schritt für Schritt',
-    bild:'synagoge_1938',
     einleitung:'Eine Auswahl aus über 2.000 Gesetzen und Verordnungen gegen Juden 1933–1945: April 1933: Entlassung jüdischer Beamter · September 1935: Verlust der vollen Bürgerrechte, Eheverbot (Nürnberger Gesetze) · Oktober 1938: Reisepässe von Juden werden mit „J“ gestempelt · November 1938: Ausschluss jüdischer Kinder von öffentlichen Schulen, Verbot von Kino-, Theater- und Konzertbesuch · Dezember 1938: Entzug der Führerscheine · September 1939: Ausgangssperre ab 20 Uhr, Abgabe der Radios · 1940: Juden dürfen kein Telefon mehr besitzen · September 1941: Pflicht, den „Judenstern“ zu tragen · Oktober 1941: Verbot der Auswanderung · 1942: Verbot, Haustiere zu halten.',
     fragen:['Ordne die Maßnahmen: Welche betreffen Beruf, welche Alltag, welche die Freiheit?', 'Welche Absicht steckte hinter dieser Schritt-für-Schritt-Politik?', 'Warum ist das Verbot der Auswanderung im Oktober 1941 besonders bedeutsam?', 'Wie haben nichtjüdische Nachbarn reagiert? Was hätten sie tun können?'],
     hilfe:'Beruf: Beamte, Berufsverbote; Alltag: Schule, Kino, Radio, Telefon, Haustiere, Führerschein; Freiheit/Rechte: Bürgerrechte, Pass, Ausgangssperre, Stern, Auswanderung. Absicht: völlige Ausgrenzung, Isolation, Demütigung, Beraubung; Gewöhnung der Bevölkerung an die Entrechtung. Ab Oktober 1941 gab es kein Entkommen mehr – gleichzeitig begannen die Deportationen in den Tod. Nachbarn: viele sahen weg, manche profitierten, wenige halfen (Lebensmittel, Verstecke, Warnungen).'

@@ -5,7 +5,7 @@ var PW = function(w){ return {titel:'Planet Wissen', url:'https://www.planet-wis
 
 GB.themen['ns-widerstand'] = {
   mira:'Ein Schreiner aus Königsbronn auf der Ostalb baut ganz allein eine Bombe, um Hitler zu töten. Geschwister, die in Ulm aufgewachsen sind, verteilen in München Flugblätter. Ein Offizier, der als Kind in Lautlingen bei Albstadt gespielt hat, trägt eine Aktentasche mit Sprengstoff ins Führerhauptquartier. Widerstand gegen Hitler – viele dieser Menschen kamen aus unserer Region.',
-  bilder:['elser','stauffenberg'],
+  bilder:['elser'],
   text:[
     '## Was heißt Widerstand?',
     'In einer Diktatur ist schon ein kritischer Witz gefährlich. Widerstand hatte viele Formen: Flugblätter verteilen, Verfolgten helfen, Juden verstecken, sich dem Hitlergruß verweigern, ausländische Sender hören, Gottesdienste mit klaren Worten halten – bis zum Versuch, Hitler zu töten. Nur sehr wenige Deutsche leisteten Widerstand; sie riskierten Haft, Folter und Tod. Viele wurden ermordet. Ihre Zahl war klein, aber sie zeigt: Es war möglich, nicht mitzumachen.',
@@ -39,9 +39,8 @@ GB.themen['ns-widerstand'] = {
   ],
   quelle:{
     titel:'Aus dem sechsten Flugblatt der Weißen Rose',
-    bild:'scholl_denkmal',
     text:'Kommilitoninnen! Kommilitonen! Erschüttert steht unser Volk vor dem Untergang der Männer von Stalingrad. Dreihundertdreißigtausend deutsche Männer hat die geniale Strategie des Weltkriegsgefreiten sinn- und verantwortungslos in Tod und Verderben gehetzt. Führer, wir danken Dir! … Der Tag der Abrechnung ist gekommen, der Abrechnung unserer deutschen Jugend mit der verabscheuungswürdigsten Tyrannis, die unser Volk je erduldet hat.',
-    herkunft:'Flugblatt VI der Weißen Rose, verfasst von Kurt Huber, München, Februar 1943; gekürzt. Gemeinfrei. Das Bild zeigt das Denkmal für die Weiße Rose vor der Münchner Universität.',
+    herkunft:'Flugblatt VI der Weißen Rose, verfasst von Kurt Huber, München, Februar 1943; gekürzt. Gemeinfrei.',
     fragen:['An wen richtet sich das Flugblatt?', 'Welches Ereignis nimmt es zum Anlass?', 'Wie wird Hitler bezeichnet? Welche Wirkung hat das?', 'Warum war das Verteilen dieses Flugblatts lebensgefährlich?'],
     hilfe:'An Studentinnen und Studenten („Kommilitonen“). Anlass: Niederlage von Stalingrad, Hunderttausende tote oder gefangene Soldaten. Hitler als „Weltkriegsgefreiter“ – Spott über den angeblich genialen Feldherrn; „Führer, wir danken Dir!“ ist bitterer Hohn auf die Propaganda. Lebensgefährlich: Kritik am „Führer“ und Aufruf zum Widerstand galten als Hochverrat, Strafe: Tod.'
   },
@@ -98,7 +97,7 @@ GB.themen['ns-widerstand'] = {
 
 GB.themen['ns-ende'] = {
   mira:'April 1945: Französische Panzer rollen durch Sigmaringen. Im Schloss hatte sich bis vor wenigen Tagen die französische Kollaborationsregierung versteckt. Für die einen ist das Kriegsende Niederlage und Verlust, für die Überlebenden der Lager und die Zwangsarbeiter Befreiung. Der 8. Mai 1945 – ein Tag mit vielen Gesichtern.',
-  bilder:['kapitulation','stuttgart_1945'],
+  bilder:['kapitulation'],
   text:[
     '## Das Ende in Trümmern',
     'Im Frühjahr 1945 rückten die Alliierten von allen Seiten vor. Hitler befahl, nichts dem Feind zu überlassen, und ließ noch Jugendliche und alte Männer im „**Volkssturm**“ kämpfen. Viele Städte waren zerstört; Millionen Menschen waren obdachlos. Noch in den letzten Tagen wurden Menschen, die weiße Fahnen hissten oder kampflos übergeben wollten, von SS oder fanatischen Nationalsozialisten getötet. Am **30. April** nahm sich Hitler im Bunker in Berlin das Leben. Am **8. Mai 1945** trat die **bedingungslose Kapitulation** der Wehrmacht in Kraft. Der Krieg in Europa war vorbei.',
@@ -135,7 +134,6 @@ GB.themen['ns-ende'] = {
   ],
   quelle:{
     titel:'Richard von Weizsäcker zum 8. Mai (1985)',
-    bild:'stuttgart_1945',
     einleitung:'Am 8. Mai 1985, vierzig Jahre nach Kriegsende, sprach Bundespräsident Richard von Weizsäcker im Bundestag. Kernsatz seiner Rede:',
     text:'Der 8. Mai war ein Tag der Befreiung. Er hat uns alle befreit von dem menschenverachtenden System der nationalsozialistischen Gewaltherrschaft.',
     herkunft:'Richard von Weizsäcker, Rede im Deutschen Bundestag, Bonn, 8. Mai 1985 (kurzer Auszug).',
