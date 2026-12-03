@@ -904,5 +904,13 @@ GB.credits = {
   "urheber": "ArdadN",
   "lizenz": "Public domain",
   "lizenzUrl": ""
+ },
+ "karte_suedwesten_1875": {
+  "lokal": "img/karte_suedwesten_1875.jpg",
+  "datei": "Wandkarte von Süd-West-Deutschland.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Wandkarte_von_S%C3%BCd-West-Deutschland.jpg",
+  "urheber": "Heinrich Moehl (Verlag J. J. Tascher, Kaiserslautern)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
  }
 };

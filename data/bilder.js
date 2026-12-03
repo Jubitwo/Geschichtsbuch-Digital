@@ -718,7 +718,8 @@ GB.bilder =
   "datei": "Wandkarte von Süd-West-Deutschland.jpg",
   "suche": "Wandkarte von Süd-West-Deutschland Moehl",
   "alt": "Alte Wandkarte von Südwestdeutschland mit farbig abgegrenzten Ländern",
-  "titel": "**Wandkarte von Südwestdeutschland** (Heinrich Moehl, 1875): Königreich Württemberg, Großherzogtum Baden, Hohenzollern (preußisch), Bayern und Elsass-Lothringen."
+  "titel": "**Wandkarte von Südwestdeutschland** (Heinrich Moehl, 1875): Königreich Württemberg, Großherzogtum Baden, Hohenzollern (preußisch), Bayern und Elsass-Lothringen.",
+  "urheber": "Heinrich Moehl (Verlag J. J. Tascher, Kaiserslautern)"
  }
 }
 ;
