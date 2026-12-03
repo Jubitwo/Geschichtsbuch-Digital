@@ -184,5 +184,125 @@ GB.credits = {
   "urheber": "Arnold-Moßell",
   "lizenz": "CC BY-SA 4.0",
   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nil_satellit": {
+  "lokal": "img/nil_satellit.jpg",
+  "datei": "Nile River and delta from orbit.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg",
+  "urheber": "Jacques Descloitres, MODIS Rapid Response Team, NASA/sh",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "schaduf": {
+  "lokal": "img/schaduf.jpg",
+  "datei": "Shaduf.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Shaduf.jpg",
+  "urheber": "A. S. Forrest",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "hammurapi": {
+  "lokal": "img/hammurapi.jpg",
+  "datei": "P1050763 Louvre code Hammurabi face rwk.JPG",
+  "seite": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+  "urheber": "Mbzt",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "keilschrift": {
+  "lokal": "img/keilschrift.jpg",
+  "datei": "Cuneiform tablet- fragment of barley rations list, Ebabbar archive MET vs86 11 438.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_fragment_of_barley_rations_list,_Ebabbar_archive_MET_vs86_11_438.jpg",
+  "urheber": "Metropolitan Museum of Art, New York (CC0)",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "zikkurat": {
+  "lokal": "img/zikkurat.jpg",
+  "datei": "Ancient ziggurat at Ali Air Base Iraq 2005.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg",
+  "urheber": "Hardnfast",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "pyramiden": {
+  "lokal": "img/pyramiden.jpg",
+  "datei": "All Gizah Pyramids.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "urheber": "Ricardo Liberato",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "sphinx": {
+  "lokal": "img/sphinx.jpg",
+  "datei": "Great Sphinx of Giza - 20080716a.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_-_20080716a.jpg",
+  "urheber": "Barcex",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "totengericht": {
+  "lokal": "img/totengericht.jpg",
+  "datei": "The judgement of the dead in the presence of Osiris.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris.jpg",
+  "urheber": "unbekannter ägyptischer Maler (Foto gemeinfrei)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kanopen": {
+  "lokal": "img/kanopen.jpg",
+  "datei": "Canopic jars.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Canopic_jars.jpg",
+  "urheber": "Yair-haklai",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "rosetta": {
+  "lokal": "img/rosetta.jpg",
+  "datei": "Rosetta Stone.JPG",
+  "seite": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+  "urheber": "Hans Hillewaert",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hieroglyphen": {
+  "lokal": "img/hieroglyphen.jpg",
+  "datei": "Hieroglyphs from the tomb of Seti I.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Hieroglyphs_from_the_tomb_of_Seti_I.jpg",
+  "urheber": "unbekannter ägyptischer Künstler",
+  "lizenz": "Copyrighted free use",
+  "lizenzUrl": ""
+ },
+ "mohenjodaro": {
+  "lokal": "img/mohenjodaro.jpg",
+  "datei": "Mohenjo-daro.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg",
+  "urheber": "Saqib Qayyum",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "orakelknochen": {
+  "lokal": "img/orakelknochen.jpg",
+  "datei": "Shang dynasty inscribed scapula.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Shang_dynasty_inscribed_scapula.jpg",
+  "urheber": "BabelStone",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "qumran": {
+  "lokal": "img/qumran.jpg",
+  "datei": "Great Isaiah Scroll.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+  "urheber": "Foto: Ardon Bar Hama",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "tel_dan": {
+  "lokal": "img/tel_dan.jpg",
+  "datei": "JRSLM 300116 Tel Dan Stele 01.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:JRSLM_300116_Tel_Dan_Stele_01.jpg",
+  "urheber": "Oren Rozen",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };

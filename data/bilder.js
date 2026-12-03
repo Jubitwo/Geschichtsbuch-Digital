@@ -168,13 +168,15 @@ GB.bilder =
   "datei": "Cuneiform tablet- account of barley rations issued monthly to adults and children MET DT847.jpg",
   "suche": "cuneiform tablet barley rations",
   "alt": "Tontafel mit Keilschriftzeichen",
-  "titel": "**Tontafel mit Keilschrift**: eine Liste über die Ausgabe von Gerste – Verwaltung war der Anfang der Schrift."
+  "titel": "**Tontafel mit Keilschrift** (Babylonien, 6. Jh. v. Chr.): Bruchstück einer Liste über ausgegebene Gerste – Verwaltung war der Anfang der Schrift.",
+  "urheber": "Metropolitan Museum of Art, New York (CC0)"
  },
  "zikkurat": {
   "datei": "Ancient ziggurat at Ali Air Base Iraq 2005.jpg",
   "suche": "Ziggurat of Ur",
   "alt": "Gestufter Tempelturm aus Lehmziegeln",
-  "titel": "**Zikkurat von Ur** (um 2100 v. Chr., Unterbau teilweise rekonstruiert), im heutigen Irak."
+  "titel": "**Zikkurat von Ur** (um 2100 v. Chr., Unterbau teilweise rekonstruiert), im heutigen Irak.",
+  "urheber": "Hardnfast"
  },
  "pyramiden": {
   "datei": "All Gizah Pyramids.jpg",
@@ -186,13 +188,15 @@ GB.bilder =
   "datei": "Great Sphinx of Giza - 20080716a.jpg",
   "suche": "Great Sphinx of Giza",
   "alt": "Große Sphinx mit Löwenkörper und Menschenkopf",
-  "titel": "**Die Große Sphinx von Gizeh**: ein Löwe mit dem Kopf eines Pharao."
+  "titel": "**Die Große Sphinx von Gizeh**: ein Löwe mit dem Kopf eines Pharao.",
+  "urheber": "Barcex"
  },
  "totengericht": {
   "datei": "The judgement of the dead in the presence of Osiris.jpg",
   "suche": "Hunefer Book of the Dead weighing of the heart",
   "alt": "Ägyptische Malerei: Herz wird auf einer Waage gegen eine Feder gewogen",
-  "titel": "**Das Totengericht** aus dem Totenbuch des Hunefer (um 1300 v. Chr.), British Museum."
+  "titel": "**Das Totengericht** aus dem Totenbuch des Hunefer (um 1300 v. Chr.), British Museum.",
+  "urheber": "unbekannter ägyptischer Maler (Foto gemeinfrei)"
  },
  "kanopen": {
   "datei": "Canopic jars.jpg",
@@ -210,13 +214,14 @@ GB.bilder =
   "datei": "Hieroglyphs from the tomb of Seti I.jpg",
   "suche": "Egyptian hieroglyphs painted relief",
   "alt": "Farbige ägyptische Hieroglyphen",
-  "titel": "**Hieroglyphen** in einem ägyptischen Grab."
+  "titel": "**Hieroglyphen** in einem ägyptischen Grab.",
+  "urheber": "unbekannter ägyptischer Künstler"
  },
  "mohenjodaro": {
   "datei": "Mohenjo-daro.jpg",
   "suche": "Mohenjo-daro ruins",
   "alt": "Ruinen aus gebrannten Ziegeln mit geraden Mauern",
-  "titel": "**Mohenjo-daro** (Pakistan): Mauern aus genormten Ziegeln, um 2500 v. Chr."
+  "titel": "**Mohenjo-daro** (Pakistan): das „Große Bad“ und Mauern aus genormten Ziegeln, um 2500 v. Chr."
  },
  "orakelknochen": {
   "datei": "Shang dynasty inscribed scapula.jpg",
@@ -228,7 +233,8 @@ GB.bilder =
   "datei": "Great Isaiah Scroll.jpg",
   "suche": "Great Isaiah Scroll Dead Sea Scrolls",
   "alt": "Aufgerollte alte Schriftrolle mit hebräischer Schrift",
-  "titel": "**Die große Jesaja-Rolle** aus Qumran, über 2000 Jahre alt (Israel-Museum Jerusalem)."
+  "titel": "**Die große Jesaja-Rolle** aus Qumran, über 2000 Jahre alt (Israel-Museum Jerusalem).",
+  "urheber": "Foto: Ardon Bar Hama"
  },
  "tel_dan": {
   "datei": "JRSLM 300117 Tel Dan Stele 01.jpg",
