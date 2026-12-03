@@ -228,11 +228,12 @@ GB.epochen = [
   ]
 },
 {
-  id:'geteilt', titel:'Geteilte Welt: Kalter Krieg und zwei deutsche Staaten', farbe:'#4f6f8f', von:1945, bis:1990,
+  id:'geteilt', datei:['themen-gt.js','themen-gt-2.js','themen-gt-3.js','themen-gt-4.js'], titel:'Geteilte Welt: Kalter Krieg und zwei deutsche Staaten', farbe:'#4f6f8f', von:1945, bis:1990,
   zeitText:'1945 – 1990',
   kurz:'Ost gegen West: Deutschland wird geteilt, Baden-Württemberg gegründet, eine Mauer gebaut – und schließlich friedlich eingerissen.',
   beginn:'Die Siegermächte teilen Deutschland in **Besatzungszonen**; aus Verbündeten werden Gegner im **Kalten Krieg**.',
   ende:'Friedliche Revolution in der DDR, **Mauerfall** am 9. November 1989 und **Deutsche Einheit** am 3. Oktober 1990.',
+  mira:'Jetzt kommt Geschichte, die deine Großeltern und Eltern selbst erlebt haben. Frag sie ruhig: Wie war das mit der Mauer? Mit den ersten Gastarbeitern im Ort? Mit dem 9. November 1989? Diese Epoche zeigt zwei Wege nach 1945 – Demokratie im Westen, Diktatur im Osten – und wie sie 1990 friedlich wieder zusammenfanden. Und ganz nebenbei wird unser Bundesland gegründet.',
   abschnitte:[
     {id:'nachkrieg', titel:'Neuanfang', zeitText:'1945 – 1955', themen:[
       T('gt-besatzung',1945,'1945 – 1949','Deutschland unter den Besatzungsmächten','Potsdamer Konferenz, Entnazifizierung, Trümmerfrauen.'),
