@@ -727,95 +727,79 @@ GB.bilder =
   "alt": "Gezeichnete Szene: Schüsse auf ein Paar in einem offenen Auto",
   "titel": "**Das Attentat von Sarajevo** am 28. Juni 1914 – Titelbild der italienischen Zeitschrift „La Domenica del Corriere“ (Achille Beltrame)."
  },
- "kriegsbeginn_1914": {
-  "datei": "Bundesarchiv Bild 183-25684-0003, Berlin, Kriegsbegeisterung.jpg",
-  "suche": "Berlin August 1914 Kriegsbegeisterung Menschenmenge",
-  "alt": "Schwarz-Weiß-Foto einer großen Menschenmenge mit Hüten",
-  "titel": "**Menschenmenge in Berlin bei Kriegsbeginn** im August 1914. Bundesarchiv."
- },
  "verdun": {
   "datei": "French soldiers in a trench Verdun 1916.jpg",
   "suche": "Verdun 1916 soldiers trench photograph",
-  "alt": "Schwarz-Weiß-Foto von Soldaten in einem Schützengraben",
-  "titel": "**Soldaten im Schützengraben bei Verdun** 1916."
+  "alt": "Schwarz-Weiß-Foto: dichter Rauch und Flammen über einem Schützengraben",
+  "titel": "**Französische Soldaten bei einem Gas- und Flammenangriff** auf deutsche Gräben in Flandern (Erster Weltkrieg). US National Archives.",
+  "urheber": "unbekannter Fotograf (US National Archives)"
  },
  "gasmasken": {
   "datei": "German soldiers in gas masks 1916.jpg",
   "suche": "German soldiers gas masks World War I photograph",
-  "alt": "Schwarz-Weiß-Foto von Soldaten mit Gasmasken",
-  "titel": "**Soldaten mit Gasmasken** im Ersten Weltkrieg."
+  "alt": "Altes Foto: Soldaten mit Gasmasken an einer Kanone",
+  "titel": "**Deutsche Soldaten mit Gasmasken** laden ein Geschütz (Erster Weltkrieg). Library of Congress.",
+  "urheber": "unbekannter Fotograf (Library of Congress)"
  },
  "lenin": {
   "datei": "Lenin-Sverdlov-Square-1920.jpg",
   "suche": "Lenin speech Sverdlov Square 5 May 1920",
   "alt": "Foto: Ein Mann spricht von einer Holztribüne zu einer Menge",
-  "titel": "**Lenin spricht in Moskau** (5. Mai 1920) – Foto von Grigori Goldstein."
+  "titel": "**Lenin spricht in Moskau** am 5. Mai 1920 – Foto von Grigori Goldstein."
  },
  "petrograd_1917": {
   "datei": "Petrograd July 1917.jpg",
   "suche": "Petrograd 1917 demonstration Nevsky Prospect",
-  "alt": "Schwarz-Weiß-Foto einer Straßenszene mit fliehenden Menschen",
-  "titel": "**Straßenszene in Petrograd** im Juli 1917: Soldaten schießen auf Demonstranten."
+  "alt": "Schwarz-Weiß-Foto: Demonstranten mit Bannern auf einer Straße",
+  "titel": "**Demonstration in Petrograd** am 18. Juni 1917. Auf den Bannern: „Frieden der ganzen Welt“, „Alle Macht dem Volk“, „Nieder mit den kapitalistischen Ministern“.",
+  "urheber": "unbekannter Fotograf"
  },
  "scheidemann": {
   "datei": "Bundesarchiv Bild 175-01448, Berlin, Reichskanzlei, Philipp Scheidemann.jpg",
   "suche": "Philipp Scheidemann 9 November 1918 Reichstag Fenster",
   "alt": "Schwarz-Weiß-Foto: Ein Mann spricht aus einem Fenster zu einer Menschenmenge",
-  "titel": "**Philipp Scheidemann ruft am 9. November 1918 die Republik aus.** Bundesarchiv."
- },
- "frauenwahlrecht": {
-  "datei": "Frauenwahlrecht Plakat 1919.jpg",
-  "suche": "Frauenwahlrecht 1919 Plakat Gleiche Rechte gleiche Pflichten",
-  "alt": "Altes Plakat, das Frauen zur Wahl aufruft",
-  "titel": "**Wahlplakat von 1919**, das Frauen zur ersten Wahl aufruft."
- },
- "versailles_1919": {
-  "datei": "William Orpen – The Signing of Peace in the Hall of Mirrors, Versailles.jpg",
-  "suche": "Orpen Signing of Peace Hall of Mirrors",
-  "alt": "Gemälde: Männer an einem langen Tisch im Spiegelsaal",
-  "titel": "**Die Unterzeichnung des Versailler Vertrags** am 28. Juni 1919 – Gemälde von William Orpen, Imperial War Museum."
+  "titel": "**Philipp Scheidemann ruft am 9. November 1918 die Republik aus.** Bundesarchiv.",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)"
  },
  "erzberger": {
   "datei": "Matthias Erzberger.jpg",
   "suche": "Matthias Erzberger Foto",
-  "alt": "Schwarz-Weiß-Porträt eines Mannes mit Brille und Schnurrbart",
-  "titel": "**Matthias Erzberger** (1875–1921) aus Buttenhausen auf der Schwäbischen Alb."
- },
- "inflation": {
-  "datei": "Bundesarchiv Bild 102-00104, Inflation, Kinder spielen mit Geldscheinen.jpg",
-  "suche": "Inflation 1923 Kinder spielen mit Geldscheinen",
-  "alt": "Schwarz-Weiß-Foto: Kinder spielen mit Bündeln von Geldscheinen",
-  "titel": "**Kinder spielen mit Geldbündeln** während der Inflation 1923. Bundesarchiv."
+  "alt": "Schwarz-Weiß-Foto zweier Männer in Mantel und Zylinder",
+  "titel": "**Matthias Erzberger** (links) aus Buttenhausen auf der Schwäbischen Alb.",
+  "urheber": "unbekannter Fotograf (Spaarnestad, Nationaal Archief)"
  },
  "hitlerputsch": {
   "datei": "Bundesarchiv Bild 119-1486, Hitler-Putsch, München, Marienplatz.jpg",
   "suche": "Hitler-Putsch 1923 München Marienplatz",
   "alt": "Schwarz-Weiß-Foto: Bewaffnete und Zuschauer auf einem Platz",
-  "titel": "**Hitlerputsch am 9. November 1923**: Putschisten auf dem Marienplatz in München. Bundesarchiv."
+  "titel": "**Hitlerputsch am 9. November 1923**: Putschisten auf dem Marienplatz in München. Bundesarchiv.",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)"
  },
  "weissenhof": {
   "datei": "Weissenhofsiedlung Stuttgart.jpg",
   "suche": "Weissenhofsiedlung Stuttgart Le Corbusier Haus",
-  "alt": "Weiße Häuser mit Flachdächern",
-  "titel": "**Weißenhofsiedlung in Stuttgart** (1927), Haus von Le Corbusier."
+  "alt": "Weißes Haus mit Flachdach auf Stützen",
+  "titel": "**Haus Le Corbusier in der Weißenhofsiedlung** in Stuttgart (1927), heute Weissenhofmuseum und UNESCO-Welterbe."
  },
  "stresemann": {
   "datei": "Bundesarchiv Bild 146-1989-040-27, Gustav Stresemann.jpg",
   "suche": "Gustav Stresemann Porträt",
   "alt": "Schwarz-Weiß-Porträt eines Mannes mit Glatze",
-  "titel": "**Gustav Stresemann** (1878–1929), Reichskanzler 1923 und Außenminister. Bundesarchiv."
+  "titel": "**Gustav Stresemann** (1878–1929), Reichskanzler 1923 und Außenminister. Bundesarchiv.",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)"
  },
  "arbeitslose": {
   "datei": "Bundesarchiv Bild 146-1972-034-01, Arbeitsloser in Berlin.jpg",
   "suche": "Arbeitsloser 1932 Schild Suche Arbeit",
-  "alt": "Schwarz-Weiß-Foto eines Mannes mit einem Schild um den Hals",
-  "titel": "**Arbeitsloser in der Weltwirtschaftskrise** mit einem Schild „Suche Arbeit“. Bundesarchiv."
+  "alt": "Schwarz-Weiß-Foto eines Mannes, der an einem Tisch Suppe isst",
+  "titel": "**Arbeitslose in einer Suppenküche** in Washington (USA) während der Weltwirtschaftskrise – die Krise erfasste die ganze Welt.",
+  "urheber": "Farm Security Administration, Fotograf unbekannt"
  },
  "wahlplakate_1932": {
   "datei": "Bundesarchiv Bild 102-03497A, Berlin, Wahlplakate.jpg",
   "suche": "Wahlplakate 1932 Reichstagswahl Berlin",
-  "alt": "Schwarz-Weiß-Foto einer Hauswand voller Wahlplakate",
-  "titel": "**Wahlplakate zur Reichstagswahl 1932** in Berlin. Bundesarchiv."
+  "alt": "Schwarz-Weiß-Foto einer Litfaßsäule mit Plakaten, davor Passanten",
+  "titel": "**Wahlplakate an einer Litfaßsäule in Berlin** (um 1930). Foto: Carl Weinrother, Bundesarchiv."
  }
 }
 ;

@@ -6,7 +6,7 @@ var PW = function(w){ return {titel:'Planet Wissen', url:'https://www.planet-wis
 GB.themen['wr-revolution'] = {
   mira:'9. November 1918, Berlin: Von einem Fenster des Reichstags ruft ein Politiker die Republik aus. Der Kaiser flieht in die Niederlande. Auch der König von Württemberg und der Großherzog von Baden danken ab. Wenige Wochen später gehen zum ersten Mal in Deutschland auch Frauen wählen. Deutschland wird eine Demokratie – mitten in Chaos und Not.',
   miraStimmung:'staunt',
-  bilder:['scheidemann','frauenwahlrecht'],
+  bilder:['scheidemann'],
   text:[
     '## Matrosen meutern',
     'Ende Oktober 1918 – der Krieg war längst verloren – wollte die Marineleitung die Flotte noch zu einer letzten Schlacht gegen die Briten auslaufen lassen. In **Kiel** und Wilhelmshaven weigerten sich die **Matrosen**. Sie wollten nicht sinnlos sterben. Ihre Meuterei weitete sich Anfang November zum Aufstand aus. In vielen Städten bildeten Arbeiter und Soldaten **Räte** und übernahmen die Macht. Die Monarchie brach in wenigen Tagen zusammen (**Novemberrevolution**).',
@@ -98,7 +98,7 @@ GB.themen['wr-revolution'] = {
 
 GB.themen['wr-versailles'] = {
   mira:'1919 bekommt Deutschland eine der modernsten Verfassungen der Welt. Im gleichen Jahr muss es einen Friedensvertrag unterschreiben, den fast alle Deutschen als „Schanddiktat“ empfinden. Beides zusammen – eine neue Demokratie und eine tiefe Kränkung – prägt die Weimarer Republik von Anfang an.',
-  bilder:['versailles_1919','erzberger'],
+  bilder:['erzberger'],
   text:[
     '## Die Weimarer Verfassung',
     'Im **August 1919** trat die neue **Verfassung** in Kraft. Deutschland wurde eine **parlamentarische Demokratie**: „Das Deutsche Reich ist eine Republik. Die Staatsgewalt geht vom Volke aus.“ Alle Männer und Frauen ab 20 Jahren wählten den **Reichstag**. Er beschloss die Gesetze; die Regierung mit dem **Reichskanzler** brauchte sein Vertrauen. Die Verfassung enthielt umfangreiche **Grundrechte** – etwa Gleichheit vor dem Gesetz, Meinungs- und Religionsfreiheit – und gleiche Rechte für Männer und Frauen.',
@@ -133,9 +133,8 @@ GB.themen['wr-versailles'] = {
   ],
   quelle:{
     titel:'Aus der Weimarer Reichsverfassung (1919)',
-    bild:'versailles_1919',
     text:'Art. 1: Das Deutsche Reich ist eine Republik. Die Staatsgewalt geht vom Volke aus. … Art. 22: Die Abgeordneten werden in allgemeiner, gleicher, unmittelbarer und geheimer Wahl von den über zwanzig Jahre alten Männern und Frauen … gewählt. … Art. 48: Der Reichspräsident kann, wenn im Deutschen Reiche die öffentliche Sicherheit und Ordnung erheblich gestört oder gefährdet wird, die zur Wiederherstellung … nötigen Maßnahmen treffen … Zu diesem Zwecke darf er vorübergehend die … Grundrechte ganz oder zum Teil außer Kraft setzen. … Art. 109: Alle Deutschen sind vor dem Gesetze gleich. Männer und Frauen haben grundsätzlich dieselben staatsbürgerlichen Rechte und Pflichten.',
-    herkunft:'Verfassung des Deutschen Reiches vom 11. August 1919 (gemeinfrei); gekürzt. Das Bild zeigt die Unterzeichnung des Versailler Vertrags (Gemälde von William Orpen, 1919).',
+    herkunft:'Verfassung des Deutschen Reiches vom 11. August 1919 (gemeinfrei); gekürzt.',
     fragen:['Welche demokratischen Grundsätze enthalten Art. 1, 22 und 109?', 'Was erlaubt Art. 48 dem Reichspräsidenten?', 'Warum ist Art. 48 gefährlich?', 'Wie hat das Grundgesetz 1949 aus Art. 48 gelernt?'],
     hilfe:'Republik, Volkssouveränität, allgemeine, gleiche, geheime Wahl für Männer und Frauen ab 20, Gleichberechtigung. Art. 48: Notmaßnahmen, Grundrechte aussetzen, Militär einsetzen – ohne Parlament. Gefahr: Ein Präsident kann am Parlament vorbei regieren und die Demokratie aushebeln (so 1930–1933). Grundgesetz: schwacher Bundespräsident, keine Notverordnungen, konstruktives Misstrauensvotum, 5-%-Hürde, unantastbare Grundrechte (Art. 1, 19, 79).'
   },
@@ -192,7 +191,7 @@ GB.themen['wr-versailles'] = {
 GB.themen['wr-1923'] = {
   mira:'Herbst 1923: Ein Brot kostet am Morgen eine Milliarde Mark und am Abend schon mehr. Arbeiter lassen sich zweimal am Tag bezahlen und rennen sofort einkaufen. Kinder bauen Drachen aus Geldscheinen. Gleichzeitig besetzen französische Truppen das Ruhrgebiet, und in München versucht ein gewisser Adolf Hitler zu putschen. 1923 ist das Krisenjahr der Republik.',
   miraStimmung:'staunt',
-  bilder:['inflation','hitlerputsch'],
+  bilder:['hitlerputsch'],
   text:[
     '## Woher kam die Inflation?',
     'Deutschland hatte den Krieg vor allem mit **Krediten** bezahlt, nicht mit Steuern. Man hoffte, die Schulden nach einem Sieg den Besiegten aufzubürden. Nach der Niederlage hatte der Staat riesige Schulden und musste zusätzlich **Reparationen** zahlen. Die Regierung ließ deshalb immer mehr Geld **drucken**. Wenn aber die Menge an Geld schneller wächst als die Menge an Waren, steigen die Preise: Das Geld verliert an Wert. Das nennt man **Inflation**.',
@@ -229,7 +228,6 @@ GB.themen['wr-1923'] = {
   ],
   quelle:{
     titel:'Brotpreise in Berlin 1914–1923',
-    bild:'inflation',
     einleitung:'Preis für 1 kg Roggenbrot in Mark (gerundet, nach Angaben des Statistischen Reichsamts): 1914: 0,32 · Dezember 1919: 0,80 · Dezember 1921: 3,90 · Dezember 1922: 163 · Januar 1923: 250 · Juli 1923: 3.465 · September 1923: 1.512.000 · Mitte November 1923: rund 200.000.000.000.',
     fragen:['Beschreibe die Entwicklung der Preise.', 'Ab wann steigen die Preise besonders schnell? Warum gerade dann?', 'Rechne: Um das Wievielfache stieg der Preis von Januar bis Juli 1923?', 'Wer war Gewinner, wer Verlierer der Inflation?'],
     hilfe:'Zuerst langsamer Anstieg, ab 1922 immer schneller, 1923 explosionsartig (Hyperinflation). Ab 1923: Ruhrbesetzung und passiver Widerstand, Staat druckt massenhaft Geld. 3.465 : 250 ≈ 14-fach. Verlierer: Sparer, Rentner, Mittelstand, Kriegsanleihe-Besitzer; Gewinner: Schuldner, Besitzer von Sachwerten (Häuser, Land, Fabriken), der Staat (Schulden entwertet).'

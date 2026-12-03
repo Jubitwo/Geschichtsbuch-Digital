@@ -140,7 +140,7 @@ GB.themen['wr-ende'] = {
   quelle:{
     titel:'Reichstagswahlen 1928–1932 (Stimmenanteile in %)',
     bild:'wahlplakate_1932',
-    einleitung:'Mai 1928 – Sept. 1930 – Juli 1932 – Nov. 1932: NSDAP 2,6 – 18,3 – 37,3 – 33,1 · KPD 10,6 – 13,1 – 14,3 – 16,9 · SPD 29,8 – 24,5 – 21,6 – 20,4 · Zentrum (mit BVP) 15,2 – 14,8 – 15,6 – 15,0 · DNVP 14,2 – 7,0 – 5,9 – 8,3 · liberale Parteien (DDP/DStP, DVP) 13,6 – 8,5 – 2,2 – 2,9. Das Bild zeigt Wahlplakate verschiedener Parteien 1932.',
+    einleitung:'Mai 1928 – Sept. 1930 – Juli 1932 – Nov. 1932: NSDAP 2,6 – 18,3 – 37,3 – 33,1 · KPD 10,6 – 13,1 – 14,3 – 16,9 · SPD 29,8 – 24,5 – 21,6 – 20,4 · Zentrum (mit BVP) 15,2 – 14,8 – 15,6 – 15,0 · DNVP 14,2 – 7,0 – 5,9 – 8,3 · liberale Parteien (DDP/DStP, DVP) 13,6 – 8,5 – 2,2 – 2,9. Das Bild zeigt Wahlplakate an einer Berliner Litfaßsäule um 1930.',
     fragen:['Welche Parteien gewinnen, welche verlieren zwischen 1928 und 1932?', 'Erkläre den Anstieg der NSDAP mit der Weltwirtschaftskrise.', 'Wie viel Prozent hatten NSDAP und KPD im Juli 1932 zusammen? Was bedeutete das für den Reichstag?', 'Die NSDAP verlor im November 1932 Stimmen. Warum wurde Hitler trotzdem Reichskanzler?'],
     hilfe:'Gewinner: NSDAP (stark), KPD; Verlierer: liberale Parteien, DNVP, SPD; Zentrum stabil. Mit Arbeitslosigkeit und Not wächst der Protest; die NSDAP verspricht einfache Lösungen und gibt Sündenböcke. Juli 1932: 37,3 + 14,3 = 51,6 % → eine Mehrheit von Parteien, die die Republik ablehnten; keine demokratische Regierung mit Mehrheit möglich. Hitler wurde nicht gewählt, sondern ernannt: Hindenburg und konservative Berater (Papen) glaubten, ihn kontrollieren zu können.'
   },

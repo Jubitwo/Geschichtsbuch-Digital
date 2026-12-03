@@ -6,7 +6,7 @@ var PW = function(w){ return {titel:'Planet Wissen', url:'https://www.planet-wis
 GB.themen['wk1-verlauf'] = {
   mira:'Sommer 1914: Viele junge Männer ziehen jubelnd in den Krieg. „Weihnachten sind wir wieder zu Hause“, glauben sie. Vier Jahre später sind fast zehn Millionen Soldaten tot, drei Kaiserreiche zerbrochen – und Europa ist ein anderes. Der Historiker George F. Kennan nannte diesen Krieg die „Urkatastrophe“ des 20. Jahrhunderts.',
   miraStimmung:'ernst',
-  bilder:['sarajevo','kriegsbeginn_1914'],
+  bilder:['sarajevo'],
   text:[
     '## Ein Pulverfass',
     'Um 1900 war Europa von Spannungen geprägt. Die Großmächte rüsteten auf; Deutschland baute eine Kriegsflotte und forderte Großbritannien heraus (**Wettrüsten**). Zwei Bündnisblöcke standen sich gegenüber: der **Dreibund** (Deutschland, Österreich-Ungarn, Italien) und die **Triple Entente** (Frankreich, Russland, Großbritannien). In vielen Ländern war ein aggressiver **Nationalismus** verbreitet. Besonders unruhig war der **Balkan**, wo Österreich-Ungarn und Russland um Einfluss rangen und slawische Völker nach Unabhängigkeit strebten.',
@@ -42,7 +42,6 @@ GB.themen['wk1-verlauf'] = {
   ],
   quelle:{
     titel:'„Ich kenne keine Parteien mehr“',
-    bild:'kriegsbeginn_1914',
     einleitung:'Am **4. August 1914** sprach Kaiser Wilhelm II. vor den Abgeordneten des Reichstags. Schon am 1. August hatte er Ähnliches vom Balkon des Berliner Schlosses gerufen.',
     text:'Uns treibt nicht Eroberungslust. … In aufgedrungener Notwehr, mit reinem Gewissen und reiner Hand ergreifen wir das Schwert. … Ich kenne keine Parteien mehr, ich kenne nur Deutsche. Zum Zeichen dessen, dass Sie fest entschlossen sind, ohne Parteiunterschied, ohne Stammesunterschied, ohne Konfessionsunterschied mit mir durch dick und dünn, durch Not und Tod zu gehen, fordere ich die Vorstände der Parteien auf, vorzutreten und mir das in die Hand zu geloben.',
     herkunft:'Thronrede Kaiser Wilhelms II. vor dem Reichstag, Berlin, 4. August 1914; gekürzt. Gemeinfrei.',
@@ -229,7 +228,7 @@ GB.themen['wk1-russland'] = {
   quelle:{
     titel:'Lenin spricht zu Soldaten',
     bild:'lenin',
-    einleitung:'Das Foto zeigt Lenin bei einer Rede in Moskau im Mai 1920. In späteren Fassungen dieses Fotos ließ Stalins Regierung Leo Trotzki, der neben der Tribüne stand, herausretuschieren.',
+    einleitung:'Das Foto zeigt Lenin bei einer Rede in Moskau am 5. Mai 1920. Rechts neben der Tribüne standen Leo Trotzki und Lew Kamenew. In der sowjetischen Version dieses Fotos, die ab den späten 1920er-Jahren gedruckt wurde, sind die beiden herausretuschiert.',
     fragen:['Beschreibe Lenins Haltung und die Gestaltung der Szene.', 'Welche Wirkung wollte Lenin bei seinen Zuhörern erzielen?', 'Warum ließ Stalin später Trotzki aus dem Foto entfernen?', 'Wo werden heute Fotos verändert? Wie kann man das erkennen?'],
     hilfe:'Lenin beugt sich weit vor, energische Geste, spricht auf einer Holztribüne, Menge davor. Begeisterung, Entschlossenheit, Nähe zum Volk. Trotzki war nach Lenins Tod Stalins Rivale; er wurde verbannt und 1940 ermordet – er sollte aus der Geschichte „gelöscht“ werden (Bildfälschung als Propaganda). Heute: Bildbearbeitung, KI-Bilder, Deepfakes; Rückwärts-Bildersuche, Quellen prüfen, auf Unstimmigkeiten achten.'
   },

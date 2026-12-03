@@ -912,5 +912,101 @@ GB.credits = {
   "urheber": "Heinrich Moehl (Verlag J. J. Tascher, Kaiserslautern)",
   "lizenz": "Public domain",
   "lizenzUrl": ""
+ },
+ "sarajevo": {
+  "lokal": "img/sarajevo.jpg",
+  "datei": "DC-1914-27-d-Sarajevo-cropped.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg",
+  "urheber": "Achille Beltrame",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "verdun": {
+  "lokal": "img/verdun.jpg",
+  "datei": "French soldiers making a gas and flame attack on German trenches in Flanders. Belgium., ca. 1900 - 1982 - NARA - 530722.tif",
+  "seite": "https://commons.wikimedia.org/wiki/File:French_soldiers_making_a_gas_and_flame_attack_on_German_trenches_in_Flanders._Belgium.,_ca._1900_-_1982_-_NARA_-_530722.tif",
+  "urheber": "unbekannter Fotograf (US National Archives)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "gasmasken": {
+  "lokal": "img/gasmasken.jpg",
+  "datei": "Unidentified German soldiers in uniform with gas masks loading cannon LCCN2018646051.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Unidentified_German_soldiers_in_uniform_with_gas_masks_loading_cannon_LCCN2018646051.jpg",
+  "urheber": "unbekannter Fotograf (Library of Congress)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "lenin": {
+  "lokal": "img/lenin.jpg",
+  "datei": "After Lenin Speech 1920.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:After_Lenin_Speech_1920.jpg",
+  "urheber": "Grigory Petrovich Goldstein",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "petrograd_1917": {
+  "lokal": "img/petrograd_1917.jpg",
+  "datei": "Political demonstration at Petrograd, 18th June 1917 (14264213940).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Political_demonstration_at_Petrograd,_18th_June_1917_(14264213940).jpg",
+  "urheber": "unbekannter Fotograf",
+  "lizenz": "No restrictions",
+  "lizenzUrl": "https://www.flickr.com/commons/usage/"
+ },
+ "scheidemann": {
+  "lokal": "img/scheidemann.jpg",
+  "datei": "Bundesarchiv Bild 175-01448, Berlin, Reichskanzlei, Philipp Scheidemann.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_175-01448,_Berlin,_Reichskanzlei,_Philipp_Scheidemann.jpg",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "erzberger": {
+  "lokal": "img/erzberger.jpg",
+  "datei": "Matthias Erzberger (links), ex-minister van Financiën van de Weimar-regering in Duitsland, wordt, SFA005001640.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Matthias_Erzberger_(links),_ex-minister_van_Financi%C3%ABn_van_de_Weimar-regering_in_Duitsland,_wordt,_SFA005001640.jpg",
+  "urheber": "unbekannter Fotograf (Spaarnestad, Nationaal Archief)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "hitlerputsch": {
+  "lokal": "img/hitlerputsch.jpg",
+  "datei": "Bundesarchiv Bild 119-1486, Hitler-Putsch, München, Marienplatz.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-1486,_Hitler-Putsch,_M%C3%BCnchen,_Marienplatz.jpg",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "weissenhof": {
+  "lokal": "img/weissenhof.jpg",
+  "datei": "Stuttgart - Weißenhofsiedlung Weissenhofmuseum im Haus Le Corbusier (8).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Stuttgart_-_Wei%C3%9Fenhofsiedlung_Weissenhofmuseum_im_Haus_Le_Corbusier_(8).jpg",
+  "urheber": "Fred Romero from Paris, France",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "stresemann": {
+  "lokal": "img/stresemann.jpg",
+  "datei": "Bundesarchiv Bild 146-1989-040-27, Gustav Stresemann.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-040-27,_Gustav_Stresemann.jpg",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "arbeitslose": {
+  "lokal": "img/arbeitslose.gif",
+  "datei": "Farm Security Administration- Works Progress Administration- Unemployed men eating in Volunteers of America Soup Kitchen in Washington, D.C. - DPLA - 6dee28bfef6e385d8fb5935ac515bfe4.gif",
+  "seite": "https://commons.wikimedia.org/wiki/File:Farm_Security_Administration-_Works_Progress_Administration-_Unemployed_men_eating_in_Volunteers_of_America_Soup_Kitchen_in_Washington,_D.C._-_DPLA_-_6dee28bfef6e385d8fb5935ac515bfe4.gif",
+  "urheber": "Farm Security Administration, Fotograf unbekannt",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "wahlplakate_1932": {
+  "lokal": "img/wahlplakate_1932.jpg",
+  "datei": "Bundesarchiv B 145 Bild-P046288, Berlin, Wahlplakate an einer Litfaßsäule.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P046288,_Berlin,_Wahlplakate_an_einer_Litfa%C3%9Fs%C3%A4ule.jpg",
+  "urheber": "Carl Weinrother",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
  }
 };

@@ -75,7 +75,7 @@ def urheber(meta, b):
     a = text(meta, "Artist") or text(meta, "Credit")
     a = re.sub(r",?\s*\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(:\d{2})?", "", a).strip(" ,")
     a = re.sub(r"\s+", " ", a)
-    a = re.sub(r"(Unknown author|Unknown source|Anonymous)+", "unbekannt", a, flags=re.I)
+    a = re.sub(r"(Unknown( author| source)?|Anonymous)+", "unbekannt", a, flags=re.I)
     a = re.sub(r"(unbekannt\s*)+", "unbekannt ", a).strip()
     if a.lower().startswith("no machine-readable author"):
         a = ""
