@@ -76,10 +76,11 @@ GB.epochen = [
   ]
 },
 {
-  id:'antike', titel:'Antike: Griechen und Römer', farbe:'#7fa7b8', von:-800, bis:476,
+  id:'antike', datei:['themen-an.js','themen-an-2.js','themen-an-3.js','themen-an-4.js'], titel:'Antike: Griechen und Römer', farbe:'#7fa7b8', von:-800, bis:476,
   zeitText:'ca. 800 v. Chr. – 476 n. Chr.',
   kurz:'Griechen erfinden Demokratie, Philosophie und Theater, Römer bauen ein Weltreich – auch bei uns am Limes.',
   beginn:'Nach dem Zusammenbruch der bronzezeitlichen Reiche entstehen in Griechenland ab etwa 800 v. Chr. **Stadtstaaten**; die Griechen übernehmen das **Alphabet** der Phönizier.',
+  mira:'Jetzt reisen wir ans Mittelmeer! Viele Wörter, Ideen und Bauwerke, die du jeden Tag benutzt, stammen aus dieser Zeit: Demokratie, Politik, Theater, Republik, Senat, Kalender, Straßen – und sogar das Wort „Kaiser“. Und die Römer waren auch bei uns, am <b>Limes</b>.',
   ende:'Das **Weströmische Reich** zerfällt unter dem Druck der Völkerwanderung. 476 n. Chr. setzt der germanische Heerführer Odoaker den letzten weströmischen Kaiser ab.',
   abschnitte:[
     {id:'griechen', titel:'Griechenland', zeitText:'ca. 800 – 146 v. Chr.', themen:[

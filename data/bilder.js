@@ -241,6 +241,132 @@ GB.bilder =
   "suche": "Tel Dan Stele",
   "alt": "Steinfragment mit alter Inschrift",
   "titel": "**Stele von Tel Dan** (9. Jh. v. Chr.): Sie nennt das „Haus Davids“."
+ },
+ "akropolis": {
+  "datei": "Akropolis by Leo von Klenze.jpg",
+  "suche": "Acropolis Athens",
+  "alt": "Gemälde der Akropolis von Athen in der Antike",
+  "titel": "**Die Akropolis von Athen** – idealisierte Darstellung des Malers Leo von Klenze (1846)."
+ },
+ "olympia_stadion": {
+  "datei": "Olympia Stadium.jpg",
+  "suche": "ancient Olympia stadium",
+  "alt": "Langgezogenes Stadion mit Erdwällen in Olympia",
+  "titel": "**Das Stadion von Olympia**: Hier liefen die Athleten den Stadionlauf über rund 192 Meter."
+ },
+ "diskuswerfer": {
+  "datei": "Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG",
+  "suche": "Discobolus Myron Lancellotti",
+  "alt": "Marmorstatue eines Diskuswerfers kurz vor dem Wurf",
+  "titel": "**Diskuswerfer** nach Myron: römische Marmorkopie eines griechischen Originals (um 450 v. Chr.)."
+ },
+ "pnyx": {
+  "datei": "Pnyx.jpg",
+  "suche": "Pnyx Athens speaker platform",
+  "alt": "Steinerne Rednerbühne auf einem Hügel in Athen",
+  "titel": "**Die Pnyx** in Athen: Auf diesem Hügel tagte die Volksversammlung; vorn die Rednerbühne."
+ },
+ "ostrakon": {
+  "datei": "Ostracon Themistocles.jpg",
+  "suche": "ostracon Themistocles",
+  "alt": "Tonscherbe mit eingeritztem griechischem Namen",
+  "titel": "**Ostrakon** mit dem Namen des Themistokles: Stimmzettel beim Scherbengericht (5. Jh. v. Chr.)."
+ },
+ "hoplit": {
+  "datei": "Leonidas statue at Sparta.jpg",
+  "suche": "Spartan hoplite bronze statuette",
+  "alt": "Statue eines griechischen Kriegers mit Helm und Schild",
+  "titel": "**Spartanischer Krieger** (Hoplit) mit Helm, Schild und Speer."
+ },
+ "parthenon": {
+  "datei": "The Parthenon in Athens.jpg",
+  "suche": "Parthenon Athens",
+  "alt": "Marmortempel mit vielen Säulen auf der Akropolis",
+  "titel": "**Der Parthenon** auf der Akropolis, erbaut 447–432 v. Chr. für die Göttin Athene."
+ },
+ "trireme": {
+  "datei": "Olympias trireme.jpg",
+  "suche": "Olympias trireme reconstruction",
+  "alt": "Nachgebautes antikes Kriegsschiff mit drei Ruderreihen",
+  "titel": "**Die „Olympias“**: Nachbau einer griechischen Triere (1987)."
+ },
+ "alexandermosaik": {
+  "datei": "Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg",
+  "suche": "Alexander Mosaic Naples",
+  "alt": "Mosaik einer Schlacht mit Reitern und einem Streitwagen",
+  "titel": "**Das Alexandermosaik** aus Pompeji (um 100 v. Chr.), Nationalmuseum Neapel."
+ },
+ "woelfin": {
+  "datei": "Capitoline she-wolf Musei Capitolini MC1181.jpg",
+  "suche": "Capitoline Wolf",
+  "alt": "Bronzestatue einer Wölfin mit zwei Kindern",
+  "titel": "**Die Kapitolinische Wölfin** mit Romulus und Remus (Wölfin vermutlich mittelalterlich, Zwillinge um 1500)."
+ },
+ "forum": {
+  "datei": "Forum Romanum Rom.jpg",
+  "suche": "Forum Romanum ruins",
+  "alt": "Ruinen des Forum Romanum mit Säulen",
+  "titel": "**Das Forum Romanum**: Zentrum des politischen und religiösen Lebens im antiken Rom."
+ },
+ "senat": {
+  "datei": "Maccari-Cicero.jpg",
+  "suche": "Cesare Maccari Cicero denounces Catiline",
+  "alt": "Gemälde: Ein Redner spricht im römischen Senat",
+  "titel": "**Im römischen Senat**: Cicero spricht gegen Catilina (Gemälde von Cesare Maccari, 1889 – eine spätere Vorstellung)."
+ },
+ "legionaer": {
+  "datei": "Roman legionary reenactor.jpg",
+  "suche": "Roman legionary reenactment",
+  "alt": "Darsteller eines römischen Legionärs mit Rüstung und Schild",
+  "titel": "**Römischer Legionär** (Nachstellung): Helm, Schienenpanzer, Schild und Kurzschwert."
+ },
+ "caesar": {
+  "datei": "Gaius Iulius Caesar (Vatican Museum).jpg",
+  "suche": "Julius Caesar bust",
+  "alt": "Marmorbüste eines römischen Mannes",
+  "titel": "**Gaius Julius Caesar** (Marmorbüste, Vatikanische Museen)."
+ },
+ "augustus": {
+  "datei": "Statue-Augustus.jpg",
+  "suche": "Augustus of Prima Porta",
+  "alt": "Marmorstatue eines Feldherrn mit erhobenem Arm",
+  "titel": "**Augustus von Primaporta**: Statue des ersten Kaisers als Feldherr."
+ },
+ "kolosseum": {
+  "datei": "Colosseo 2020.jpg",
+  "suche": "Colosseum Rome",
+  "alt": "Das Kolosseum in Rom",
+  "titel": "**Das Kolosseum** in Rom (eröffnet 80 n. Chr.), Platz für rund 50.000 Zuschauer."
+ },
+ "pompeji": {
+  "datei": "Pompeii Street.jpg",
+  "suche": "Pompeii street ruins Vesuvius",
+  "alt": "Antike gepflasterte Straße in Pompeji",
+  "titel": "**Eine Straße in Pompeji** mit Trittsteinen, im Hintergrund der Vesuv."
+ },
+ "limes_turm": {
+  "datei": "Limes Wachturm Rheinbrohl.jpg",
+  "suche": "Limes Wachturm Rekonstruktion",
+  "alt": "Nachgebauter römischer Wachturm aus Stein",
+  "titel": "**Nachbau eines Limes-Wachturms**."
+ },
+ "villa_rustica": {
+  "datei": "Villa rustica Hechingen-Stein.jpg",
+  "suche": "Römisches Freilichtmuseum Hechingen-Stein",
+  "alt": "Rekonstruierter römischer Gutshof",
+  "titel": "**Römisches Freilichtmuseum Hechingen-Stein**: ein römischer Gutshof im Zollernalbkreis."
+ },
+ "christogramm": {
+  "datei": "Chi Rho.jpg",
+  "suche": "Chi Rho Christogram mosaic",
+  "alt": "Christliches Zeichen aus den Buchstaben X und P",
+  "titel": "**Christogramm** (Chi-Rho): das Zeichen, das Konstantin auf die Schilde malen ließ."
+ },
+ "konstantin": {
+  "datei": "Rome-Capitole-StatueConstantin.jpg",
+  "suche": "Colossus of Constantine head",
+  "alt": "Riesiger marmorner Kopf eines Kaisers",
+  "titel": "**Kopf der Kolossalstatue Konstantins** (Kapitolinische Museen, Rom)."
  }
 }
 ;
