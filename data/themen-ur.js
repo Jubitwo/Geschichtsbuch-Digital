@@ -410,7 +410,7 @@ GB.themen['ur-revolution'] = {
 
 GB.themen['ur-dorf'] = {
   mira:'Die neue Lebensweise wandert langsam nach Westen. Um <b>5500 v. Chr.</b> kommen die ersten Bauern in unsere Gegend. Und an Bodensee und Federsee bauen Menschen später ihre Häuser sogar auf Pfählen. Warum nur?',
-  bilder:['langhaus','pfahlbau'],
+  bilder:['pfahlbau'],
   text:[
     '## Die ersten Bauern in Mitteleuropa',
     'Ackerbau und Viehzucht verbreiteten sich vom Nahen Osten über **Südosteuropa** und das Donautal nach Mitteleuropa. Um **5500 v. Chr.** lebten auch im heutigen Baden-Württemberg die ersten Bauern. Untersuchungen alter DNA zeigen: Es waren vor allem **eingewanderte Menschen**, deren Vorfahren aus Anatolien stammten. Sie trafen auf die einheimischen **Jäger und Sammler** der **Mittelsteinzeit**, die noch über Jahrhunderte neben ihnen lebten.',

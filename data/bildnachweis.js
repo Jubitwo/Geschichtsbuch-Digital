@@ -144,5 +144,45 @@ GB.credits = {
   "urheber": "Winchester Museum Service, Lucy Shipley (Portable Antiquities Scheme)",
   "lizenz": "CC BY-SA 4.0",
   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "catal": {
+  "lokal": "img/catal.jpg",
+  "datei": "Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 08.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg",
+  "urheber": "Murat Özsoy 1958",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "oetzi_fundort": {
+  "lokal": "img/oetzi_fundort.jpg",
+  "datei": "Fundstelle Ötzi.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg",
+  "urheber": "Mai-Sachme",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hochdorf": {
+  "lokal": "img/hochdorf.jpg",
+  "datei": "Keltenmuseum Hochdorf 02.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Keltenmuseum_Hochdorf_02.jpg",
+  "urheber": "MSeses",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "einbaum": {
+  "lokal": "img/einbaum.jpg",
+  "datei": "Boomstamkano van Pesse, Drents Museum, 1955-VIII-2.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Boomstamkano_van_Pesse,_Drents_Museum,_1955-VIII-2.jpg",
+  "urheber": "Drents Museum, Assen (Musea in Drenthe)",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "huenengrab": {
+  "lokal": "img/huenengrab.jpg",
+  "datei": "Stegelitz Grab 2.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Stegelitz_Grab_2.jpg",
+  "urheber": "Arnold-Moßell",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };

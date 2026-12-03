@@ -83,19 +83,13 @@ GB.bilder =
   "datei": "Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 08.jpg",
   "suche": "Çatalhöyük",
   "alt": "Ausgrabung in Çatalhöyük mit eng aneinander gebauten Häusern",
-  "titel": "**Çatalhöyük** (Türkei): Häuser dicht an dicht, Eingang über das Dach."
+  "titel": "**Çatalhöyük** (Türkei): ausgegrabene Lehmhäuser unter einem Schutzdach. Die Häuser standen dicht an dicht, betreten wurden sie über das Dach."
  },
  "pfahlbau": {
   "datei": "Pfahlbauten Unteruhldingen 2.jpg",
   "suche": "Pfahlbaumuseum Unteruhldingen",
   "alt": "Rekonstruierte Pfahlbauhäuser am Bodensee",
   "titel": "**Pfahlbauten in Unteruhldingen** am Bodensee: Nachbauten im Freilichtmuseum auf Grundlage echter Funde."
- },
- "langhaus": {
-  "datei": "Bandkeramik Langhaus.jpg",
-  "suche": "Langhaus Bandkeramik",
-  "alt": "Nachbau eines jungsteinzeitlichen Langhauses",
-  "titel": "**Langhaus der Bandkeramik**: Nachbau eines Bauernhauses aus der Zeit um 5000 v. Chr."
  },
  "oetzi_beil": {
   "datei": "Ötzi axe replica.jpg",
@@ -107,7 +101,7 @@ GB.bilder =
   "datei": "Tisenjoch.jpg",
   "suche": "Tisenjoch",
   "alt": "Hochgebirge am Tisenjoch",
-  "titel": "**Tisenjoch** in den Ötztaler Alpen: Hier wurde Ötzi 1991 gefunden."
+  "titel": "**Fundstelle von Ötzi** am Tisenjoch (Ötztaler Alpen), 3210 m hoch; der Fundort ist markiert."
  },
  "nebra": {
   "datei": "Nebra Scheibe.jpg",
@@ -130,8 +124,8 @@ GB.bilder =
  "hochdorf": {
   "datei": "Keltenmuseum Hochdorf Kline.jpg",
   "suche": "Keltenmuseum Hochdorf",
-  "alt": "Nachbildung der bronzenen Liege aus dem Fürstengrab von Hochdorf",
-  "titel": "**Fürstengrab von Hochdorf**: Nachbildung der Bronzeliege, Keltenmuseum Hochdorf/Enz."
+  "alt": "Gebäude des Keltenmuseums Hochdorf",
+  "titel": "**Keltenmuseum Hochdorf/Enz**: Hier sind das Fürstengrab und seine Beigaben originalgetreu nachgebaut."
  },
  "mikrolithen": {
   "datei": "Microlithes.jpg",
@@ -143,13 +137,14 @@ GB.bilder =
   "datei": "Pesse canoe.jpg",
   "suche": "Einbaum Pesse",
   "alt": "Sehr alter Einbaum aus Holz",
-  "titel": "**Einbaum von Pesse** (Niederlande), etwa 10.000 Jahre alt – das älteste bekannte Boot der Welt."
+  "titel": "**Einbaum von Pesse** (Niederlande), etwa 10.000 Jahre alt – das älteste bekannte Boot der Welt.",
+  "urheber": "Drents Museum, Assen (Musea in Drenthe)"
  },
  "huenengrab": {
   "datei": "Grosssteingrab Kleinenkneten.jpg",
   "suche": "Großsteingrab",
   "alt": "Großsteingrab aus riesigen Findlingen",
-  "titel": "**Großsteingrab** in Norddeutschland: gebaut aus Findlingen, die Gletscher der Eiszeit zurückließen."
+  "titel": "**Großsteingrab bei Stegelitz** (Sachsen-Anhalt): gebaut aus Findlingen, die Gletscher der Eiszeit zurückließen."
  }
 }
 ;
