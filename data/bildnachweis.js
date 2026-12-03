@@ -304,5 +304,165 @@ GB.credits = {
   "urheber": "Oren Rozen",
   "lizenz": "CC BY-SA 4.0",
   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "akropolis": {
+  "lokal": "img/akropolis.jpg",
+  "datei": "Akropolis by Leo von Klenze.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Akropolis_by_Leo_von_Klenze.jpg",
+  "urheber": "Leo von Klenze",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "olympia_stadion": {
+  "lokal": "img/olympia_stadion.jpg",
+  "datei": "Olympia Stadium.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Olympia_Stadium.jpg",
+  "urheber": "troy mckaskle from SF Bay Area",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "diskuswerfer": {
+  "lokal": "img/diskuswerfer.jpg",
+  "datei": "Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG",
+  "seite": "https://commons.wikimedia.org/wiki/File:Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG",
+  "urheber": "Livioandronico2013",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pnyx": {
+  "lokal": "img/pnyx.jpg",
+  "datei": "Pnyx.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Pnyx.jpg",
+  "urheber": "Adam Carr at English Wikipedia",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "ostrakon": {
+  "lokal": "img/ostrakon.jpg",
+  "datei": "Ostracon with the name of Themistocles.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ostracon_with_the_name_of_Themistocles.jpg",
+  "urheber": "Marsyas",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "hoplit": {
+  "lokal": "img/hoplit.jpg",
+  "datei": "'Spartan Soldier' Sculpture by Lidbury.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:%27Spartan_Soldier%27_Sculpture_by_Lidbury.jpg",
+  "urheber": "Malcolm Lidbury (aka Pinkpasty)",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "parthenon": {
+  "lokal": "img/parthenon.jpg",
+  "datei": "The Parthenon in Athens.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+  "urheber": "Steve Swayne",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "trireme": {
+  "lokal": "img/trireme.jpg",
+  "datei": "The trireme Olympias on 23 February 2019.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:The_trireme_Olympias_on_23_February_2019.jpg",
+  "urheber": "George E. Koronaios",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "alexandermosaik": {
+  "lokal": "img/alexandermosaik.jpg",
+  "datei": "Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
+  "urheber": "unbekannter Künstler der Antike (Foto gemeinfrei)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "woelfin": {
+  "lokal": "img/woelfin.jpg",
+  "datei": "Capitoline she-wolf Musei Capitolini MC1181.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Capitoline_she-wolf_Musei_Capitolini_MC1181.jpg",
+  "urheber": "unbekannter Künstler (Foto gemeinfrei)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "forum": {
+  "lokal": "img/forum.jpg",
+  "datei": "Forum Romanum Rom.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Forum_Romanum_Rom.jpg",
+  "urheber": "Stefan Bauer, http://www.ferras.at",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "senat": {
+  "lokal": "img/senat.jpg",
+  "datei": "Maccari-Cicero.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari_-_3.jpg",
+  "urheber": "Cesare Maccari",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "legionaer": {
+  "lokal": "img/legionaer.jpg",
+  "datei": "Roman Legionary Reenactor, Butser Roman Villa.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Roman_Legionary_Reenactor,_Butser_Roman_Villa.jpg",
+  "urheber": "Tim Sheerman-Chase",
+  "lizenz": "CC BY 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "caesar": {
+  "lokal": "img/caesar.jpg",
+  "datei": "Gaius Iulius Caesar (Vatican Museum).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Gaius_Iulius_Caesar_(Vatican_Museum).jpg",
+  "urheber": "unbekannter Künstler der Antike (Foto gemeinfrei)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "augustus": {
+  "lokal": "img/augustus.jpg",
+  "datei": "Statue-Augustus.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg",
+  "urheber": "Till Niermann",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kolosseum": {
+  "lokal": "img/kolosseum.jpg",
+  "datei": "Colosseo 2020.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+  "urheber": "FeaturedPics",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pompeji": {
+  "lokal": "img/pompeji.jpg",
+  "datei": "Pompeii Street.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Pompeii_Street.jpg",
+  "urheber": "Alago",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "limes_turm": {
+  "lokal": "img/limes_turm.jpg",
+  "datei": "RheinbrohlRoemerturm1-1Fehlkonstr3.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:RheinbrohlRoemerturm1-1Fehlkonstr3.jpg",
+  "urheber": "LigaDue",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "villa_rustica": {
+  "lokal": "img/villa_rustica.jpg",
+  "datei": "Römisches Freilichtmuseum Hechingen-Stein Kapelle im Tempelbezirk.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:R%C3%B6misches_Freilichtmuseum_Hechingen-Stein_Kapelle_im_Tempelbezirk.jpg",
+  "urheber": "Schlafmuetze",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "konstantin": {
+  "lokal": "img/konstantin.jpg",
+  "datei": "Rome-Capitole-StatueConstantin.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Rome-Capitole-StatueConstantin.jpg",
+  "urheber": "Jean-Christophe BENOIST",
+  "lizenz": "CC BY 2.5",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.5"
  }
 };

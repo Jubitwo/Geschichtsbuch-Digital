@@ -137,9 +137,9 @@ GB.themen['an-limes'] = {
   quelle:{
     titel:'Ein Wachturm am Limes',
     bild:'limes_turm',
-    einleitung:'Das Bild zeigt den Nachbau eines Wachturms am Limes. Die Römer bauten solche Türme etwa alle 500 bis 1000 Meter, so dass man von einem zum nächsten sehen konnte.',
-    fragen:['Beschreibe den Turm: Material, Höhe (schätze), Eingang, Fenster.', 'Wie konnten die Soldaten Nachrichten zum nächsten Turm oder Kastell weitergeben?', 'Warum ist das Bild eine Darstellung und keine Quelle im engen Sinn? Woher wissen die Forscher, wie die Türme aussahen?', 'Konnte so ein Limes einen großen Angriff aufhalten? Begründe.'],
-    hilfe:'Stein oder Holz, ca. 8–10 m, Eingang im Obergeschoss (Leiter), Fensteröffnungen. Signale: Rufen, Hornsignale, Rauch, Feuer, Fackeln, Boten. Rekonstruktion = Darstellung; Grundlage: Fundamente, Ziegel, Darstellungen auf der Trajanssäule in Rom. Nein – zu wenige Soldaten pro Kilometer; der Limes diente Kontrolle und Frühwarnung.'
+    einleitung:'Das Bild zeigt einen Nachbau eines Limes-Wachturms bei Rheinbrohl, errichtet im 20. Jahrhundert. Die Römer bauten solche Türme etwa alle 500 bis 1000 Meter. Heute gehen Archäologen davon aus, dass dieser Nachbau in Teilen **nicht dem römischen Vorbild entspricht** – vor allem das Obergeschoss ist umstritten.',
+    fragen:['Beschreibe den Turm: Material, Höhe (schätze), Eingang, Fenster.', 'Wie konnten die Soldaten Nachrichten zum nächsten Turm oder Kastell weitergeben?', 'Warum ist das Bild eine Darstellung und keine Quelle? Woher wissen Forscher, wie die Türme aussahen – und warum kann ein Nachbau trotzdem falsch sein?', 'Konnte so ein Limes einen großen Angriff aufhalten? Begründe.'],
+    hilfe:'Stein oder Holz, ca. 8–10 m, Eingang im Obergeschoss (Leiter), Fensteröffnungen. Signale: Rufen, Hornsignale, Rauch, Feuer, Fackeln, Boten. Rekonstruktion = Darstellung; Grundlage: Fundamente, Ziegel, Darstellungen auf der Trajanssäule in Rom. Oben ist meist nichts erhalten → Forscher müssen ergänzen; neues Wissen kann alte Nachbauten widerlegen. Nein – zu wenige Soldaten pro Kilometer; der Limes diente Kontrolle und Frühwarnung.'
   },
   glossar:[
     ['Limes','Befestigte Grenze des Römischen Reiches; in Süddeutschland ca. 550 km lang.'],
@@ -192,7 +192,7 @@ GB.themen['an-limes'] = {
 
 GB.themen['an-christentum'] = {
   mira:'Ein Wanderprediger aus einer Provinz am Rand des Reiches, hingerichtet wie ein Verbrecher. Wenige Jahrhunderte später ist sein Glaube die <b>Staatsreligion</b> des Römischen Reiches. Wie konnte das passieren?',
-  bilder:['christogramm','konstantin'],
+  bilder:['konstantin'],
   text:[
     '## Jesus von Nazareth',
     'In der römischen Provinz **Judäa** lebte zur Zeit des Kaisers Augustus und seines Nachfolgers Tiberius der jüdische Wanderprediger **Jesus von Nazareth**. Er predigte von der Liebe Gottes, von Nächstenliebe und Vergebung und wandte sich besonders den Armen, Kranken und Ausgestoßenen zu. Seine Anhänger hielten ihn für den **Messias** (griechisch: **Christus**, „der Gesalbte“), den von Gott gesandten Retter. Um **30 n. Chr.** wurde Jesus in Jerusalem auf Befehl des römischen Statthalters **Pontius Pilatus** gekreuzigt – eine Strafe für Aufrührer und Sklaven.',

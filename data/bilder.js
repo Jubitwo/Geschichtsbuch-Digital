@@ -264,7 +264,7 @@ GB.bilder =
   "datei": "Pnyx.jpg",
   "suche": "Pnyx Athens speaker platform",
   "alt": "Steinerne Rednerbühne auf einem Hügel in Athen",
-  "titel": "**Die Pnyx** in Athen: Auf diesem Hügel tagte die Volksversammlung; vorn die Rednerbühne."
+  "titel": "**Blick von der Pnyx** auf die Akropolis: Auf diesem Hügel tagte die Volksversammlung Athens."
  },
  "ostrakon": {
   "datei": "Ostracon Themistocles.jpg",
@@ -276,7 +276,7 @@ GB.bilder =
   "datei": "Leonidas statue at Sparta.jpg",
   "suche": "Spartan hoplite bronze statuette",
   "alt": "Statue eines griechischen Kriegers mit Helm und Schild",
-  "titel": "**Spartanischer Krieger** (Hoplit) mit Helm, Schild und Speer."
+  "titel": "**Spartanischer Krieger** – moderne Figur nach antiken Vorbildern (Helm mit Kamm, Schild)."
  },
  "parthenon": {
   "datei": "The Parthenon in Athens.jpg",
@@ -294,13 +294,15 @@ GB.bilder =
   "datei": "Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg",
   "suche": "Alexander Mosaic Naples",
   "alt": "Mosaik einer Schlacht mit Reitern und einem Streitwagen",
-  "titel": "**Das Alexandermosaik** aus Pompeji (um 100 v. Chr.), Nationalmuseum Neapel."
+  "titel": "**Das Alexandermosaik** aus Pompeji (um 100 v. Chr.), Nationalmuseum Neapel.",
+  "urheber": "unbekannter Künstler der Antike (Foto gemeinfrei)"
  },
  "woelfin": {
   "datei": "Capitoline she-wolf Musei Capitolini MC1181.jpg",
   "suche": "Capitoline Wolf",
   "alt": "Bronzestatue einer Wölfin mit zwei Kindern",
-  "titel": "**Die Kapitolinische Wölfin** mit Romulus und Remus (Wölfin vermutlich mittelalterlich, Zwillinge um 1500)."
+  "titel": "**Die Kapitolinische Wölfin** mit Romulus und Remus (Wölfin vermutlich mittelalterlich, Zwillinge um 1500).",
+  "urheber": "unbekannter Künstler (Foto gemeinfrei)"
  },
  "forum": {
   "datei": "Forum Romanum Rom.jpg",
@@ -324,7 +326,8 @@ GB.bilder =
   "datei": "Gaius Iulius Caesar (Vatican Museum).jpg",
   "suche": "Julius Caesar bust",
   "alt": "Marmorbüste eines römischen Mannes",
-  "titel": "**Gaius Julius Caesar** (Marmorbüste, Vatikanische Museen)."
+  "titel": "**Gaius Julius Caesar** (Marmorbüste, Vatikanische Museen).",
+  "urheber": "unbekannter Künstler der Antike (Foto gemeinfrei)"
  },
  "augustus": {
   "datei": "Statue-Augustus.jpg",
@@ -342,25 +345,19 @@ GB.bilder =
   "datei": "Pompeii Street.jpg",
   "suche": "Pompeii street ruins Vesuvius",
   "alt": "Antike gepflasterte Straße in Pompeji",
-  "titel": "**Eine Straße in Pompeji** mit Trittsteinen, im Hintergrund der Vesuv."
+  "titel": "**Eine Straße in Pompeji** mit Pflaster und Resten von Häusern und Läden."
  },
  "limes_turm": {
   "datei": "Limes Wachturm Rheinbrohl.jpg",
   "suche": "Limes Wachturm Rekonstruktion",
   "alt": "Nachgebauter römischer Wachturm aus Stein",
-  "titel": "**Nachbau eines Limes-Wachturms**."
+  "titel": "**Nachbau eines Limes-Wachturms bei Rheinbrohl** (Rheinland-Pfalz). Achtung: Nach heutigem Wissen ist dieser Nachbau in Teilen **falsch rekonstruiert**."
  },
  "villa_rustica": {
   "datei": "Villa rustica Hechingen-Stein.jpg",
   "suche": "Römisches Freilichtmuseum Hechingen-Stein",
-  "alt": "Rekonstruierter römischer Gutshof",
-  "titel": "**Römisches Freilichtmuseum Hechingen-Stein**: ein römischer Gutshof im Zollernalbkreis."
- },
- "christogramm": {
-  "datei": "Chi Rho.jpg",
-  "suche": "Chi Rho Christogram mosaic",
-  "alt": "Christliches Zeichen aus den Buchstaben X und P",
-  "titel": "**Christogramm** (Chi-Rho): das Zeichen, das Konstantin auf die Schilde malen ließ."
+  "alt": "Rekonstruierte kleine römische Kapelle mit Ziegeldach",
+  "titel": "**Römisches Freilichtmuseum Hechingen-Stein** (Zollernalbkreis): rekonstruierte Kapelle im Tempelbezirk eines großen römischen Gutshofs."
  },
  "konstantin": {
   "datei": "Rome-Capitole-StatueConstantin.jpg",
