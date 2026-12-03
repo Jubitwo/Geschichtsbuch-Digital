@@ -573,7 +573,7 @@ GB.bilder =
   "datei": "Ludwigsburg Residenzschloss.jpg",
   "suche": "Residenzschloss Ludwigsburg",
   "alt": "Großes Barockschloss mit Gartenanlage",
-  "titel": "**Residenzschloss Ludwigsburg** (erbaut ab 1704)."
+  "titel": "**Residenzschloss Ludwigsburg** (erbaut ab 1704) – hier residierte auch Württembergs erster König Friedrich I."
  },
  "brookes": {
   "datei": "Slaveshipposter.jpg",
@@ -630,7 +630,7 @@ GB.bilder =
   "datei": "Code civil 1804.png",
   "suche": "Code civil des Français 1804 title page",
   "alt": "Titelseite eines alten französischen Gesetzbuchs",
-  "titel": "**„Recueil des lois composant le Code civil“** – Sammlung der Gesetze des Code civil, erste Ausgabe (Paris, 1803/04).",
+  "titel": "**Sammlung der Gesetze des Code civil** – Titelseite des ersten Bandes (Paris, 1803/04).",
   "urheber": "unbekannter Grafiker"
  },
  "wiener_kongress": {
@@ -656,8 +656,8 @@ GB.bilder =
  "hecker": {
   "datei": "Friedrich Hecker.jpg",
   "suche": "Friedrich Hecker 1848 portrait",
-  "alt": "Porträt eines Mannes mit Bart und breitem Hut",
-  "titel": "**Friedrich Hecker** (1811–1881), Anführer des badischen Aufstands 1848.",
+  "alt": "Schwarz-Weiß-Foto eines älteren Mannes mit Vollbart",
+  "titel": "**Friedrich Hecker** (1811–1881), Anführer des badischen Aufstands 1848 – Foto aus seiner späteren Zeit in den USA.",
   "urheber": "unbekannter Fotograf"
  },
  "kaiserproklamation": {
@@ -693,7 +693,7 @@ GB.bilder =
  "koepenick": {
   "datei": "Wilhelm Voigt.jpg",
   "suche": "Hauptmann von Köpenick Wilhelm Voigt",
-  "alt": "Alte Zeitungsseite mit großer Überschrift",
+  "alt": "Alte Zeitungsseite mit der Schlagzeile über den Köpenicker Kassenräuber",
   "titel": "**Extrablatt des „Berliner Lokal-Anzeigers“** von 1906: „Der Köpenicker Kassenräuber ergriffen“."
  },
  "wilhelm2": {
