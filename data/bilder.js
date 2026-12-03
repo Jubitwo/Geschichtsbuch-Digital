@@ -145,6 +145,96 @@ GB.bilder =
   "suche": "Großsteingrab",
   "alt": "Großsteingrab aus riesigen Findlingen",
   "titel": "**Großsteingrab bei Stegelitz** (Sachsen-Anhalt): gebaut aus Findlingen, die Gletscher der Eiszeit zurückließen."
+ },
+ "nil_satellit": {
+  "datei": "Nile River and delta from orbit.jpg",
+  "suche": "Nile delta from space",
+  "alt": "Satellitenbild: grünes Niltal und Delta in der Wüste",
+  "titel": "**Der Nil aus dem All**: ein grünes Band in der Wüste, das sich im Norden zum Delta auffächert (NASA)."
+ },
+ "schaduf": {
+  "datei": "Shaduf.jpg",
+  "suche": "Shaduf Egypt water lifting",
+  "alt": "Wasserschöpfgerät mit Hebebalken",
+  "titel": "**Schaduf**: Mit dem Hebebalken und einem Gegengewicht hoben Bauern Wasser auf ihre Felder."
+ },
+ "hammurapi": {
+  "datei": "P1050763 Louvre code Hammurabi face rwk.JPG",
+  "suche": "Code of Hammurabi stele Louvre",
+  "alt": "Schwarze Steinsäule mit Relief und Keilschrift",
+  "titel": "**Stele mit dem Codex Hammurapi** (um 1750 v. Chr.), Louvre Paris. Oben: Hammurapi vor dem Sonnengott Schamasch."
+ },
+ "keilschrift": {
+  "datei": "Cuneiform tablet- account of barley rations issued monthly to adults and children MET DT847.jpg",
+  "suche": "cuneiform tablet barley rations",
+  "alt": "Tontafel mit Keilschriftzeichen",
+  "titel": "**Tontafel mit Keilschrift**: eine Liste über die Ausgabe von Gerste – Verwaltung war der Anfang der Schrift."
+ },
+ "zikkurat": {
+  "datei": "Ancient ziggurat at Ali Air Base Iraq 2005.jpg",
+  "suche": "Ziggurat of Ur",
+  "alt": "Gestufter Tempelturm aus Lehmziegeln",
+  "titel": "**Zikkurat von Ur** (um 2100 v. Chr., Unterbau teilweise rekonstruiert), im heutigen Irak."
+ },
+ "pyramiden": {
+  "datei": "All Gizah Pyramids.jpg",
+  "suche": "Giza pyramids",
+  "alt": "Die drei großen Pyramiden von Gizeh in der Wüste",
+  "titel": "**Die Pyramiden von Gizeh** (um 2580–2500 v. Chr.)."
+ },
+ "sphinx": {
+  "datei": "Great Sphinx of Giza - 20080716a.jpg",
+  "suche": "Great Sphinx of Giza",
+  "alt": "Große Sphinx mit Löwenkörper und Menschenkopf",
+  "titel": "**Die Große Sphinx von Gizeh**: ein Löwe mit dem Kopf eines Pharao."
+ },
+ "totengericht": {
+  "datei": "The judgement of the dead in the presence of Osiris.jpg",
+  "suche": "Hunefer Book of the Dead weighing of the heart",
+  "alt": "Ägyptische Malerei: Herz wird auf einer Waage gegen eine Feder gewogen",
+  "titel": "**Das Totengericht** aus dem Totenbuch des Hunefer (um 1300 v. Chr.), British Museum."
+ },
+ "kanopen": {
+  "datei": "Canopic jars.jpg",
+  "suche": "Canopic jars Egypt",
+  "alt": "Vier Krüge mit Deckeln in Tier- und Menschenkopfform",
+  "titel": "**Kanopenkrüge**: Darin wurden die getrockneten Organe der Mumie aufbewahrt."
+ },
+ "rosetta": {
+  "datei": "Rosetta Stone.JPG",
+  "suche": "Rosetta Stone British Museum",
+  "alt": "Dunkler Steinblock mit drei Schriftabschnitten",
+  "titel": "**Der Stein von Rosette** (196 v. Chr.), British Museum London: oben Hieroglyphen, Mitte Demotisch, unten Griechisch."
+ },
+ "hieroglyphen": {
+  "datei": "Hieroglyphs from the tomb of Seti I.jpg",
+  "suche": "Egyptian hieroglyphs painted relief",
+  "alt": "Farbige ägyptische Hieroglyphen",
+  "titel": "**Hieroglyphen** in einem ägyptischen Grab."
+ },
+ "mohenjodaro": {
+  "datei": "Mohenjo-daro.jpg",
+  "suche": "Mohenjo-daro ruins",
+  "alt": "Ruinen aus gebrannten Ziegeln mit geraden Mauern",
+  "titel": "**Mohenjo-daro** (Pakistan): Mauern aus genormten Ziegeln, um 2500 v. Chr."
+ },
+ "orakelknochen": {
+  "datei": "Shang dynasty inscribed scapula.jpg",
+  "suche": "oracle bone Shang dynasty inscription",
+  "alt": "Tierknochen mit eingeritzten chinesischen Schriftzeichen",
+  "titel": "**Orakelknochen** aus der Shang-Zeit mit den ältesten chinesischen Schriftzeichen."
+ },
+ "qumran": {
+  "datei": "Great Isaiah Scroll.jpg",
+  "suche": "Great Isaiah Scroll Dead Sea Scrolls",
+  "alt": "Aufgerollte alte Schriftrolle mit hebräischer Schrift",
+  "titel": "**Die große Jesaja-Rolle** aus Qumran, über 2000 Jahre alt (Israel-Museum Jerusalem)."
+ },
+ "tel_dan": {
+  "datei": "JRSLM 300117 Tel Dan Stele 01.jpg",
+  "suche": "Tel Dan Stele",
+  "alt": "Steinfragment mit alter Inschrift",
+  "titel": "**Stele von Tel Dan** (9. Jh. v. Chr.): Sie nennt das „Haus Davids“."
  }
 }
 ;

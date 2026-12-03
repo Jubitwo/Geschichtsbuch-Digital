@@ -52,14 +52,15 @@ GB.epochen = [
   ]
 },
 {
-  id:'hochkulturen', titel:'Frühe Hochkulturen', farbe:'#d9b44a', von:-3500, bis:-332,
+  id:'hochkulturen', datei:['themen-hk.js','themen-hk-2.js','themen-hk-3.js'], titel:'Frühe Hochkulturen', farbe:'#d9b44a', von:-3500, bis:-332,
   zeitText:'ca. 3500 – 332 v. Chr.',
   kurz:'An großen Flüssen entstehen Städte, Staaten, Schrift und Religionen mit Tempeln – zuerst in Mesopotamien und Ägypten.',
   beginn:'Wo Flüsse Bewässerung ermöglichen, wachsen Dörfer zu **Städten**. Um 3300 v. Chr. wird in Mesopotamien die **Schrift** erfunden.',
+  mira:'Jetzt wird es <b>schriftlich</b>! Ab hier können wir zum ersten Mal lesen, was Menschen selbst aufgeschrieben haben: Listen, Gesetze, Gebete, Briefe. Aber Vorsicht: Auch Schriftquellen müssen wir kritisch prüfen. Wer schreibt – und warum?',
   ende:'Die alten Reiche geraten unter fremde Herrschaft: Persien erobert 539 v. Chr. Babylon, **Alexander der Große** 332 v. Chr. Ägypten. Die griechische Welt prägt nun den Mittelmeerraum.',
   abschnitte:[
     {id:'mesopotamien', titel:'Mesopotamien', zeitText:'ca. 3500 – 539 v. Chr.', themen:[
-      T('hk-merkmale',-3500,'ab ca. 3500 v. Chr.','Was ist eine Hochkultur?','Städte, Herrscher, Schrift, Arbeitsteilung, Religion: Die Merkmale einer Hochkultur.'),
+      T('hk-merkmale',-3500,'ab ca. 3500 v. Chr.','Was ist eine Hochkultur?','Städte, Herrscher, Schrift, Arbeitsteilung, Religion: Die Merkmale einer Hochkultur – und warum der Begriff umstritten ist.'),
       T('hk-mesopotamien',-3300,'ca. 3300 – 1750 v. Chr.','Mesopotamien: Städte, Keilschrift und Gesetze','Uruk, die Keilschrift und der Codex Hammurapi.')
     ]},
     {id:'aegypten', titel:'Ägypten', zeitText:'ca. 3100 – 332 v. Chr.', themen:[
