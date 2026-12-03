@@ -369,7 +369,8 @@ GB.bilder =
   "datei": "Baptism of Clovis.jpg",
   "suche": "Taufe Chlodwigs Remigius Reims",
   "alt": "Darstellung der Taufe des Frankenkönigs Chlodwig",
-  "titel": "**Die Taufe Chlodwigs** durch Bischof Remigius in Reims – spätere Darstellung."
+  "titel": "**Die Taufe Chlodwigs** durch Bischof Remigius in Reims – spätere Darstellung.",
+  "urheber": "unbekannter Buchmaler"
  },
  "felsendom": {
   "datei": "Jerusalem-2013-Temple Mount-Dome of the Rock (SE exposure).jpg",
@@ -380,8 +381,8 @@ GB.bilder =
  "mezquita": {
   "datei": "Mezquita de Córdoba - Arcos.jpg",
   "suche": "Mezquita Cordoba arches",
-  "alt": "Säulenhalle mit rot-weißen Bögen",
-  "titel": "**Die Mezquita in Córdoba**: Säulenwald der einstigen großen Moschee (heute Kathedrale)."
+  "alt": "Reich verzierter Hufeisenbogen mit Mosaiken",
+  "titel": "**Die Mezquita in Córdoba**: prächtig verzierter Bogen vor der Gebetsnische (Mihrab) der einstigen großen Moschee (heute Kathedrale)."
  },
  "aachen": {
   "datei": "Aachener Dom Oktogon.jpg",
@@ -393,13 +394,15 @@ GB.bilder =
   "datei": "Charlemagne denier Mayence 812 814.jpg",
   "suche": "Charlemagne denarius coin",
   "alt": "Silbermünze mit dem Bild Karls des Großen",
-  "titel": "**Silberdenar Karls des Großen** mit der Aufschrift KAROLUS IMP AUG (Karl, Kaiser, Augustus)."
+  "titel": "**Silberdenar Karls des Großen** mit der Aufschrift KAROLUS IMP AUG (Karl, Kaiser, Augustus).",
+  "urheber": "Münzstätte Karls des Großen"
  },
  "sachsenspiegel": {
   "datei": "Heidelberger Sachsenspiegel Lehnrecht.jpg",
   "suche": "Heidelberger Sachsenspiegel",
   "alt": "Mittelalterliche Bilderhandschrift mit Figuren und Text",
-  "titel": "**Heidelberger Sachsenspiegel** (um 1300): Bilder erklären das Recht, auch das Lehnsrecht."
+  "titel": "**Heidelberger Sachsenspiegel** (um 1300): Bilder erklären das Recht, auch das Lehnsrecht.",
+  "urheber": "unbekannter Buchmaler"
  },
  "drei_staende": {
   "datei": "Lichtenberger Prognosticatio Tu supplex ora.jpg",
@@ -423,13 +426,14 @@ GB.bilder =
   "datei": "Hugo-v-cluny heinrich-4 mathilde-v-tuszien cod-vat-lat-4922 1115ad.jpg",
   "suche": "Heinrich IV Mathilde Canossa Vita Mathildis",
   "alt": "Mittelalterliche Buchmalerei: kniender König vor Abt und Markgräfin",
-  "titel": "**Heinrich IV. bittet Abt Hugo von Cluny und Mathilde von Tuszien um Vermittlung** (Buchmalerei, um 1115)."
+  "titel": "**Heinrich IV. bittet Abt Hugo von Cluny und Mathilde von Tuszien um Vermittlung** (Buchmalerei, um 1115).",
+  "urheber": "unbekannter Buchmaler (Donizo, Vita Mathildis)"
  },
  "codex_manesse": {
   "datei": "Codex Manesse Walther von Klingen.jpg",
   "suche": "Codex Manesse Turnier",
-  "alt": "Buchmalerei: zwei Ritter im Turnier",
-  "titel": "**Turnierszene aus dem Codex Manesse** (um 1300), Universitätsbibliothek Heidelberg."
+  "alt": "Buchmalerei: zwei Ritter kämpfen, oben schauen Damen zu",
+  "titel": "**Codex Manesse** (um 1300): der Dichter Dietmar der Setzer im Zweikampf, Damen schauen von der Burg zu. Universitätsbibliothek Heidelberg."
  },
  "hohenzollern": {
   "datei": "Burg Hohenzollern ak.jpg",
@@ -441,31 +445,34 @@ GB.bilder =
   "datei": "SiegeofJerusalem.jpg",
   "suche": "Siege of Jerusalem 1099 miniature",
   "alt": "Mittelalterliche Buchmalerei einer Belagerung",
-  "titel": "**Die Eroberung Jerusalems 1099** in einer mittelalterlichen Buchmalerei (spätere Darstellung)."
+  "titel": "**Die Eroberung Jerusalems 1099** in einer mittelalterlichen Buchmalerei (spätere Darstellung).",
+  "urheber": "unbekannter Buchmaler"
  },
  "ulmer_muenster": {
   "datei": "Ulmer Münster.jpg",
   "suche": "Ulm Minster",
   "alt": "Gotische Kirche mit sehr hohem Turm",
-  "titel": "**Das Ulmer Münster**: begonnen 1377, bezahlt von den Bürgern – höchster Kirchturm der Welt."
+  "titel": "**Das Ulmer Münster**: begonnen 1377, bezahlt von den Bürgern – höchster Kirchturm der Welt.",
+  "urheber": "Drymartini (Wikimedia Commons)"
  },
  "freiburg": {
   "datei": "Freiburg Münster.jpg",
   "suche": "Freiburger Münster Altstadt",
-  "alt": "Gotisches Münster über der Altstadt von Freiburg",
-  "titel": "**Freiburg im Breisgau**: gegründet 1120, mit dem gotischen Münster."
+  "alt": "Altstadtgasse mit Straßenbahnschienen und Münsterturm",
+  "titel": "**Freiburg im Breisgau**: Altstadtgasse mit Blick auf den Turm des gotischen Münsters. Die Stadt wurde 1120 gegründet."
  },
  "worms_friedhof": {
   "datei": "Worms Heiliger Sand.jpg",
   "suche": "Heiliger Sand Worms jüdischer Friedhof",
-  "alt": "Alte jüdische Grabsteine auf einem Friedhof",
-  "titel": "**Der „Heilige Sand“ in Worms**: ältester erhaltener jüdischer Friedhof Europas (UNESCO-Welterbe SchUM)."
+  "alt": "Alter, verwitterter Grabstein mit hebräischer Inschrift",
+  "titel": "**Grabstein auf dem „Heiligen Sand“ in Worms**, dem ältesten erhaltenen jüdischen Friedhof Europas (UNESCO-Welterbe SchUM)."
  },
  "pest_tournai": {
   "datei": "Burying Plague Victims of Tournai.jpg",
   "suche": "Burying plague victims Tournai",
   "alt": "Buchmalerei: Menschen tragen Särge zu einem Massengrab",
-  "titel": "**Begräbnis von Pestopfern in Tournai** 1349 (Buchmalerei aus der Chronik des Gilles Li Muisis)."
+  "titel": "**Begräbnis von Pestopfern in Tournai** 1349 (Buchmalerei aus der Chronik des Gilles Li Muisis).",
+  "urheber": "Pierart dou Tielt (zugeschrieben)"
  },
  "kogge": {
   "datei": "Bremer Kogge.jpg",
@@ -489,7 +496,8 @@ GB.bilder =
   "datei": "YuanEmperorAlbumGenghisPortrait.jpg",
   "suche": "Genghis Khan portrait National Palace Museum",
   "alt": "Chinesisches Porträt eines Herrschers mit weißem Bart",
-  "titel": "**Dschingis Khan** – chinesisches Porträt aus dem 14. Jahrhundert (National Palace Museum, Taipeh)."
+  "titel": "**Dschingis Khan** – chinesisches Porträt aus dem 14. Jahrhundert (National Palace Museum, Taipeh).",
+  "urheber": "unbekannter Hofmaler der Yuan-Dynastie"
  },
  "gutenbergbibel": {
   "datei": "Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
@@ -512,20 +520,22 @@ GB.bilder =
  "karavelle": {
   "datei": "Santa Maria Replica.jpg",
   "suche": "Santa Maria replica ship Columbus",
-  "alt": "Nachbau eines Segelschiffs aus dem 15. Jahrhundert",
-  "titel": "**Nachbau der „Santa María“**, des Flaggschiffs von Kolumbus (moderner Nachbau)."
+  "alt": "Nachbau eines Segelschiffs aus dem 15. Jahrhundert im Hafen",
+  "titel": "**Nachbau der „Santa María“**, des Flaggschiffs von Kolumbus, im Hafen von Barcelona (Foto 1971, Ausschnitt)."
  },
  "codex_mendoza": {
   "datei": "Codex Mendoza folio 2r.jpg",
   "suche": "Codex Mendoza folio 2r Tenochtitlan",
   "alt": "Bunte aztekische Bilderschrift mit Adler auf einem Kaktus",
-  "titel": "**Codex Mendoza** (um 1541): Gründung von Tenochtitlan, aztekische Bilderhandschrift. Bodleian Library, Oxford."
+  "titel": "**Codex Mendoza** (um 1541): Gründung von Tenochtitlan, aztekische Bilderhandschrift. Bodleian Library, Oxford.",
+  "urheber": "unbekannter aztekischer Schreiber"
  },
  "machu_picchu": {
   "datei": "Machu Picchu, Peru.jpg",
   "suche": "Machu Picchu",
   "alt": "Ruinen einer Inka-Stadt auf einem Bergrücken",
-  "titel": "**Machu Picchu** – Bergstadt der Inka in Peru (15. Jahrhundert)."
+  "titel": "**Machu Picchu** – Bergstadt der Inka in Peru (15. Jahrhundert).",
+  "urheber": "Pedro Szekely"
  },
  "luther": {
   "datei": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
@@ -533,23 +543,19 @@ GB.bilder =
   "alt": "Gemaltes Porträt eines Mannes in schwarzer Kleidung",
   "titel": "**Martin Luther** – Gemälde von Lucas Cranach d. Ä. (1528), Kunstsammlungen der Veste Coburg."
  },
- "ablassbrief": {
-  "datei": "Ablassbrief.jpg",
-  "suche": "Ablassbrief 1517",
-  "alt": "Gedruckte Urkunde mit Siegel",
-  "titel": "**Ablassbrief** aus der Zeit um 1500."
- },
  "zwoelf_artikel": {
   "datei": "Zwölf Artikel.jpg",
   "suche": "Zwölf Artikel 1525 Titelblatt",
-  "alt": "Titelblatt einer alten Druckschrift mit Holzschnitt von Bauern",
-  "titel": "**Titelblatt der Zwölf Artikel** (Druck von 1525)."
+  "alt": "Holzschnitt-Titelblatt mit einer Gruppe bewaffneter Bauern",
+  "titel": "**Flugschrift der oberschwäbischen Bauernhaufen** (Memmingen 1525): Titelblatt der „Bundesordnung“ mit bewaffneten Bauern. Die Zwölf Artikel erschienen zur gleichen Zeit als ähnliche Flugschrift.",
+  "urheber": "unbekannter Drucker (1525)"
  },
  "callot_galgenbaum": {
   "datei": "Callot Les Grandes Misères de la guerre 11 La Pendaison.jpg",
   "suche": "Callot pendaison misères de la guerre",
   "alt": "Radierung: großer Baum, an dem viele Männer gehängt sind, umringt von Soldaten",
-  "titel": "**Jacques Callot: „Der Galgenbaum“** aus der Serie „Die großen Schrecken des Krieges“ (1633)."
+  "titel": "**Jacques Callot: „Der Galgenbaum“** aus der Serie „Die großen Schrecken des Krieges“ (1633), Ausschnitt.",
+  "urheber": "Jacques Callot"
  },
  "westfaelischer_friede": {
   "datei": "Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
@@ -585,7 +591,8 @@ GB.bilder =
   "datei": "Encyclopedie de D'Alembert et Diderot - Premiere Page - ENC 1-NA5.jpg",
   "suche": "Encyclopédie Diderot title page",
   "alt": "Titelseite eines alten französischen Lexikons",
-  "titel": "**Titelseite der Encyclopédie** von Diderot und d’Alembert (1751)."
+  "titel": "**Titelseite der Encyclopédie** von Diderot und d’Alembert (1751).",
+  "urheber": "Diderot, d’Alembert u. a. (Hrsg.)"
  },
  "unabhaengigkeitserklaerung": {
   "datei": "Declaration of Independence (1819), by John Trumbull.jpg",

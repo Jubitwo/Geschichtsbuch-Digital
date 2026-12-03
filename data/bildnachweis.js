@@ -464,5 +464,309 @@ GB.credits = {
   "urheber": "Jean-Christophe BENOIST",
   "lizenz": "CC BY 2.5",
   "lizenzUrl": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "chlodwig_taufe": {
+  "lokal": "img/chlodwig_taufe.jpg",
+  "datei": "Baptism of Clovis.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Baptism_of_Clovis.jpg",
+  "urheber": "unbekannter Buchmaler",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "felsendom": {
+  "lokal": "img/felsendom.jpg",
+  "datei": "Jerusalem-2013-Temple Mount-Dome of the Rock & Chain 02.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+  "urheber": "Godot13",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "mezquita": {
+  "lokal": "img/mezquita.jpg",
+  "datei": "Mezquita cordoba arco interior.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Mezquita_cordoba_arco_interior.jpg",
+  "urheber": "Alvaro.vinuela.carnicero",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "aachen": {
+  "lokal": "img/aachen.jpg",
+  "datei": "Aachener Dom Oktogon.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_Oktogon.jpg",
+  "urheber": "Lokilech",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "karl_denar": {
+  "lokal": "img/karl_denar.jpg",
+  "datei": "Charlemagne denier Mayence 812 814.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg",
+  "urheber": "Münzstätte Karls des Großen",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "sachsenspiegel": {
+  "lokal": "img/sachsenspiegel.jpg",
+  "datei": "Sachsenspiegel die wahl des deutschen Königs.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Sachsenspiegel_die_wahl_des_deutschen_K%C3%B6nigs.jpg",
+  "urheber": "unbekannter Buchmaler",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "drei_staende": {
+  "lokal": "img/drei_staende.jpg",
+  "datei": "Ständeordnung.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:St%C3%A4ndeordnung.jpg",
+  "urheber": "Jacob Meydenbach",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "reichenau": {
+  "lokal": "img/reichenau.jpg",
+  "datei": "Reichenau-Mittelzell, Blumenwiese und Münster.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Reichenau-Mittelzell,_Blumenwiese_und_M%C3%BCnster.jpg",
+  "urheber": "JoachimKohler-HB",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "maulbronn": {
+  "lokal": "img/maulbronn.jpg",
+  "datei": "Courtyard facade - Maulbronn Monastery.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Courtyard_facade_-_Maulbronn_Monastery.jpg",
+  "urheber": "H. Zell",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "canossa": {
+  "lokal": "img/canossa.jpg",
+  "datei": "Hugo-v-cluny heinrich-iv mathilde-v-tuszien cod-vat-lat-4922 1115ad.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Hugo-v-cluny_heinrich-iv_mathilde-v-tuszien_cod-vat-lat-4922_1115ad.jpg",
+  "urheber": "unbekannter Buchmaler (Donizo, Vita Mathildis)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "codex_manesse": {
+  "lokal": "img/codex_manesse.jpg",
+  "datei": "Dietmar der Setzer.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Dietmar_der_Setzer.jpg",
+  "urheber": "Meister des Codex Manesse",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "hohenzollern": {
+  "lokal": "img/hohenzollern.jpg",
+  "datei": "Burg Hohenzollern ak.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Burg_Hohenzollern_ak.jpg",
+  "urheber": "A. Kniesel (= User:-donald-), Lauffen",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "kreuzzug_jerusalem": {
+  "lokal": "img/kreuzzug_jerusalem.jpg",
+  "datei": "Siege of Jerusalem 1099 BNF.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Siege_of_Jerusalem_1099_BNF.jpg",
+  "urheber": "unbekannter Buchmaler",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "ulmer_muenster": {
+  "lokal": "img/ulmer_muenster.jpg",
+  "datei": "Ulmer Münster.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ulmer_M%C3%BCnster.jpg",
+  "urheber": "Drymartini (Wikimedia Commons)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "freiburg": {
+  "lokal": "img/freiburg.jpg",
+  "datei": "Freiburg Münster.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Freiburg_M%C3%BCnster.jpg",
+  "urheber": "Lidadorinde",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "worms_friedhof": {
+  "lokal": "img/worms_friedhof.jpg",
+  "datei": "Jüdischer Friedhof Worms-4277.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Worms-4277.jpg",
+  "urheber": "Dietrich Krieger",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pest_tournai": {
+  "lokal": "img/pest_tournai.jpg",
+  "datei": "Burying Plague Victims of Tournai.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Burying_Plague_Victims_of_Tournai.jpg",
+  "urheber": "Pierart dou Tielt (zugeschrieben)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kogge": {
+  "lokal": "img/kogge.jpg",
+  "datei": "Bremer Kogge, Deutsches Schiffahrtsmuseum, 2016 (01).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bremer_Kogge,_Deutsches_Schiffahrtsmuseum,_2016_(01).jpg",
+  "urheber": "Bahnfrend",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "holstentor": {
+  "lokal": "img/holstentor.jpg",
+  "datei": "Holstentor Lübeck.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Holstentor_L%C3%BCbeck.jpg",
+  "urheber": "Thorsten vor der Landwehr",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "katalanischer_atlas": {
+  "lokal": "img/katalanischer_atlas.jpg",
+  "datei": "Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg",
+  "urheber": "attributed to Abraham Cresques",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "dschingis": {
+  "lokal": "img/dschingis.jpg",
+  "datei": "YuanEmperorAlbumGenghisPortrait.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+  "urheber": "unbekannter Hofmaler der Yuan-Dynastie",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "gutenbergbibel": {
+  "lokal": "img/gutenbergbibel.jpg",
+  "datei": "Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+  "urheber": "NYC Wanderer (Kevin Eng)",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "vitruv": {
+  "lokal": "img/vitruv.jpg",
+  "datei": "Da Vinci Vitruve Luc Viatour.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+  "urheber": "Leonardo da Vinci",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "waldseemueller": {
+  "lokal": "img/waldseemueller.jpg",
+  "datei": "Waldseemuller map 2.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Waldseemuller_map_2.jpg",
+  "urheber": "Martin Waldseemüller",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "karavelle": {
+  "lokal": "img/karavelle.jpg",
+  "datei": "Barcelona, altes Hafenamt mit Hafen und Santa Maria, dem Schiff von Christof Columbus - 1971.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Barcelona,_altes_Hafenamt_mit_Hafen_und_Santa_Maria,_dem_Schiff_von_Christof_Columbus_-_1971.jpg",
+  "urheber": "Buonasera",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "codex_mendoza": {
+  "lokal": "img/codex_mendoza.jpg",
+  "datei": "Codex Mendoza folio 2r.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Codex_Mendoza_folio_2r.jpg",
+  "urheber": "unbekannter aztekischer Schreiber",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "machu_picchu": {
+  "lokal": "img/machu_picchu.jpg",
+  "datei": "Machu Picchu, Peru.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru.jpg",
+  "urheber": "Pedro Szekely",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "luther": {
+  "lokal": "img/luther.jpg",
+  "datei": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+  "urheber": "Lucas Cranach the Elder",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "zwoelf_artikel": {
+  "lokal": "img/zwoelf_artikel.jpg",
+  "datei": "Titelblatt 12 Artikel.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Titelblatt_12_Artikel.jpg",
+  "urheber": "unbekannter Drucker (1525)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "callot_galgenbaum": {
+  "lokal": "img/callot_galgenbaum.jpg",
+  "datei": "Les Grandes misères de la guerre, La Pendaison. Onzième numéro d'une suite de 18 pièces (Lieure 1349, Meaume 574), GDUT1284.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Les_Grandes_mis%C3%A8res_de_la_guerre,_La_Pendaison._Onzi%C3%A8me_num%C3%A9ro_d%27une_suite_de_18_pi%C3%A8ces_(Lieure_1349,_Meaume_574),_GDUT1284.jpg",
+  "urheber": "Jacques Callot",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "westfaelischer_friede": {
+  "lokal": "img/westfaelischer_friede.jpg",
+  "datei": "Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg",
+  "urheber": "Gerard ter Borch",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "ludwig14": {
+  "lokal": "img/ludwig14.jpg",
+  "datei": "Louis XIV of France.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+  "urheber": "Hyacinthe Rigaud",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "ludwigsburg": {
+  "lokal": "img/ludwigsburg.jpg",
+  "datei": "Ludwigsburg Residenzschloss.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ludwigsburg_Residenzschloss.jpg",
+  "urheber": "Max Siegmayer",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "brookes": {
+  "lokal": "img/brookes.jpg",
+  "datei": "Slaveshipposter.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Slaveshipposter.jpg",
+  "urheber": "Plymouth Chapter of the Society for Effecting the Abolition of the Slave Trade",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kant": {
+  "lokal": "img/kant.jpg",
+  "datei": "Immanuel Kant (painted portrait).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_(painted_portrait).jpg",
+  "urheber": "unbekannt, möglicherweise Elisabeth von Stägemann (Schule von Anton Graff)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "encyclopedie": {
+  "lokal": "img/encyclopedie.jpg",
+  "datei": "Encyclopedie de D'Alembert et Diderot - Premiere Page - ENC 1-NA5.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg",
+  "urheber": "Diderot, d’Alembert u. a. (Hrsg.)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "unabhaengigkeitserklaerung": {
+  "lokal": "img/unabhaengigkeitserklaerung.jpg",
+  "datei": "Declaration of Independence (1819), by John Trumbull.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+  "urheber": "John Trumbull",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "boston_tea_party": {
+  "lokal": "img/boston_tea_party.jpg",
+  "datei": "Boston Tea Party Currier colored.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg",
+  "urheber": "Nathaniel Currier",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
  }
 };

@@ -5,7 +5,7 @@ var PW = function(w){ return {titel:'Planet Wissen', url:'https://www.planet-wis
 
 GB.themen['fn-reformation'] = {
   mira:'Ein Mönch und Professor schreibt 95 Sätze gegen einen Missstand in der Kirche. Dank Buchdruck lesen sie in wenigen Wochen Tausende. Am Ende ist die Christenheit im Westen gespalten. Übrigens: Warum es bei uns im Land evangelische und katholische Gegenden gibt, hat genau hier seinen Ursprung.',
-  bilder:['luther','ablassbrief'],
+  bilder:['luther'],
   text:[
     '## Kritik an der Kirche',
     'Um 1500 war die Kirche reich und mächtig. Viele Menschen kritisierten aber Missstände: Manche Bischöfe und Päpste lebten wie weltliche Fürsten, kirchliche Ämter wurden **gekauft**, viele Priester waren schlecht ausgebildet. Besonders umstritten war der **Ablass**: Gegen Geld bekamen Gläubige eine Urkunde, die ihnen Strafen für ihre Sünden im **Fegefeuer** erlassen sollte. Mit dem Geld wurde unter anderem der Neubau des **Petersdoms** in Rom bezahlt. Der Ablassprediger **Johann Tetzel** soll geworben haben: „Sobald das Geld im Kasten klingt, die Seele aus dem Fegefeuer springt.“',
