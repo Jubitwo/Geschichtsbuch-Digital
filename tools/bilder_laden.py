@@ -6,20 +6,36 @@ Aufruf (im Projektordner):  python3 tools/bilder_laden.py
 Optionen:  --neu   lädt auch schon vorhandene Bilder erneut
 Nur Python-Standardbibliothek, keine Installation nötig.
 """
-import json, os, re, sys, time, html, urllib.parse, urllib.request
+import json, os, re, sys, time, html, urllib.parse, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "GeschichtsbuchDigital/1.0 (Schul-Lernseite; Kontakt ueber GitHub jubitwo)"
-BREITE = 1200
+BREITE = 960  # Standardbreite von Wikimedia (nicht-standardisierte Breiten werden gedrosselt)
+LOG = os.path.join(ROOT, "tools", "bilder_log.txt")
+
+
+def hole(url, versuche=5):
+    """Lädt eine URL; wartet bei Drosselung (HTTP 429/503) und versucht es erneut."""
+    warte = 5
+    for n in range(versuche):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and n < versuche - 1:
+                pause = int(e.headers.get("Retry-After") or warte)
+                print("   … Wikimedia bremst (HTTP %d), warte %d s" % (e.code, pause))
+                time.sleep(pause); warte *= 2
+                continue
+            raise
+    raise RuntimeError("zu viele Versuche")
 
 
 def get_json(params):
     params = dict(params, format="json", formatversion="2")
-    url = API + "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    return json.loads(hole(API + "?" + urllib.parse.urlencode(params)))
 
 
 def info_titel(titel):
@@ -79,14 +95,17 @@ def main():
             mime = ii.get("mime", "image/jpeg")
             ext = {"image/png": ".png", "image/gif": ".gif", "image/webp": ".webp"}.get(mime, ".jpg")
             lokal = "img/" + key + ext
-            req = urllib.request.Request(ii.get("thumburl") or ii["url"], headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r, open(os.path.join(ROOT, lokal), "wb") as f:
-                f.write(r.read())
+            try:
+                daten = hole(ii.get("thumburl") or ii["url"])
+            except Exception:
+                daten = hole(ii["url"])  # Ersatz: Originaldatei
+            with open(os.path.join(ROOT, lokal), "wb") as f:
+                f.write(daten)
             credits[key] = {
                 "lokal": lokal,
                 "datei": p["title"].replace("File:", "", 1),
                 "seite": ii.get("descriptionurl", ""),
-                "urheber": text(meta, "Artist") or "unbekannt",
+                "urheber": text(meta, "Artist") or text(meta, "Credit") or "siehe Dateiseite",
                 "lizenz": text(meta, "LicenseShortName") or "siehe Dateiseite",
                 "lizenzUrl": text(meta, "LicenseUrl"),
             }
@@ -94,10 +113,10 @@ def main():
             print("↓", key, "→", credits[key]["datei"], "|", credits[key]["lizenz"], hinweis)
             if quelle == "SUCHE":
                 probleme.append(key + ": per Suche ersetzt durch „" + credits[key]["datei"] + "“ – bitte Bild prüfen")
-            time.sleep(0.5)
+            time.sleep(2)
         except Exception as e:  # Netzwerkfehler etc.
-            probleme.append(key + ": " + str(e))
-            print("✗", key, e)
+            probleme.append(key + ": " + repr(e))
+            print("✗", key, repr(e))
 
     with open(nachweis_pfad, "w", encoding="utf-8") as f:
         f.write("/* Automatisch erzeugt von tools/bilder_laden.py – nicht von Hand bearbeiten. */\n")
@@ -105,8 +124,11 @@ def main():
         f.write(json.dumps(credits, ensure_ascii=False, indent=1))
         f.write(";\n")
     print("\nFertig:", len(credits), "Bilder mit Nachweis gespeichert.")
+    with open(LOG, "w", encoding="utf-8") as f:
+        f.write(time.strftime("%Y-%m-%d %H:%M") + "  geladen: %d von %d\n" % (len(credits), len(bilder)))
+        f.write("\n".join(probleme) + "\n")
     if probleme:
-        print("\nBitte prüfen:")
+        print("\nBitte prüfen (steht auch in tools/bilder_log.txt):")
         for p in probleme:
             print(" -", p)
 

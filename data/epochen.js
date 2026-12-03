@@ -23,7 +23,7 @@ GB.epochen = [
   ]
 },
 {
-  id:'ur', datei:'themen-ur.js', titel:'Ur- und Frühgeschichte', farbe:'#c99a5b', von:-7000000, bis:-15,
+  id:'ur', datei:['themen-ur.js','themen-ur-2.js','aufgaben-ur.js'], titel:'Ur- und Frühgeschichte', farbe:'#c99a5b', von:-7000000, bis:-15,
   zeitText:'vor ca. 7 Mio. Jahren bis ca. 3000 v. Chr. (in Mitteleuropa bis zur Römerzeit)',
   kurz:'Die längste Zeit der Menschheit: Menschen entstehen in Afrika, erobern die Welt, werden sesshaft und lernen Metalle zu nutzen – alles ohne Schrift.',
   einleitung:'Mehr als 99 Prozent der Menschheitsgeschichte gehören zur Ur- und Frühgeschichte. Weil es noch **keine Schrift** gab, kennen wir diese Zeit nur aus Funden: Knochen, Werkzeugen, Gräbern, Höhlenbildern. Sie wird nach dem wichtigsten Werkstoff eingeteilt: **Steinzeit, Bronzezeit, Eisenzeit**.',
@@ -40,7 +40,9 @@ GB.epochen = [
     ]},
     {id:'jungsteinzeit', titel:'Mittel- und Jungsteinzeit', zeitText:'ca. 9600 – 2200 v. Chr.', kurz:'Nach der Eiszeit werden Menschen sesshaft: Ackerbau, Viehzucht und Dörfer verändern alles.', themen:[
       T('ur-revolution',-9600,'ab ca. 9600 v. Chr.','Die Neolithische Revolution','Im „Fruchtbaren Halbmond“ beginnen Menschen, Pflanzen anzubauen und Tiere zu züchten. Göbekli Tepe und Çatalhöyük.','w'),
+      T('ur-mittelsteinzeit',-9000,'ca. 9600 – 5500 v. Chr. (Mitteleuropa)','Die Mittelsteinzeit: Jäger in einer neuen Welt','Nach der Eiszeit wächst Wald: Pfeil und Bogen, Einbaum und Haselnüsse – und Fundstellen im Oberen Donautal.','r'),
       T('ur-dorf',-5500,'ab ca. 5500 v. Chr.','Bauern in Mitteleuropa: Langhaus und Pfahlbau','Wie die Landwirtschaft zu uns kam – mit den Pfahlbauten am Bodensee und Federsee.','r'),
+      T('ur-tod',-4000,'ca. 100.000 – 2000 v. Chr.','Gräber erzählen: Tod, Glaube und Konflikte','Wie Steinzeitmenschen ihre Toten bestatteten, warum sie Großsteingräber bauten – und was das Massengrab von Talheim verrät.','r'),
       T('ur-oetzi',-3300,'um 3300 v. Chr.','Ötzi – ein Mann aus der Kupferzeit','Die Gletschermumie aus den Alpen erzählt, wie Menschen vor über 5000 Jahren lebten – und starben.')
     ]},
     {id:'metallzeit', titel:'Bronze- und Eisenzeit', zeitText:'ca. 2200 v. Chr. – Christi Geburt (Mitteleuropa)', kurz:'Metall wird zum wichtigsten Werkstoff. Handel, Reichtum und Macht wachsen.', themen:[

@@ -225,6 +225,43 @@ th{background:var(--ink);color:var(--paper2)}
 .gate{max-width:420px}
 .gate input{font:inherit;padding:.4rem .6rem;border:var(--line) solid var(--ink);width:100%;margin:.4rem 0}
 
+
+/* ---------- Aufgaben-Erweiterung ---------- */
+.teil{margin:1.8rem 0 .3rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.teil .caption{font-size:1.1rem}
+.stufe{display:inline-block;font-family:var(--body);font-size:.75rem;letter-spacing:0;text-transform:none;border:2px solid var(--ink);padding:0 .35rem;background:#fff;vertical-align:middle;white-space:nowrap}
+.stufe.s1{background:#dcefd9}.stufe.s2{background:#fbe7b5}.stufe.s3{background:#f3cfc7}
+.stufen{font-size:.85rem}
+.aufgabe.blatt{background:#fff;border-style:solid;border-left:10px solid var(--red)}
+.lesetext{background:var(--paper2);border:2px solid var(--ink);padding:.4rem .9rem;margin:.6rem 0;font-family:Georgia,"Times New Roman",serif;line-height:1.7}
+.schritte li,.check li{margin:.3rem 0}
+.check{list-style:none;padding-left:0}
+.check li::before{content:"☐ ";font-size:1.1rem}
+.vorlage{border:3px solid var(--ink);margin:.7rem 0;background:#fff}
+.vorlage-kopf{background:var(--ink);color:var(--paper2);font-family:var(--head);font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:.25rem .6rem}
+.vorlage .feld{display:flex;gap:.5rem;border-top:2px solid var(--ink);padding:.45rem .6rem;min-height:2.6rem}
+.vorlage .feld span{flex:1;border-bottom:1px dashed #999}
+.lt{line-height:2.4}
+select{font:inherit;font-size:.92rem;border:2px solid var(--ink);background:#fff;padding:.15rem .3rem;max-width:100%}
+select.right{background:#cfe8cc;border-color:var(--ok)}
+select.wrong{background:#f3cfc7;border-color:var(--red)}
+.zuo-zeile{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;align-items:center;border-bottom:1px dashed #bbb;padding:.45rem 0}
+@media (max-width:560px){.zuo-zeile{grid-template-columns:1fr}}
+.rf-zeile{border-bottom:1px dashed #bbb;padding:.5rem 0}
+.rf-b{display:flex;gap:.4rem;margin-top:.35rem;flex-wrap:wrap}
+.rf-b .opt{padding:.3rem .7rem}
+.opt.sel{background:#fff1c9;border-width:3px}
+.pruefen{margin-top:.7rem}
+.box.wusst{background:#fff7dc}
+.box.wusst ul{margin:.4rem 0 0;padding-left:1.2rem}
+@media print{
+  body.druck-einzeln main > *:not(#aufgaben){display:none!important}
+  body.druck-einzeln #aufgaben > *:not(.druck-aktiv){display:none!important}
+  body.druck-einzeln .druck-aktiv{display:block!important;border:none;box-shadow:none}
+  body.druck-einzeln .druck-aktiv button{display:none}
+  .vorlage .feld{min-height:3.4rem}
+}
+
 @media print{
   .topbar,.foot,.pager,.toc,.opts button:not(.right),.mv{display:none!important}
   body{background:#fff;font-size:12pt}

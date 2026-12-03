@@ -12,7 +12,9 @@
   var P = store.get('gbd-fortschritt', {});
   function saveP(){ store.set('gbd-fortschritt', P); }
   function tp(id){ return P[id] || (P[id] = {}); }
-  function istFertig(id){ var p = P[id]; return !!(p && p.quiz && p.quiz.ok && p.sort); }
+  function uebAnzahl(id){ var t = GB.themen[id]; return t && t.aufgaben ? t.aufgaben.length : 0; }
+  function uebGeloest(id){ var p = P[id]; if (!p || !p.ueb) return 0; var n = 0; for (var k in p.ueb) if (p.ueb[k]) n++; return n; }
+  function istFertig(id){ var p = P[id]; if (!(p && p.quiz && p.quiz.ok && p.sort)) return false; var t = GB.themen[id]; return !t || uebGeloest(id) >= uebAnzahl(id); }
   var einfach = store.get('gbd-einfach', false);
 
   /* ---------- Hilfen ---------- */
@@ -42,9 +44,12 @@
   function ladeEpoche(e){
     return new Promise(function(res){
       if (!e || !e.datei || geladen[e.id]) return res();
-      var sc = document.createElement('script'); sc.src = 'data/' + e.datei;
-      sc.onload = sc.onerror = function(){ geladen[e.id] = true; res(); };
-      document.head.appendChild(sc);
+      var liste = [].concat(e.datei), offen = liste.length;
+      liste.forEach(function(d){
+        var sc = document.createElement('script'); sc.async = false; sc.src = 'data/' + d;
+        sc.onload = sc.onerror = function(){ if (--offen === 0){ geladen[e.id] = true; res(); } };
+        document.head.appendChild(sc);
+      });
     });
   }
   function ladeAlle(){ return Promise.all(GB.epochen.map(ladeEpoche)); }
@@ -207,6 +212,7 @@
     (t.vertiefung || []).forEach(function(v){
       h += '<details class="mehr"><summary>Mehr wissen: ' + esc(v.titel) + '</summary><div>' + v.text.map(function(p){ return '<p>' + fmt(p) + '</p>'; }).join('') + '</div></details>';
     });
+    if (t.wusstest) h += '<div class="box wusst"><span class="caption">Wusstest du?</span><ul>' + t.wusstest.map(function(w){ return '<li>' + fmt(w) + '</li>'; }).join('') + '</ul></div>';
     if (t.region) h += '<div class="box region"><span class="caption teal">Bei uns in Baden-Württemberg</span><h3>' + esc(t.region.titel) + '</h3><p>' + fmt(t.region.text) + '</p></div>';
     if (t.welt) h += '<div class="box welt"><span class="caption teal">Weltblick</span><h3>' + esc(t.welt.titel) + '</h3><p>' + fmt(t.welt.text) + '</p></div>';
     h += '</section>';
@@ -226,11 +232,19 @@
     }
     h += '<section id="merk" class="box merk"><span class="caption red">Merksatz</span><p>' + fmt(t.merksatz) + '</p></section>';
 
-    h += '<section id="aufgaben"><h2>Aufgaben</h2>';
-    h += '<div class="aufgabe" id="quiz"><h3><span class="nr">1</span> Quiz</h3><div data-quiz></div></div>';
-    h += '<div class="aufgabe" id="sort"><h3><span class="nr">2</span> Zeitstrahl ordnen</h3><p>' + fmt(t.sortieren.anweisung || 'Bringe die Ereignisse in die richtige zeitliche Reihenfolge – das älteste nach oben.') + '</p><div data-sort></div></div>';
-    h += '<div class="aufgabe"><h3><span class="nr">3</span> Ins Heft</h3><ol class="heft">' + t.heft.map(function(x){ return '<li>' + fmt(x) + '</li>'; }).join('') + '</ol></div>';
-    h += '</section><div data-done></div>';
+    var nr = 0;
+    h += '<section id="aufgaben"><h2>Aufgaben</h2><div class="teil"><span class="caption teal">A · Digital üben</span> <span class="muted">Alle lösen = Thema erledigt</span></div>';
+    h += '<div class="aufgabe" id="quiz"><h3><span class="nr">' + (++nr) + '</span> Quiz</h3><div data-quiz></div></div>';
+    h += '<div class="aufgabe" id="sort"><h3><span class="nr">' + (++nr) + '</span> Zeitstrahl ordnen</h3><p>' + fmt(t.sortieren.anweisung || 'Bringe die Ereignisse in die richtige zeitliche Reihenfolge – das älteste nach oben.') + '</p><div data-sort></div></div>';
+    (t.aufgaben || []).forEach(function(a, i){
+      h += '<div class="aufgabe"><h3><span class="nr">' + (++nr) + '</span> ' + esc(UEB_NAME[a.typ] || 'Übung') + (a.titel ? ': ' + esc(a.titel) : '') + '</h3>' + (a.anweisung ? '<p>' + fmt(a.anweisung) + '</p>' : '') + '<div data-ueb="' + i + '"></div></div>';
+    });
+    h += '<div data-done></div>';
+    h += '<div class="teil"><span class="caption red">B · Auf dein Blatt</span> <span class="muted">Ein eigenes Blatt oder ins Heft – zeige es deiner Lehrkraft</span></div>';
+    h += '<p class="stufen"><span class="stufe s1">● Basis</span> <span class="stufe s2">●● Standard</span> <span class="stufe s3">●●● Profi</span> – wähle mindestens eine Aufgabe, gern mehr.</p>';
+    h += '<div class="aufgabe blatt"><h3><span class="nr">' + (++nr) + '</span> Ins Heft <span class="stufe s1">●</span></h3><ol class="heft">' + t.heft.map(function(x){ return '<li>' + fmt(x) + '</li>'; }).join('') + '</ol></div>';
+    (t.blatt || []).forEach(function(b, i){ h += blattKarte(b, ++nr, id + '-' + i); });
+    h += '</section>';
 
     h += '<section id="nachweise" class="box"><span class="caption">Quellen und Weiterlesen</span><ul class="quellen">' + t.quellen.map(function(q){
       return '<li>' + (q.url ? '<a href="' + esc(q.url) + '" target="_blank" rel="noopener">' + esc(q.titel) + '</a>' : esc(q.titel)) + (q.info ? ' – ' + esc(q.info) : '') + '</li>';
@@ -244,7 +258,98 @@
     if (qh) qh.addEventListener('click', function(){ var d = app.querySelector('[data-quelle-hilfe]'); d.hidden = !d.hidden; });
     baueQuiz(app.querySelector('[data-quiz]'), t.quiz, id);
     baueSort(app.querySelector('[data-sort]'), t.sortieren.items, id);
+    (t.aufgaben || []).forEach(function(a, i){ baueUebung(app.querySelector('[data-ueb="' + i + '"]'), a, id, i); });
+    app.querySelectorAll('[data-druck]').forEach(function(b){ b.addEventListener('click', function(){
+      var karte = document.getElementById(b.dataset.druck);
+      karte.classList.add('druck-aktiv'); document.body.classList.add('druck-einzeln');
+      window.print();
+      setTimeout(function(){ karte.classList.remove('druck-aktiv'); document.body.classList.remove('druck-einzeln'); }, 500);
+    }); });
     zeigeDone(id);
+  }
+
+  /* ---------- Blatt-Aufgaben (analog) ---------- */
+  var BLATT = {
+    steckbrief: ['Steckbrief', '🪪'], plakat: ['Plakat', '🖼️'], textarbeit: ['Textarbeit', '📄'],
+    recherche: ['Recherche', '🔎'], schreiben: ['Schreibaufgabe', '✍️'], zeichnen: ['Zeichnen', '✏️']
+  };
+  function blattKarte(b, nr, kid){
+    var art = BLATT[b.typ] || ['Aufgabe', '📝'];
+    var st = b.stufe || 2;
+    var h = '<div class="aufgabe blatt" id="blatt-' + kid + '"><h3><span class="nr">' + nr + '</span> ' + art[1] + ' ' + esc(art[0]) + ': ' + esc(b.titel) +
+      ' <span class="stufe s' + st + '">' + '●●●'.slice(0, st) + '</span></h3>';
+    h += '<p>' + fmt(b.auftrag) + '</p>';
+    if (b.text) h += '<div class="lesetext">' + [].concat(b.text).map(function(p){ return '<p>' + fmt(p) + '</p>'; }).join('') + (b.herkunft ? '<p class="muted" style="font-size:.8rem">' + fmt(b.herkunft) + '</p>' : '') + '</div>';
+    if (b.schritte) h += '<ol class="schritte">' + b.schritte.map(function(x){ return '<li>' + fmt(x) + '</li>'; }).join('') + '</ol>';
+    if (b.felder) h += '<div class="vorlage"><div class="vorlage-kopf">' + esc(b.vorlageTitel || art[0]) + '</div>' + b.felder.map(function(f){ return '<div class="feld"><b>' + esc(f) + ':</b><span></span></div>'; }).join('') + '</div>';
+    if (b.kriterien) h += '<p><b>Darauf achten:</b></p><ul class="check">' + b.kriterien.map(function(x){ return '<li>' + fmt(x) + '</li>'; }).join('') + '</ul>';
+    if (b.fragen) h += '<p><b>Leitfragen:</b></p><ol>' + b.fragen.map(function(x){ return '<li>' + fmt(x) + '</li>'; }).join('') + '</ol>';
+    if (b.links) h += '<p><b>Gute Seiten zum Recherchieren:</b></p><ul class="quellen">' + b.links.map(function(l){ return '<li><a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.titel) + '</a>' + (l.info ? ' – ' + esc(l.info) : '') + '</li>'; }).join('') + '</ul>' +
+      '<p class="muted" style="font-size:.85rem">Notiere zu jeder Information, woher du sie hast (Seite + Datum). Schreibe nicht ab, sondern mit eigenen Worten.</p>';
+    h += '<button class="btn small ghost" type="button" data-druck="blatt-' + kid + '">Vorlage drucken</button></div>';
+    return h;
+  }
+
+  /* ---------- Digitale Übungen ---------- */
+  var UEB_NAME = {lueckentext: 'Lückentext', zuordnen: 'Zuordnen', richtigfalsch: 'Richtig oder falsch?', kategorien: 'Sortieren'};
+  function geloest(id, i){ var p = tp(id); p.ueb = p.ueb || {}; p.ueb[i] = true; saveP(); zeigeDone(id); }
+  function pruefButton(box, fn){
+    var w = document.createElement('div'); w.className = 'pruefen';
+    w.innerHTML = '<button type="button" class="btn small">Prüfen</button> <span role="status"></span>';
+    box.appendChild(w); w.querySelector('button').addEventListener('click', function(){ var r = fn(); w.querySelector('span').textContent = r; });
+  }
+  function optionen(liste, gewaehlt){
+    return '<option value="">– wählen –</option>' + liste.map(function(o){ return '<option' + (o === gewaehlt ? ' selected' : '') + '>' + esc(o) + '</option>'; }).join('');
+  }
+  function baueUebung(box, a, id, i){
+    if (a.typ === 'lueckentext'){
+      var luecken = [];
+      var html = esc(a.text).replace(/\{(.+?)\}/g, function(_, w){ luecken.push(w); return '%%' + (luecken.length - 1) + '%%'; });
+      var auswahl = shuffle(luecken.concat(a.extra || []).filter(function(x, k, arr){ return arr.indexOf(x) === k; }));
+      html = html.replace(/%%(\d+)%%/g, function(_, k){ return '<select class="gap" data-k="' + k + '" aria-label="Lücke ' + (+k + 1) + '">' + optionen(auswahl) + '</select>'; });
+      box.innerHTML = '<p class="lt">' + html + '</p>';
+      pruefButton(box, function(){
+        var ok = 0; box.querySelectorAll('.gap').forEach(function(sel){ var r = sel.value === luecken[+sel.dataset.k]; sel.classList.toggle('right', r); sel.classList.toggle('wrong', !r); if (r) ok++; });
+        if (ok === luecken.length){ geloest(id, i); return '✔ Alles richtig!'; }
+        return ok + ' von ' + luecken.length + ' richtig – korrigiere die roten Lücken.';
+      });
+    } else if (a.typ === 'zuordnen'){
+      var rechts = shuffle(a.paare.map(function(x){ return x[1]; }));
+      box.innerHTML = '<div class="zuo">' + a.paare.map(function(x, k){
+        return '<div class="zuo-zeile"><span class="zuo-l">' + fmt(x[0]) + '</span><select data-k="' + k + '" aria-label="Zuordnung zu ' + esc(x[0]) + '">' + optionen(rechts) + '</select></div>';
+      }).join('') + '</div>';
+      pruefButton(box, function(){
+        var ok = 0; box.querySelectorAll('select').forEach(function(sel){ var r = sel.value === a.paare[+sel.dataset.k][1]; sel.classList.toggle('right', r); sel.classList.toggle('wrong', !r); if (r) ok++; });
+        if (ok === a.paare.length){ geloest(id, i); return '✔ Alles richtig zugeordnet!'; }
+        return ok + ' von ' + a.paare.length + ' richtig.';
+      });
+    } else if (a.typ === 'richtigfalsch' || a.typ === 'kategorien'){
+      var kat = a.typ === 'richtigfalsch' ? ['richtig', 'falsch'] : a.kategorien;
+      var items = a.typ === 'richtigfalsch' ? a.aussagen.map(function(x){ return {t: x[0], k: x[1] ? 0 : 1, e: x[2]}; }) : shuffle(a.items.map(function(x){ return {t: x[0], k: x[1]}; }));
+      var antw = {};
+      box.innerHTML = '<div class="rf">' + items.map(function(x, k){
+        return '<div class="rf-zeile" data-k="' + k + '"><span class="rf-t">' + fmt(x.t) + '</span><span class="rf-b">' +
+          kat.map(function(c, ci){ return '<button type="button" class="opt" data-c="' + ci + '">' + esc(c) + '</button>'; }).join('') + '</span><div class="feedback" hidden></div></div>';
+      }).join('') + '</div>';
+      box.querySelectorAll('.rf-zeile').forEach(function(z){
+        z.querySelectorAll('button').forEach(function(b){ b.addEventListener('click', function(){
+          z.querySelectorAll('button').forEach(function(o){ o.classList.remove('sel', 'right', 'wrong'); });
+          b.classList.add('sel'); antw[z.dataset.k] = +b.dataset.c; z.querySelector('.feedback').hidden = true;
+        }); });
+      });
+      pruefButton(box, function(){
+        var ok = 0;
+        box.querySelectorAll('.rf-zeile').forEach(function(z){
+          var k = z.dataset.k, x = items[k], g = antw[k], sel = z.querySelector('button.sel');
+          if (g === undefined) return;
+          var r = g === x.k; if (r) ok++;
+          if (sel){ sel.classList.add(r ? 'right' : 'wrong'); }
+          if (x.e){ var fb = z.querySelector('.feedback'); fb.hidden = false; fb.innerHTML = (r ? '✔ ' : '✘ ') + fmt(x.e); }
+        });
+        if (ok === items.length){ geloest(id, i); return '✔ Alles richtig!'; }
+        return ok + ' von ' + items.length + ' richtig.';
+      });
+    }
   }
   function nextLink(s, next){
     if (!next) return '';
@@ -262,7 +367,7 @@
     var d = app.querySelector('[data-done]'); if (!d) return;
     if (istFertig(id) && !tp(id).datum){ tp(id).datum = new Date().toLocaleDateString('de-DE'); saveP(); }
     d.innerHTML = istFertig(id) ? '<div class="done-banner" role="status">✔ Thema erledigt – stark!</div><p>' + aktNext + '</p>' :
-      '<p class="muted" style="font-size:.9rem">Erledigt ist ein Thema, wenn du das Quiz bestanden (mind. 75 %) und den Zeitstrahl richtig geordnet hast. Die Heftaufgabe zeigst du deiner Lehrkraft.</p>';
+      '<p class="muted" style="font-size:.9rem">Fortschritt: Quiz ' + (P[id] && P[id].quiz && P[id].quiz.ok ? '✔' : '–') + ' · Zeitstrahl ' + (P[id] && P[id].sort ? '✔' : '–') + ' · Übungen ' + uebGeloest(id) + '/' + uebAnzahl(id) + '. Erledigt ist das Thema, wenn alles im Teil A gelöst ist.</p>';
   }
 
   function baueQuiz(box, fragen, id){
@@ -371,7 +476,15 @@
           '<p><b>Quiz:</b></p><ol>' + t.quiz.map(function(q){ return '<li>' + fmt(q.f) + ' → <b>' + fmt(q.a[q.r]) + '</b></li>'; }).join('') + '</ol>' +
           '<p><b>Zeitstrahl:</b> ' + t.sortieren.items.slice().sort(function(a, b){ return a.j - b.j; }).map(function(x){ return esc(x.t) + ' (' + esc(x.jt) + ')'; }).join(' → ') + '</p>' +
           (t.quelle ? '<p><b>Quellenarbeit – Erwartungshorizont:</b> ' + fmt(t.quelle.hilfe) + '</p>' : '') +
-          (t.heftLoesung ? '<p><b>Heftaufträge – Erwartungshorizont:</b> ' + fmt(t.heftLoesung) + '</p>' : '');
+          (t.heftLoesung ? '<p><b>Heftaufträge – Erwartungshorizont:</b> ' + fmt(t.heftLoesung) + '</p>' : '') +
+          (t.aufgaben || []).map(function(a){
+            var l = a.typ === 'lueckentext' ? (a.text.match(/\{(.+?)\}/g) || []).map(function(x){ return x.slice(1, -1); }).join(' · ')
+              : a.typ === 'zuordnen' ? a.paare.map(function(x){ return x[0] + ' → ' + x[1]; }).join(' · ')
+              : a.typ === 'richtigfalsch' ? a.aussagen.map(function(x, k){ return (k + 1) + ') ' + (x[1] ? 'r' : 'f'); }).join(' ')
+              : a.items.map(function(x){ return x[0] + ' → ' + a.kategorien[x[1]]; }).join(' · ');
+            return '<p><b>' + esc(UEB_NAME[a.typ]) + (a.titel ? ' (' + esc(a.titel) + ')' : '') + ':</b> ' + fmt(l) + '</p>';
+          }).join('') +
+          (t.blatt || []).filter(function(b){ return b.erwartung; }).map(function(b){ return '<p><b>' + esc((BLATT[b.typ] || ['Aufgabe'])[0]) + ' „' + esc(b.titel) + '“ – Erwartung:</b> ' + fmt(b.erwartung) + '</p>'; }).join('');
       });
       h += '</section>';
     });
@@ -405,11 +518,11 @@
       '<button class="btn small ghost" type="button" onclick="window.print()">Drucken / als PDF sichern</button></section>';
     var summe = 0;
     GB.epochen.forEach(function(e){
-      var ids = themenVon(e).filter(function(id){ return P[id] && (P[id].quiz || P[id].sort); });
+      var ids = themenVon(e).filter(function(id){ return P[id] && (P[id].quiz || P[id].sort || P[id].ueb); });
       if (!ids.length) return;
-      h += '<section class="panel"><h2>' + esc(e.titel) + '</h2><div style="overflow-x:auto"><table><thead><tr><th>Thema</th><th>Quiz</th><th>Zeitstrahl</th><th>Erledigt</th></tr></thead><tbody>' +
+      h += '<section class="panel"><h2>' + esc(e.titel) + '</h2><div style="overflow-x:auto"><table><thead><tr><th>Thema</th><th>Quiz</th><th>Zeitstrahl</th><th>Übungen</th><th>Erledigt</th></tr></thead><tbody>' +
         ids.map(function(id){ var p = P[id]; if (istFertig(id)) summe++;
-          return '<tr><td>' + esc(STUB[id].titel) + '</td><td>' + (p.quiz ? p.quiz.richtig + '/' + p.quiz.von : '–') + '</td><td>' + (p.sort ? '✔' : '–') + '</td><td>' + (istFertig(id) ? '✔ ' + esc(p.datum || '') : '') + '</td></tr>'; }).join('') +
+          return '<tr><td>' + esc(STUB[id].titel) + '</td><td>' + (p.quiz ? p.quiz.richtig + '/' + p.quiz.von : '–') + '</td><td>' + (p.sort ? '✔' : '–') + '</td><td>' + uebGeloest(id) + '/' + uebAnzahl(id) + '</td><td>' + (istFertig(id) ? '✔ ' + esc(p.datum || '') : '') + '</td></tr>'; }).join('') +
         '</tbody></table></div></section>';
     });
     if (!summe && h.indexOf('<table') < 0) h += talk('Hier erscheint deine Übersicht, sobald du die ersten Aufgaben gelöst hast. <a href="#/">Los geht\'s!</a>');
@@ -426,7 +539,7 @@
     var bedarf = Promise.resolve();
     if (parts[0] === 'epoche') bedarf = ladeEpoche(epoche(parts[1]));
     else if (parts[0] === 'thema' && STUB[parts[1]]) bedarf = ladeEpoche(epoche(STUB[parts[1]].epoche));
-    else if (parts[0] === 'glossar' || parts[0] === 'lexikon' || parts[0] === 'lehrer') bedarf = ladeAlle();
+    else if (parts[0] === 'glossar' || parts[0] === 'lexikon' || parts[0] === 'lehrer' || parts[0] === 'lernstand' || !h) bedarf = ladeAlle();
     bedarf.then(function(){
       if (!h) renderMakro();
       else if (parts[0] === 'epoche') renderEpoche(parts[1]);

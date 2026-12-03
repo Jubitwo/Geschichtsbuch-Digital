@@ -6,7 +6,11 @@ Interaktive Lernseite für Geschichte, Klasse 6–10 (Bildungsplan Baden-Württe
 
 - **Makro-Zeitstrahl** (Startseite): alle Epochen mit den Zeitenwenden dazwischen
 - **Meso-Zeitstrahl** (`#/epoche/...`): eine Epoche mit ihren Abschnitten und Themen
-- **Mikro** (`#/thema/...`): ein Thema mit Text, einfacher Sprache, Vertiefung, Fundstücken (Bildern), Quellenarbeit, Lexikon, Merksatz, Quiz, Zeitstrahl-Sortieraufgabe, Heftauftrag und Quellenangaben
+- **Mikro** (`#/thema/...`): ein Thema mit Text, einfacher Sprache, Vertiefung, „Wusstest du?“, Fundstücken (Bildern), Quellenarbeit, Lexikon, Merksatz und Quellenangaben
+- **Aufgaben je Thema**
+  - **A · Digital üben** (wird automatisch geprüft): Quiz, Zeitstrahl ordnen, Lückentext, Zuordnen, Richtig/Falsch, Kategorien sortieren. Sind alle gelöst, gilt das Thema als „erledigt“.
+  - **B · Auf dein Blatt** (in drei Niveaustufen ● ●● ●●●): Heftauftrag, Steckbrief, Plakat, Textarbeit, Recherche mit geprüften Seiten, Schreib- und Zeichenaufgaben. Jede Aufgabe lässt sich einzeln als Vorlage drucken.
+- **Mein Lernstand** (`#/lernstand`): Übersicht für Schülerinnen und Schüler zum Vorzeigen oder Drucken
 - **Zeitenwenden** (`#/wende/...`): Ereignisse, die eine neue Epoche langsam einläuten, mit einem Vergleich von vorher und nachher
 - **Lehrerbereich** (`#/lehrer`, Code bei der Lehrkraft): Lösungen, Erwartungshorizonte und Stundenhinweise
 
@@ -17,7 +21,7 @@ Der Lernfortschritt wird nur lokal im Browser gespeichert. Es gibt keine Anmeldu
 | Epoche | Status |
 |---|---|
 | Vorspann | ✅ ausgearbeitet |
-| Ur- und Frühgeschichte | ✅ ausgearbeitet (10 Themen) |
+| Ur- und Frühgeschichte | ✅ ausgearbeitet (12 Themen, 68 digitale Übungen, 50 Blatt-Aufgaben) |
 | alle weiteren Epochen | 🧩 Gerüst mit Titel und Kurzbeschreibung; wird chronologisch ausgearbeitet |
 
 ## Bilder laden (einmalig und nach jeder neuen Epoche)
@@ -30,7 +34,7 @@ Beim ersten Start blockiert macOS das Skript eventuell. Dann mit Rechtsklick →
 
 ## Neue Themen ergänzen
 
-Jedes ausgearbeitete Thema ist ein Objekt `GB.themen['id'] = {...}` in einer Datei `data/themen-<epoche>.js`. Die ID muss in `data/epochen.js` vorkommen.
+Jedes ausgearbeitete Thema ist ein Objekt `GB.themen['id'] = {...}` in einer Datei `data/themen-<epoche>.js`. Die ID muss in `data/epochen.js` vorkommen, und die Datei muss bei der Epoche unter `datei:` eingetragen sein. Zusätzliche Übungen stehen in `data/aufgaben-<epoche>.js`.
 Neue Bilder kommen nach `data/bilder.js`, danach „Bilder laden“ erneut ausführen.
 
 ## Veröffentlichen
