@@ -98,7 +98,7 @@ GB.themen['gt-mauer'] = {
 
 GB.themen['gt-europa'] = {
   mira:'Dreimal in 70 Jahren haben Deutschland und Frankreich gegeneinander Krieg geführt. Und dann? Werden sie die engsten Partner in Europa. 1962 spricht der französische Präsident Charles de Gaulle im Schlosshof von Ludwigsburg zur deutschen Jugend – auf Deutsch. Die Jugendlichen jubeln. So wird aus Feindschaft Freundschaft.',
-  bilder:['roemische_vertraege','de_gaulle_ludwigsburg'],
+  bilder:['eu_flagge'],
   text:[
     '## Nie wieder Krieg',
     'Nach zwei Weltkriegen wollten viele Politiker Europa so verbinden, dass ein Krieg zwischen den Ländern unmöglich wird. Am **9. Mai 1950** schlug der französische Außenminister **Robert Schuman** vor, die deutsche und französische Kohle- und Stahlproduktion – die Grundlage jeder Rüstung – unter eine gemeinsame Behörde zu stellen. Daraus entstand **1951** die **Europäische Gemeinschaft für Kohle und Stahl** (EGKS, „Montanunion“) mit sechs Staaten: Frankreich, Bundesrepublik, Italien, Belgien, Niederlande und Luxemburg. Der 9. Mai ist heute der **Europatag**.',
@@ -132,7 +132,7 @@ GB.themen['gt-europa'] = {
   ],
   quelle:{
     titel:'Die Schuman-Erklärung (9. Mai 1950)',
-    bild:'roemische_vertraege',
+    bild:'eu_flagge',
     text:'Der Weltfriede kann nicht gewahrt werden ohne schöpferische Anstrengungen, die der Größe der Bedrohung entsprechen. … Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung: Es wird durch konkrete Tatsachen entstehen, die zunächst eine Solidarität der Tat schaffen. … Die Zusammenlegung der Kohlen- und Stahlproduktion … wird jeden Krieg zwischen Frankreich und Deutschland nicht nur undenkbar, sondern materiell unmöglich machen.',
     herkunft:'Erklärung von Robert Schuman, Paris, 9. Mai 1950; gekürzt, nach der deutschen Übersetzung der EU.',
     fragen:['Was schlägt Schuman vor?', 'Warum gerade Kohle und Stahl?', 'Was meint er mit „Solidarität der Tat“?', 'Ist sein Plan aufgegangen? Begründe.'],
@@ -190,7 +190,7 @@ GB.themen['gt-europa'] = {
 
 GB.themen['gt-wandel'] = {
   mira:'1968: Studierende demonstrieren gegen den Vietnamkrieg und fragen ihre Eltern: Was habt ihr in der NS-Zeit gemacht? 1970 kniet ein deutscher Bundeskanzler in Warschau vor einem Denkmal nieder. 1975 besetzen Bauern und Studenten in Wyhl am Kaiserstuhl einen Bauplatz für ein Atomkraftwerk. Die Gesellschaft verändert sich – nicht immer ohne Streit.',
-  bilder:['kniefall','wyhl'],
+  bilder:['wyhl'],
   text:[
     '## Die 68er-Bewegung',
     'In den 1960er-Jahren protestierten in vielen Ländern junge Menschen, vor allem Studierende. Sie kritisierten den **Vietnamkrieg** der USA, verkrustete Strukturen an Universitäten („Unter den Talaren – Muff von 1000 Jahren“) und eine Gesellschaft, die ihnen zu autoritär war. Besonders wichtig in Deutschland: Sie fragten die Generation ihrer Eltern nach deren Rolle im **Nationalsozialismus**. Als 1967 in Berlin der Student **Benno Ohnesorg** bei einer Demonstration von einem Polizisten erschossen wurde, radikalisierte sich die Bewegung. 1968 wurde ihr Wortführer **Rudi Dutschke** bei einem Attentat schwer verletzt.',
@@ -225,7 +225,6 @@ GB.themen['gt-wandel'] = {
   ],
   quelle:{
     titel:'Der Kniefall von Warschau',
-    bild:'kniefall',
     einleitung:'Am 7. Dezember 1970 legte Bundeskanzler Willy Brandt am Denkmal für die Helden des Warschauer Ghettos einen Kranz nieder. Dann kniete er – für alle überraschend – etwa eine halbe Minute schweigend nieder. Das Denkmal erinnert an den Aufstand der Juden im Warschauer Ghetto 1943.',
     fragen:['Beschreibe die Szene: Wer, wo, was?', 'Was wollte Brandt mit dieser Geste ausdrücken?', 'Eine Umfrage ergab 1970, dass fast die Hälfte der Westdeutschen den Kniefall „übertrieben“ fand. Warum wohl?', 'Wie wird der Kniefall heute bewertet?'],
     hilfe:'Bundeskanzler Brandt kniet vor dem Ghetto-Denkmal in Warschau, umgeben von Politikern und Fotografen. Ausdruck von Scham, Demut, Bitte um Vergebung für deutsche Verbrechen – obwohl er selbst als Hitler-Gegner im Exil war. Viele Deutsche wollten sich 1970 nicht mit Schuld konfrontieren; Vertriebene waren gegen die Anerkennung der Grenzen. Heute gilt der Kniefall als eines der wichtigsten Symbole der Versöhnung.'

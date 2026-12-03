@@ -94,7 +94,7 @@ GB.themen['gt-bw'] = {
 
 GB.themen['gt-wirtschaftswunder'] = {
   mira:'Zehn Jahre nach Kriegsende: In Westdeutschland gibt es Kühlschränke, Fernseher, Urlaub in Italien – und den VW Käfer. Man nennt das „Wirtschaftswunder“. Aber ohne Hunderttausende Arbeiterinnen und Arbeiter aus Italien, Griechenland und der Türkei wäre es nicht möglich gewesen. Viele kamen nach Stuttgart, Sindelfingen und auf die Alb – und blieben.',
-  bilder:['kaefer','gastarbeiter'],
+  bilder:['kaefer'],
   text:[
     '## Soziale Marktwirtschaft',
     'Wirtschaftsminister **Ludwig Erhard** (CDU) setzte auf die **Soziale Marktwirtschaft**: Unternehmen konkurrieren frei miteinander, Preise bilden sich auf dem Markt – aber der Staat sorgt für sozialen Ausgleich, etwa durch Renten, Kündigungsschutz und Sozialhilfe, und verhindert Monopole. Erhards Motto: „**Wohlstand für alle**“.',
@@ -129,7 +129,6 @@ GB.themen['gt-wirtschaftswunder'] = {
   ],
   quelle:{
     titel:'Arbeitslosigkeit und Gastarbeiter in Zahlen',
-    bild:'gastarbeiter',
     einleitung:'Arbeitslosenquote in der Bundesrepublik: 1950: 11,0 % · 1955: 5,6 % · 1960: 1,3 % · 1965: 0,7 %. Zahl der ausländischen Beschäftigten: 1955: ca. 80.000 · 1960: ca. 280.000 · 1964: ca. 1 Million · 1973: ca. 2,6 Millionen (Angaben gerundet, Bundesagentur für Arbeit / Statistisches Bundesamt).',
     fragen:['Beschreibe die Entwicklung beider Zahlenreihen.', 'Wie hängen sie zusammen?', 'Warum nannte man die Menschen „Gastarbeiter“? Was ist an diesem Wort problematisch?', 'Was weißt du über Familien in deiner Umgebung, die damals nach Deutschland kamen?'],
     hilfe:'Arbeitslosigkeit sinkt stark bis zur Vollbeschäftigung; ausländische Beschäftigte steigen stark. Zusammenhang: Weil es fast keine Arbeitslosen mehr gab und die Wirtschaft wuchs, warb man Arbeitskräfte im Ausland an. „Gast“ = man erwartete, dass sie wieder gehen; problematisch, weil viele blieben, Teil der Gesellschaft wurden, aber lange nicht so behandelt wurden (Wohnheime, wenig Integration, Diskriminierung). Eigene Erfahrungen: wertschätzend sammeln.'

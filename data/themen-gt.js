@@ -193,7 +193,7 @@ GB.themen['gt-kalterkrieg'] = {
 
 GB.themen['gt-zweistaaten'] = {
   mira:'1948 kann man in den Westsektoren Berlins nur noch mit dem Flugzeug Lebensmittel bringen – die Sowjetunion hat alle Wege abgeriegelt. Ein Jahr später gibt es zwei deutsche Staaten. Und zwei Männer aus dem Südwesten schreiben am Grundgesetz mit: Carlo Schmid aus Tübingen und Theodor Heuss aus Brackenheim, der erste Bundespräsident.',
-  bilder:['luftbruecke','grundgesetz'],
+  bilder:['luftbruecke'],
   text:[
     '## Die Währungsreform',
     'Die Reichsmark war nach dem Krieg kaum noch etwas wert. In den Westzonen wurde am **20. Juni 1948** die **D-Mark** eingeführt. Jeder bekam zunächst 40 DM „Kopfgeld“. Fast über Nacht waren die Schaufenster wieder voll – Händler hatten Waren zurückgehalten, bis es gutes Geld gab. Gleichzeitig hob **Ludwig Erhard** viele Preisvorschriften auf. Die Sowjetunion reagierte mit einer eigenen Währungsreform in ihrer Zone.',
@@ -229,7 +229,6 @@ GB.themen['gt-zweistaaten'] = {
   ],
   quelle:{
     titel:'Aus dem Grundgesetz (1949)',
-    bild:'grundgesetz',
     text:'Art. 1 (1): Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt. … Art. 3 (2): Männer und Frauen sind gleichberechtigt. … Art. 20 (1): Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat. (2): Alle Staatsgewalt geht vom Volke aus. … Art. 79 (3): Eine Änderung dieses Grundgesetzes, durch welche … die in den Artikeln 1 und 20 niedergelegten Grundsätze berührt werden, ist unzulässig.',
     herkunft:'Grundgesetz für die Bundesrepublik Deutschland vom 23. Mai 1949; Auszüge. Amtliches Werk, gemeinfrei.',
     fragen:['Warum steht die Menschenwürde ganz am Anfang?', 'Was bedeutet Art. 79 Abs. 3 („Ewigkeitsklausel“)?', 'Welche Lehren aus Weimar und der NS-Zeit erkennst du?', 'Vergleiche Art. 3 Abs. 2 mit der Weimarer Verfassung (Art. 109).'],

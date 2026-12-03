@@ -1088,5 +1088,149 @@ GB.credits = {
   "urheber": "Fotograf unbekannt, restauriert von Adam Cuerden",
   "lizenz": "Public domain",
   "lizenzUrl": ""
+ },
+ "potsdam_1945": {
+  "lokal": "img/potsdam_1945.jpg",
+  "datei": "Potsdam conference 1945-8.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Potsdam_conference_1945-8.jpg",
+  "urheber": "US Army Signal Corps (National Archives)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "truemmerfrauen": {
+  "lokal": "img/truemmerfrauen.jpg",
+  "datei": "Trümmerfrauen-Denkmal Mannheim 2018.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Tr%C3%BCmmerfrauen-Denkmal_Mannheim_2018.jpg",
+  "urheber": "Doovele",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "eiserner_vorhang": {
+  "lokal": "img/eiserner_vorhang.jpg",
+  "datei": "Iron Curtain map.svg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Iron_Curtain_map.svg",
+  "urheber": "Sémhur (Wikimedia Commons)",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kuba_krise": {
+  "lokal": "img/kuba_krise.jpg",
+  "datei": "Aerial photo of an SA-2 site in cuba 1.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_an_SA-2_site_in_cuba_1.jpg",
+  "urheber": "US-Luftaufklärung (National Security Archive)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "luftbruecke": {
+  "lokal": "img/luftbruecke.jpg",
+  "datei": "C-54landingattemplehof.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg",
+  "urheber": "Henry Ries / USAF",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "bw_wappen": {
+  "lokal": "img/bw_wappen.jpg",
+  "datei": "Coat of arms of Baden-Württemberg (lesser).svg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lesser_coat_of_arms_of_Baden-W%C3%BCrttemberg.svg",
+  "urheber": "Bedřich Meinhard",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "reinhold_maier": {
+  "lokal": "img/reinhold_maier.jpg",
+  "datei": "Freiburg Rathaus; Empfang der Stuttgarter Regierung in Freiburg; Presseempfang im Rathaus; Ministerpräsident Dr. R. Maier, Oberbürgermeister Dr. Hoffm - W134Nr.022204a - Willy Pragher (cropped).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Freiburg_Rathaus;_Empfang_der_Stuttgarter_Regierung_in_Freiburg;_Presseempfang_im_Rathaus;_Ministerpr%C3%A4sident_Dr._R._Maier,_Oberb%C3%BCrgermeister_Dr._Hoffm_-_W134Nr.022204a_-_Willy_Pragher_(cropped).jpg",
+  "urheber": "Willy Pragher (Landesarchiv Baden-Württemberg)",
+  "lizenz": "CC BY 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en"
+ },
+ "kaefer": {
+  "lokal": "img/kaefer.jpg",
+  "datei": "VW Kaefer Polizei.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:VW_Kaefer_Polizei.jpg",
+  "urheber": "KarleHorn",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "17juni": {
+  "lokal": "img/17juni.jpg",
+  "datei": "Bundesarchiv B 145 Bild-F005191-0040, Berlin, Aufstand, sowjetischer Panzer.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F005191-0040,_Berlin,_Aufstand,_sowjetischer_Panzer.jpg",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "stasi_akten": {
+  "lokal": "img/stasi_akten.jpg",
+  "datei": "Stasi-Unterlagen-Archiv Erfurt.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Stasi-Unterlagen-Archiv_Erfurt.jpg",
+  "urheber": "Robert von Oliva (naruciakk)",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "mauer_1961": {
+  "lokal": "img/mauer_1961.jpg",
+  "datei": "Bundesarchiv Bild 173-1321, Berlin, Mauerbau.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_173-1321,_Berlin,_Mauerbau.jpg",
+  "urheber": "Helmut J. Wolf",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "mauer_berlin": {
+  "lokal": "img/mauer_berlin.jpg",
+  "datei": "Berlinermauer.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+  "urheber": "Noir",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "wyhl": {
+  "lokal": "img/wyhl.jpg",
+  "datei": "Wyhl 02.650.n.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Wyhl_02.650.n.jpg",
+  "urheber": "User Luftfahrer on de.wikipedia",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "gandhi": {
+  "lokal": "img/gandhi.jpg",
+  "datei": "Mahatma-Gandhi, studio, 1931.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+  "urheber": "Elliott & Fry",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "nkrumah": {
+  "lokal": "img/nkrumah.jpg",
+  "datei": "Kwame Nkrumah (JFKWHP-AR6409-A).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Kwame_Nkrumah_(JFKWHP-AR6409-A).jpg",
+  "urheber": "Abbie Rowe",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "mauerfall": {
+  "lokal": "img/mauerfall.jpg",
+  "datei": "BerlinWall-BrandenburgGate.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
+  "urheber": "Sue Ream, photographer (San Francisco, California)",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "montagsdemo": {
+  "lokal": "img/montagsdemo.jpg",
+  "datei": "Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1023-022,_Leipzig,_Montagsdemonstration.jpg",
+  "urheber": "Friedrich Gahlbeck",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "eu_flagge": {
+  "lokal": "img/eu_flagge.svg",
+  "datei": "eigene Zeichnung",
+  "seite": "",
+  "urheber": "eigene Zeichnung für diese Lernseite (Motiv gemeinfrei)",
+  "lizenz": "gemeinfrei",
+  "lizenzUrl": ""
  }
 };

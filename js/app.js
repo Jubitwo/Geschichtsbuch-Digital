@@ -72,7 +72,7 @@
     var src = c && c.lokal ? c.lokal : 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(b.datei) + '?width=900';
     var credit = c
       ? 'Bild: ' + esc(c.urheber || 'unbekannt') + ' · Lizenz: ' + (c.lizenzUrl ? '<a href="' + esc(c.lizenzUrl) + '" target="_blank" rel="noopener">' + esc(c.lizenz) + '</a>' : esc(c.lizenz || 'siehe Dateiseite')) +
-        ' · Quelle: <a href="' + esc(c.seite) + '" target="_blank" rel="noopener">Wikimedia Commons</a>'
+        (c.seite ? ' · Quelle: <a href="' + esc(c.seite) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' : '')
       : 'Quelle: <a href="' + commonsSeite(b.datei) + '" target="_blank" rel="noopener">Wikimedia Commons, Datei „' + esc(b.datei) + '“</a> (Urheber und Lizenz auf der Dateiseite)';
     return '<figure class="fund"><span class="caption fund-label">' + esc(label || 'Fundstück') + '</span><div class="imgwrap">' +
       '<img loading="lazy" src="' + esc(src) + '" alt="' + esc(b.alt) + '" onerror="this.outerHTML=\'<div class=imgfail>Bild noch nicht geladen – Lehrkraft: „Bilder laden“ ausführen.</div>\'">' +
@@ -444,10 +444,10 @@
     setEp(null);
     var rows = Object.keys(GB.bilder).map(function(k){
       var b = GB.bilder[k], c = (GB.credits || {})[k];
-      return '<tr><td>' + esc(b.titel.replace(/\*\*/g, '')) + '</td><td>' + (c ? esc(c.urheber) : '–') + '</td><td>' + (c ? esc(c.lizenz) : 'siehe Dateiseite') + '</td><td><a href="' + esc(c ? c.seite : commonsSeite(b.datei)) + '" target="_blank" rel="noopener">' + esc(c ? c.datei : b.datei) + '</a></td></tr>';
+      return '<tr><td>' + esc(b.titel.replace(/\*\*/g, '')) + '</td><td>' + (c ? esc(c.urheber) : '–') + '</td><td>' + (c ? esc(c.lizenz) : 'siehe Dateiseite') + '</td><td>' + ((c && !c.seite) ? esc(c.datei) : '<a href="' + esc(c ? c.seite : commonsSeite(b.datei)) + '" target="_blank" rel="noopener">' + esc(c ? c.datei : b.datei) + '</a>') + '</td></tr>';
     }).join('');
     app.innerHTML = '<section class="panel"><span class="caption">Nachweise</span><h1>Bild- und Textquellen</h1>' +
-      '<p>Alle Fotos stammen von <b>Wikimedia Commons</b> und stehen unter freien Lizenzen oder sind gemeinfrei. Die Zeichnungen (Mira, Symbole, Gestaltung) sind eigene Werke dieser Seite. ' +
+      '<p>Alle Fotos stammen von <b>Wikimedia Commons</b> und stehen unter freien Lizenzen oder sind gemeinfrei. Die Zeichnungen (Mira, Symbole, Europaflagge, Gestaltung) sind eigene Werke dieser Seite. ' +
       'Die Texte wurden für diese Lernseite selbst geschrieben; die verwendeten Quellen stehen am Ende jedes Themas.</p>' +
       '<div style="overflow-x:auto"><table><thead><tr><th>Bild</th><th>Urheber</th><th>Lizenz</th><th>Datei</th></tr></thead><tbody>' + rows + '</tbody></table></div></section>';
   }

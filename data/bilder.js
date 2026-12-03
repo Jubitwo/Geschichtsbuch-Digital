@@ -873,38 +873,35 @@ GB.bilder =
  "potsdam_1945": {
   "datei": "Potsdam conference 1945-8.jpg",
   "suche": "Potsdam Conference 1945 Attlee Truman Stalin",
-  "alt": "Schwarz-Weiß-Foto: drei Staatsmänner sitzen nebeneinander, dahinter Berater",
-  "titel": "**Potsdamer Konferenz** 1945: Attlee, Truman und Stalin (sitzend)."
+  "alt": "Farbfoto: drei Staatsmänner in Korbsesseln, dahinter vier Männer",
+  "titel": "**Potsdamer Konferenz** 1945: Attlee, Truman und Stalin (sitzend), dahinter ihre Berater.",
+  "urheber": "US Army Signal Corps (National Archives)"
  },
  "truemmerfrauen": {
   "datei": "Bundesarchiv Bild 183-W0910-305, Berlin, Trümmerfrauen.jpg",
   "suche": "Trümmerfrauen 1945 Schutt Ziegel",
-  "alt": "Schwarz-Weiß-Foto: Frauen räumen Ziegelsteine aus Trümmern",
-  "titel": "**Trümmerfrauen** beim Wegräumen von Schutt nach dem Krieg. Bundesarchiv."
+  "alt": "Steinernes Denkmal mit Reliefs und einer Inschrift auf einer Wiese",
+  "titel": "**Trümmerfrauen-Denkmal in Mannheim** – es erinnert an die Frauen, die nach 1945 den Schutt der zerstörten Städte wegräumten."
  },
  "eiserner_vorhang": {
   "datei": "Iron Curtain map.svg",
   "suche": "Iron Curtain map Europe NATO Warsaw Pact",
   "alt": "Karte Europas mit einer Trennlinie zwischen Ost und West",
-  "titel": "**Der „Eiserne Vorhang“** – Karte der Blöcke in Europa im Kalten Krieg."
+  "titel": "**Der „Eiserne Vorhang“** – Karte der Blöcke in Europa im Kalten Krieg.",
+  "urheber": "Sémhur (Wikimedia Commons)"
  },
  "kuba_krise": {
   "datei": "Soviet-R-12-nuclear-ballistic-missile.jpg",
   "suche": "Cuban missile crisis aerial photo missile site 1962",
-  "alt": "Luftaufnahme einer Raketenstellung",
-  "titel": "**Kubakrise 1962**: Aufklärungsfoto einer sowjetischen Raketenstellung auf Kuba."
+  "alt": "Schwarz-Weiß-Luftaufnahme einer Stellung mit sternförmig angeordneten Wegen",
+  "titel": "**Kubakrise 1962**: US-Luftaufnahme einer sowjetischen Flugabwehrstellung (SA-2) auf Kuba.",
+  "urheber": "US-Luftaufklärung (National Security Archive)"
  },
  "luftbruecke": {
   "datei": "C-54landingattemplehof.jpg",
   "suche": "Berlin airlift C-54 Tempelhof children watching",
   "alt": "Schwarz-Weiß-Foto: Kinder beobachten ein landendes Flugzeug",
   "titel": "**Berliner Luftbrücke** 1948: Berliner Kinder beobachten ein landendes „Rosinenbomber“-Flugzeug am Flughafen Tempelhof."
- },
- "grundgesetz": {
-  "datei": "Bundesarchiv Bild 183-R0119-0500-001, Bonn, Unterzeichnung des Grundgesetzes.jpg",
-  "suche": "Unterzeichnung Grundgesetz 23. Mai 1949 Adenauer",
-  "alt": "Schwarz-Weiß-Foto: Ein Mann unterzeichnet an einem Tisch ein Dokument",
-  "titel": "**Konrad Adenauer unterzeichnet das Grundgesetz** am 23. Mai 1949 in Bonn. Bundesarchiv."
  },
  "bw_wappen": {
   "datei": "Coat of arms of Baden-Württemberg (lesser).svg",
@@ -915,32 +912,28 @@ GB.bilder =
  "reinhold_maier": {
   "datei": "Reinhold Maier.jpg",
   "suche": "Reinhold Maier Ministerpräsident 1952",
-  "alt": "Schwarz-Weiß-Porträt eines Mannes mit Brille",
-  "titel": "**Reinhold Maier** (1889–1971), erster Ministerpräsident Baden-Württembergs."
+  "alt": "Schwarz-Weiß-Porträt eines lächelnden Mannes mit Brille",
+  "titel": "**Reinhold Maier** (1889–1971), erster Ministerpräsident Baden-Württembergs – hier bei einem Besuch in Freiburg. Foto: Willy Pragher, Landesarchiv Baden-Württemberg.",
+  "urheber": "Willy Pragher (Landesarchiv Baden-Württemberg)"
  },
  "kaefer": {
   "datei": "VW Käfer 1950.jpg",
   "suche": "VW Käfer 1950er",
-  "alt": "Ein runder Kleinwagen aus den 1950er-Jahren",
-  "titel": "**VW Käfer** – Symbol des Wirtschaftswunders."
- },
- "gastarbeiter": {
-  "datei": "Bundesarchiv B 145 Bild-F017790-0012, Köln-Deutz, Ankunft Armando Rodrigues.jpg",
-  "suche": "Armando Rodrigues millionster Gastarbeiter 1964 Moped",
-  "alt": "Schwarz-Weiß-Foto: Ein Mann sitzt auf einem Moped, umringt von Menschen",
-  "titel": "**Armando Rodrigues de Sá** aus Portugal wird 1964 als millionster „Gastarbeiter“ in Köln-Deutz mit einem Moped begrüßt. Bundesarchiv."
+  "alt": "Grün-weißer Käfer mit Blaulicht und Aufschrift Polizei",
+  "titel": "**VW Käfer** als Polizeiwagen – heute ein Oldtimer. Der Käfer war das Symbol des Wirtschaftswunders."
  },
  "17juni": {
   "datei": "Bundesarchiv B 145 Bild-F005191-0040, Berlin, Aufstand, sowjetischer Panzer.jpg",
   "suche": "17. Juni 1953 Berlin Panzer Steine",
   "alt": "Schwarz-Weiß-Foto: Menschen werfen Steine auf einen Panzer",
-  "titel": "**Volksaufstand am 17. Juni 1953** in Ost-Berlin: Demonstranten und sowjetische Panzer. Bundesarchiv."
+  "titel": "**Volksaufstand am 17. Juni 1953** in Ost-Berlin: Demonstranten und sowjetische Panzer. Bundesarchiv.",
+  "urheber": "unbekannter Fotograf (Bundesarchiv)"
  },
  "stasi_akten": {
   "datei": "Stasi-Unterlagen Archiv Akten.jpg",
   "suche": "Stasi-Unterlagen Archiv Akten Regale",
-  "alt": "Lange Regale voller Aktenordner",
-  "titel": "**Stasi-Akten** im Archiv – heute im Bundesarchiv zugänglich."
+  "alt": "Langes Verwaltungsgebäude hinter einer Wiese",
+  "titel": "**Stasi-Unterlagen-Archiv in Erfurt** – hier lagern Akten der Staatssicherheit, die heute jeder Betroffene einsehen kann."
  },
  "mauer_1961": {
   "datei": "Bundesarchiv Bild 173-1321, Berlin, Mauerbau.jpg",
@@ -954,29 +947,11 @@ GB.bilder =
   "alt": "Mauer mit Wachturm und Todesstreifen",
   "titel": "**Die Berliner Mauer** mit Todesstreifen und Wachturm (1980er-Jahre)."
  },
- "roemische_vertraege": {
-  "datei": "Bundesarchiv Bild 183-46172-0003, Rom, Unterzeichnung der Römischen Verträge.jpg",
-  "suche": "Unterzeichnung Römische Verträge 1957 Kapitol",
-  "alt": "Schwarz-Weiß-Foto: Männer unterzeichnen an einem langen Tisch",
-  "titel": "**Unterzeichnung der Römischen Verträge** am 25. März 1957 in Rom."
- },
- "de_gaulle_ludwigsburg": {
-  "datei": "Bundesarchiv B 145 Bild-F013909-0006, Ludwigsburg, Rede de Gaulle.jpg",
-  "suche": "de Gaulle Ludwigsburg 1962 Rede Jugend",
-  "alt": "Schwarz-Weiß-Foto: Ein Mann spricht vor einer großen Menschenmenge im Schlosshof",
-  "titel": "**Charles de Gaulle spricht im Schloss Ludwigsburg** zur deutschen Jugend (9. September 1962). Bundesarchiv."
- },
- "kniefall": {
-  "datei": "Bundesarchiv B 145 Bild-F031406-0017, Warschau, Kniefall von Willy Brandt.jpg",
-  "suche": "Kniefall Willy Brandt Warschau 1970",
-  "alt": "Schwarz-Weiß-Foto: Ein Mann kniet vor einem Denkmal mit Kranz",
-  "titel": "**Kniefall von Willy Brandt** am Denkmal für die Helden des Warschauer Ghettos, 7. Dezember 1970. Bundesarchiv."
- },
  "wyhl": {
   "datei": "Wyhl 1975 Bauplatzbesetzung.jpg",
   "suche": "Wyhl 1975 Atomkraftwerk Protest Bauplatz",
-  "alt": "Foto: Demonstranten auf einem Bauplatz am Waldrand",
-  "titel": "**Bauplatzbesetzung in Wyhl** am Kaiserstuhl 1975."
+  "alt": "Luftbild eines Dorfes zwischen Feldern",
+  "titel": "**Wyhl am Kaiserstuhl** aus der Luft (heute). In der Nähe sollte 1975 ein Atomkraftwerk gebaut werden – es wurde nach den Protesten nie errichtet."
  },
  "gandhi": {
   "datei": "Mahatma-Gandhi, studio, 1931.jpg",
@@ -993,14 +968,20 @@ GB.bilder =
  "mauerfall": {
   "datei": "BerlinWall-BrandenburgGate.jpg",
   "suche": "Berlin Wall fall November 1989 Brandenburg Gate people on wall",
-  "alt": "Foto: Menschen stehen und feiern auf der Mauer vor dem Brandenburger Tor",
-  "titel": "**Mauerfall**: Menschen feiern im November 1989 auf der Mauer vor dem Brandenburger Tor."
+  "alt": "Foto: Menschenmenge auf der bemalten Mauer, dahinter das Brandenburger Tor",
+  "titel": "**Mauerfall**: Menschen auf und vor der Mauer am Brandenburger Tor im November 1989."
  },
  "montagsdemo": {
   "datei": "Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
   "suche": "Montagsdemonstration Leipzig Oktober 1989",
   "alt": "Schwarz-Weiß-Foto einer großen Demonstration mit Transparenten",
   "titel": "**Montagsdemonstration in Leipzig** im Oktober 1989. Bundesarchiv."
+ },
+ "eu_flagge": {
+  "datei": "",
+  "alt": "Blaue Flagge mit einem Kreis aus zwölf goldenen Sternen",
+  "titel": "**Die Europaflagge**: zwölf goldene Sterne auf blauem Grund – Symbol für Einheit und Vollkommenheit (seit 1955 Flagge des Europarats, seit 1985 der Europäischen Gemeinschaften).",
+  "urheber": "eigene Zeichnung für diese Lernseite"
  }
 }
 ;
