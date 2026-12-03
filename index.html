@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geschichtsbuch digital – Zeitreise durch die Menschheitsgeschichte</title>
+<meta name="description" content="Interaktive Lernseite für Geschichte Klasse 6–10 (Baden-Württemberg): von den ersten Menschen bis heute, mit Zeitstrahlen, Quellen und Aufgaben.">
+<meta name="theme-color" content="#1b1b1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect x=%224%22 y=%224%22 width=%2256%22 height=%2256%22 fill=%22%23e3a72f%22 stroke=%22%231b1b1f%22 stroke-width=%226%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Impact,sans-serif%22 font-size=%2228%22 text-anchor=%22middle%22 fill=%22%231b1b1f%22%3EGB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#/" aria-label="Zur Startseite">
+    <span class="logo-mark">GB</span>
+    <span class="logo-text">Geschichtsbuch<b>digital</b></span>
+  </a>
+  <nav class="topnav">
+    <button id="einfachBtn" class="toggle" type="button" aria-pressed="false" title="Texte in einfacher Sprache anzeigen">Einfache Sprache</button>
+    <a href="#/lernstand">Mein Stand</a>
+    <a href="#/glossar">Lexikon</a>
+    <a href="#/bildnachweis">Quellen</a>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">
+  <p>Geschichtsbuch digital · Lernseite für Geschichte Kl. 6–10 (Bildungsplan Baden-Württemberg 2016)</p>
+  <p><a href="#/hilfe">So lernst du hier</a> · <a href="#/lernstand">Mein Lernstand</a> · <a href="#/lehrer">Lehrerbereich</a> · <a href="#/bildnachweis">Bild- und Textnachweise</a> · <button type="button" id="resetBtn" class="linkbtn">Fortschritt zurücksetzen</button></p>
+</footer>
+<noscript><p style="padding:2rem">Bitte JavaScript aktivieren, um das Geschichtsbuch zu nutzen.</p></noscript>
+<script src="data/epochen.js"></script>
+<script src="data/bilder.js"></script>
+<script src="data/bildnachweis.js"></script>
+<script src="js/figuren.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

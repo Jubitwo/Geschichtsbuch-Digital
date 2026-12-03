@@ -1,0 +1,38 @@
+# Geschichtsbuch digital
+
+Interaktive Lernseite für Geschichte, Klasse 6–10 (Bildungsplan Baden-Württemberg 2016). Sie führt von den ersten Menschen bis heute und ist für das Selbstlernen am Handy, Tablet oder PC gedacht.
+
+## Aufbau
+
+- **Makro-Zeitstrahl** (Startseite): alle Epochen mit den Zeitenwenden dazwischen
+- **Meso-Zeitstrahl** (`#/epoche/...`): eine Epoche mit ihren Abschnitten und Themen
+- **Mikro** (`#/thema/...`): ein Thema mit Text, einfacher Sprache, Vertiefung, Fundstücken (Bildern), Quellenarbeit, Lexikon, Merksatz, Quiz, Zeitstrahl-Sortieraufgabe, Heftauftrag und Quellenangaben
+- **Zeitenwenden** (`#/wende/...`): Ereignisse, die eine neue Epoche langsam einläuten, mit einem Vergleich von vorher und nachher
+- **Lehrerbereich** (`#/lehrer`, Code bei der Lehrkraft): Lösungen, Erwartungshorizonte und Stundenhinweise
+
+Der Lernfortschritt wird nur lokal im Browser gespeichert. Es gibt keine Anmeldung und keine externen Schriften oder Tracker.
+
+## Stand
+
+| Epoche | Status |
+|---|---|
+| Vorspann | ✅ ausgearbeitet |
+| Ur- und Frühgeschichte | ✅ ausgearbeitet (10 Themen) |
+| alle weiteren Epochen | 🧩 Gerüst mit Titel und Kurzbeschreibung; wird chronologisch ausgearbeitet |
+
+## Bilder laden (einmalig und nach jeder neuen Epoche)
+
+Doppelklicke im Finder auf **„Bilder laden.command“**. Alternativ funktioniert auch `python3 tools/bilder_laden.py` im Terminal.
+Das Skript lädt alle Bilder aus `data/bilder.js` von Wikimedia Commons in den Ordner `img/`. Urheber und Lizenz trägt es automatisch in `data/bildnachweis.js` ein.
+Meldet das Skript „per Suche gefunden, bitte prüfen“, dann einfach kurz ansehen, ob das Bild passt.
+
+Beim ersten Start blockiert macOS das Skript eventuell. Dann mit Rechtsklick → „Öffnen“ starten.
+
+## Neue Themen ergänzen
+
+Jedes ausgearbeitete Thema ist ein Objekt `GB.themen['id'] = {...}` in einer Datei `data/themen-<epoche>.js`. Die ID muss in `data/epochen.js` vorkommen.
+Neue Bilder kommen nach `data/bilder.js`, danach „Bilder laden“ erneut ausführen.
+
+## Veröffentlichen
+
+Neues Repository **Geschichtsbuch-Digital** bei GitHub (jubitwo) anlegen, alle Dateien hochladen und unter Settings → Pages den Branch `main` aktivieren.

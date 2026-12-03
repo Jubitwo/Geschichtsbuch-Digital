@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Lädt alle Bilder aus data/bilder.js von Wikimedia Commons herunter,
+speichert sie in img/ und schreibt Urheber + Lizenz nach data/bildnachweis.js.
+
+Aufruf (im Projektordner):  python3 tools/bilder_laden.py
+Optionen:  --neu   lädt auch schon vorhandene Bilder erneut
+Nur Python-Standardbibliothek, keine Installation nötig.
+"""
+import json, os, re, sys, time, html, urllib.parse, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+API = "https://commons.wikimedia.org/w/api.php"
+UA = "GeschichtsbuchDigital/1.0 (Schul-Lernseite; Kontakt ueber GitHub jubitwo)"
+BREITE = 1200
+
+
+def get_json(params):
+    params = dict(params, format="json", formatversion="2")
+    url = API + "?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def info_titel(titel):
+    d = get_json({"action": "query", "titles": "File:" + titel, "prop": "imageinfo",
+                  "iiprop": "url|extmetadata|mime", "iiurlwidth": BREITE})
+    p = d.get("query", {}).get("pages", [{}])[0]
+    if p.get("missing") or not p.get("imageinfo"):
+        return None
+    return p
+
+
+def info_suche(suche):
+    d = get_json({"action": "query", "generator": "search", "gsrsearch": suche + " filetype:bitmap",
+                  "gsrnamespace": "6", "gsrlimit": "1", "prop": "imageinfo",
+                  "iiprop": "url|extmetadata|mime", "iiurlwidth": BREITE})
+    pages = d.get("query", {}).get("pages", [])
+    return pages[0] if pages and pages[0].get("imageinfo") else None
+
+
+def text(meta, key):
+    v = (meta.get(key) or {}).get("value", "")
+    v = re.sub(r"<[^>]+>", "", v)
+    return html.unescape(v).strip()
+
+
+def main():
+    neu = "--neu" in sys.argv
+    src = open(os.path.join(ROOT, "data", "bilder.js"), encoding="utf-8").read()
+    body = src[src.index("GB.bilder"):]
+    bilder = json.loads(body[body.index("{"):body.rindex("}") + 1])
+    os.makedirs(os.path.join(ROOT, "img"), exist_ok=True)
+    nachweis_pfad = os.path.join(ROOT, "data", "bildnachweis.js")
+    credits = {}
+    if os.path.exists(nachweis_pfad) and not neu:
+        alt = open(nachweis_pfad, encoding="utf-8").read()
+        m = re.search(r"GB\.credits\s*=\s*(\{.*\})\s*;", alt, re.S)
+        if m:
+            credits = json.loads(m.group(1))
+
+    probleme = []
+    for key, b in bilder.items():
+        if key in credits and os.path.exists(os.path.join(ROOT, credits[key]["lokal"])) and not neu:
+            print("✓ vorhanden:", key)
+            continue
+        try:
+            p = info_titel(b["datei"])
+            quelle = "Datei"
+            if p is None:
+                p = info_suche(b["suche"])
+                quelle = "SUCHE"
+            if p is None:
+                probleme.append(key + ": nichts gefunden")
+                print("✗", key, "– nichts gefunden")
+                continue
+            ii = p["imageinfo"][0]
+            meta = ii.get("extmetadata", {})
+            mime = ii.get("mime", "image/jpeg")
+            ext = {"image/png": ".png", "image/gif": ".gif", "image/webp": ".webp"}.get(mime, ".jpg")
+            lokal = "img/" + key + ext
+            req = urllib.request.Request(ii.get("thumburl") or ii["url"], headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r, open(os.path.join(ROOT, lokal), "wb") as f:
+                f.write(r.read())
+            credits[key] = {
+                "lokal": lokal,
+                "datei": p["title"].replace("File:", "", 1),
+                "seite": ii.get("descriptionurl", ""),
+                "urheber": text(meta, "Artist") or "unbekannt",
+                "lizenz": text(meta, "LicenseShortName") or "siehe Dateiseite",
+                "lizenzUrl": text(meta, "LicenseUrl"),
+            }
+            hinweis = "  ← per Suche gefunden, bitte prüfen!" if quelle == "SUCHE" else ""
+            print("↓", key, "→", credits[key]["datei"], "|", credits[key]["lizenz"], hinweis)
+            if quelle == "SUCHE":
+                probleme.append(key + ": per Suche ersetzt durch „" + credits[key]["datei"] + "“ – bitte Bild prüfen")
+            time.sleep(0.5)
+        except Exception as e:  # Netzwerkfehler etc.
+            probleme.append(key + ": " + str(e))
+            print("✗", key, e)
+
+    with open(nachweis_pfad, "w", encoding="utf-8") as f:
+        f.write("/* Automatisch erzeugt von tools/bilder_laden.py – nicht von Hand bearbeiten. */\n")
+        f.write("window.GB = window.GB || {};\nGB.credits = ")
+        f.write(json.dumps(credits, ensure_ascii=False, indent=1))
+        f.write(";\n")
+    print("\nFertig:", len(credits), "Bilder mit Nachweis gespeichert.")
+    if probleme:
+        print("\nBitte prüfen:")
+        for p in probleme:
+            print(" -", p)
+
+
+if __name__ == "__main__":
+    main()
