@@ -184,11 +184,12 @@ GB.epochen = [
   ]
 },
 {
-  id:'weimar', titel:'Erster Weltkrieg und Weimarer Republik', farbe:'#7c7f5b', von:1914, bis:1933,
+  id:'weimar', datei:['themen-wk.js','themen-wr.js','themen-wr-2.js'], titel:'Erster Weltkrieg und Weimarer Republik', farbe:'#7c7f5b', von:1914, bis:1933,
   zeitText:'1914 – 1933',
   kurz:'Der erste industrialisierte Krieg, das Ende der Monarchie und Deutschlands erste Demokratie – mit vielen Feinden.',
   beginn:'Das Attentat von **Sarajevo** im Juni 1914 löst eine Krise aus, die in einen Weltkrieg mündet.',
   ende:'Wirtschaftskrise und Feinde der Demokratie zerstören die Republik; am **30. Januar 1933** wird Hitler Reichskanzler.',
+  mira:'Nur 19 Jahre – aber was für welche! Ein Weltkrieg, ein Kaiser, der flieht, Frauen, die zum ersten Mal wählen, Geld, das nichts mehr wert ist, Radio und Kino – und am Ende eine Demokratie, die zerstört wird. Achte darauf, <b>warum</b> die erste deutsche Demokratie scheiterte. Diese Frage ist bis heute wichtig.',
   abschnitte:[
     {id:'wk1', titel:'Erster Weltkrieg', zeitText:'1914 – 1918', themen:[
       T('wk1-verlauf',1914,'1914 – 1918','Der Erste Weltkrieg','Ursachen, Verlauf, Folgen der „Urkatastrophe des 20. Jahrhunderts“.'),
