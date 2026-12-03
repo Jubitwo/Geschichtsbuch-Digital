@@ -158,11 +158,12 @@ GB.epochen = [
   ]
 },
 {
-  id:'revolutionen', titel:'Revolutionen und Industrie: das 19. Jahrhundert', farbe:'#b5603f', von:1789, bis:1914,
+  id:'revolutionen', datei:['themen-rv.js','themen-rv-2.js','themen-rv-3.js','themen-rv-4.js'], titel:'Revolutionen und Industrie: das 19. Jahrhundert', farbe:'#b5603f', von:1789, bis:1914,
   zeitText:'1789 – 1914',
   kurz:'Freiheit, Nation und Maschinen: Revolutionen verändern Politik und Arbeit, ein deutscher Nationalstaat entsteht.',
   beginn:'Die **Französische Revolution** 1789 stellt die Ständegesellschaft auf den Kopf; zur gleichen Zeit beginnt in England die **Industrialisierung**.',
   ende:'Nationalismus, Wettrüsten und Bündnisse führen **1914 in den Ersten Weltkrieg**.',
+  mira:'Jetzt wird es schnell! In gut hundert Jahren ändert sich mehr als in den tausend Jahren davor: Könige verlieren ihre Macht, Fabriken und Eisenbahnen verändern das Leben, Deutschland wird ein Staat. Achte auf zwei Wörter, die dich durch das ganze Jahrhundert begleiten: <b>Einheit</b> und <b>Freiheit</b>. Und auf eine dunkle Seite: Europa unterwirft die Welt.',
   abschnitte:[
     {id:'revolution', titel:'Revolution und Napoleon', zeitText:'1789 – 1815', themen:[
       T('rv-frankreich',1789,'1789 – 1799','Die Französische Revolution','Bastille, Menschenrechte, Terror: Freiheit, Gleichheit, Brüderlichkeit.'),

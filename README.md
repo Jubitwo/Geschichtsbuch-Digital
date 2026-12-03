@@ -26,6 +26,7 @@ Der Lernfortschritt wird nur lokal im Browser gespeichert. Es gibt keine Anmeldu
 | Antike | ✅ ausgearbeitet (12 Themen, Griechenland und Rom, Limes in BW) |
 | Mittelalter | ✅ ausgearbeitet (14 Themen, u. a. Reichenau, Burgen der Alb, Reichsstädte, Weltblick) |
 | Frühe Neuzeit | ✅ ausgearbeitet (10 Themen, u. a. Bauernkrieg in Oberschwaben, Ludwigsburg/Karlsruhe, Schiller und Schubart, Sklavenhandel, USA) |
+| 19. Jahrhundert | ✅ ausgearbeitet (10 Themen, u. a. Entstehung von Baden und Württemberg, Revolution 1848/49 in Baden, Benz/Daimler/Bosch, Kolonialismus und Völkermord an Herero und Nama) |
 | alle weiteren Epochen | 🧩 Gerüst mit Titel und Kurzbeschreibung; wird chronologisch ausgearbeitet |
 
 ## Bilder laden (einmalig und nach jeder neuen Epoche)

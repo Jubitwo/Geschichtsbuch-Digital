@@ -605,6 +605,126 @@ GB.bilder =
   "suche": "Boston Tea Party lithograph Currier",
   "alt": "Druck: Männer werfen Kisten von einem Schiff ins Wasser",
   "titel": "**Boston Tea Party** – Lithografie von Nathaniel Currier (1846)."
+ },
+ "bastille": {
+  "datei": "Anonymous - Prise de la Bastille.jpg",
+  "suche": "Prise de la Bastille 1789 painting Carnavalet",
+  "alt": "Gemälde: Rauch über einer Festung, Menschenmenge greift an",
+  "titel": "**Sturm auf die Bastille am 14. Juli 1789** – zeitgenössisches Gemälde, Musée Carnavalet, Paris."
+ },
+ "menschenrechte_1789": {
+  "datei": "Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+  "suche": "Déclaration des droits de l homme 1789 Le Barbier",
+  "alt": "Gemälde einer Tafel mit dem Text der Menschenrechtserklärung",
+  "titel": "**Die Erklärung der Menschen- und Bürgerrechte** von 1789, Gemälde von Jean-Jacques-François Le Barbier, Musée Carnavalet."
+ },
+ "napoleon_alpen": {
+  "datei": "Jacques-Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg",
+  "suche": "David Napoleon Crossing the Alps Malmaison",
+  "alt": "Gemälde: Reiter auf sich aufbäumendem Pferd in den Bergen",
+  "titel": "**„Bonaparte überquert den Großen Sankt Bernhard“** – Gemälde von Jacques-Louis David (1801), Schloss Malmaison."
+ },
+ "code_civil": {
+  "datei": "Code civil 1804.png",
+  "suche": "Code civil des Français 1804 title page",
+  "alt": "Titelseite eines alten französischen Gesetzbuchs",
+  "titel": "**Titelseite des Code civil** (1804)."
+ },
+ "koenig_friedrich": {
+  "datei": "Friedrich I. (Württemberg).jpg",
+  "suche": "König Friedrich I. von Württemberg Gemälde",
+  "alt": "Gemaltes Porträt eines beleibten Königs in Uniform",
+  "titel": "**König Friedrich I. von Württemberg** (reg. 1797–1816), Gemälde von Johann Baptist Seele."
+ },
+ "karte_suedwesten_1810": {
+  "datei": "Map-WK-1810.svg",
+  "suche": "Karte Baden Württemberg Hohenzollern 1810",
+  "alt": "Historische Karte der Staaten im Südwesten Deutschlands",
+  "titel": "**Der Südwesten nach der Neuordnung** – Karte der Staaten Baden, Württemberg und Hohenzollern (um 1810)."
+ },
+ "wiener_kongress": {
+  "datei": "Congress of Vienna.PNG",
+  "suche": "Congress of Vienna Isabey",
+  "alt": "Zeichnung einer Versammlung vornehm gekleideter Herren",
+  "titel": "**Der Wiener Kongress** – nach einer Zeichnung von Jean-Baptiste Isabey (1815)."
+ },
+ "hambacher_fest": {
+  "datei": "Hambacher Fest 1832.jpg",
+  "suche": "Hambacher Fest 1832 Zug zum Schloss",
+  "alt": "Druck: Menschenmenge mit Fahnen zieht zu einer Burgruine",
+  "titel": "**Zug zum Hambacher Schloss** am 27. Mai 1832 – kolorierte Federlithografie."
+ },
+ "paulskirche": {
+  "datei": "Nationalversammlung in der Paulskirche 1848.jpg",
+  "suche": "Nationalversammlung Paulskirche 1848 Lithographie",
+  "alt": "Bild eines runden Saals voller Abgeordneter",
+  "titel": "**Die Nationalversammlung in der Frankfurter Paulskirche** 1848 – zeitgenössische Lithografie."
+ },
+ "hecker": {
+  "datei": "Friedrich Hecker.jpg",
+  "suche": "Friedrich Hecker 1848 portrait",
+  "alt": "Porträt eines Mannes mit Bart und breitem Hut",
+  "titel": "**Friedrich Hecker** (1811–1881), Anführer des badischen Aufstands 1848."
+ },
+ "kaiserproklamation": {
+  "datei": "Wernerprokla.jpg",
+  "suche": "Anton von Werner Kaiserproklamation Versailles 1885",
+  "alt": "Gemälde: Offiziere jubeln einem Kaiser auf einer Bühne im Spiegelsaal zu",
+  "titel": "**Die Proklamierung des Deutschen Kaiserreiches** am 18. Januar 1871 – Gemälde von Anton von Werner (Fassung 1885), Bismarck-Museum Friedrichsruh."
+ },
+ "bismarck": {
+  "datei": "Bundesarchiv Bild 146-2005-0057, Otto von Bismarck.jpg",
+  "suche": "Otto von Bismarck Foto 1890",
+  "alt": "Schwarz-Weiß-Foto eines Mannes mit Schnurrbart in Uniform",
+  "titel": "**Otto von Bismarck** (1815–1898), Foto um 1890. Bundesarchiv."
+ },
+ "dampfmaschine": {
+  "datei": "Maquina vapor Watt ETSIIM.jpg",
+  "suche": "Watt steam engine museum",
+  "alt": "Große historische Dampfmaschine mit Schwungrad",
+  "titel": "**Dampfmaschine nach dem Prinzip von James Watt** (Museumsstück, Madrid)."
+ },
+ "benz_motorwagen": {
+  "datei": "Benz Patent Motorwagen 1886.jpg",
+  "suche": "Benz Patent-Motorwagen 1886",
+  "alt": "Dreirädriges frühes Automobil",
+  "titel": "**Benz Patent-Motorwagen Nummer 1** (1886) – Nachbau im Museum."
+ },
+ "kinderarbeit": {
+  "datei": "Addie card, 12-year-old spinner in a cotton mill.jpg",
+  "suche": "Lewis Hine Addie Card spinner",
+  "alt": "Schwarz-Weiß-Foto eines Mädchens an einer Spinnmaschine",
+  "titel": "**Addie Card, 12 Jahre alt, Spinnerin in einer Baumwollfabrik** – Foto von Lewis Hine (USA, 1910). Library of Congress."
+ },
+ "arbeiterwohnung": {
+  "datei": "Heinrich Zille Wohnungsnot.jpg",
+  "suche": "Berliner Hinterhof Mietskaserne um 1900 Foto",
+  "alt": "Foto eines engen Hinterhofs zwischen hohen Mietshäusern",
+  "titel": "**Hinterhof einer Berliner Mietskaserne** um 1900."
+ },
+ "koepenick": {
+  "datei": "Wilhelm Voigt.jpg",
+  "suche": "Hauptmann von Köpenick Wilhelm Voigt",
+  "alt": "Foto eines älteren Mannes in Offiziersuniform",
+  "titel": "**Wilhelm Voigt**, der „Hauptmann von Köpenick“, in Uniform (Foto nach 1906)."
+ },
+ "wilhelm2": {
+  "datei": "Kaiser Wilhelm II. of Germany - 1902.jpg",
+  "suche": "Kaiser Wilhelm II portrait 1902",
+  "alt": "Foto eines Kaisers mit hochgezwirbeltem Schnurrbart in Uniform",
+  "titel": "**Kaiser Wilhelm II.** (reg. 1888–1918), Foto 1902."
+ },
+ "berliner_konferenz": {
+  "datei": "Kongokonferenz.jpg",
+  "suche": "Berliner Kongokonferenz 1884 Illustration",
+  "alt": "Zeichnung: Männer an einem Tisch vor einer großen Afrikakarte",
+  "titel": "**Die Berliner Kongokonferenz** 1884 – zeitgenössische Illustration."
+ },
+ "kolonien_karte": {
+  "datei": "Colonisation 1914.png",
+  "suche": "colonial empires 1914 map",
+  "alt": "Weltkarte mit den Kolonialreichen in verschiedenen Farben",
+  "titel": "**Die Kolonialreiche um 1914** – Weltkarte."
  }
 }
 ;
