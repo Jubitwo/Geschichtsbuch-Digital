@@ -206,11 +206,13 @@ GB.epochen = [
   ]
 },
 {
-  id:'ns', titel:'Nationalsozialismus und Zweiter Weltkrieg', farbe:'#5a5a5a', von:1933, bis:1945,
+  id:'ns', datei:['themen-ns.js','themen-ns-2.js','themen-ns-3.js'], titel:'Nationalsozialismus und Zweiter Weltkrieg', farbe:'#5a5a5a', von:1933, bis:1945,
   zeitText:'1933 – 1945',
   kurz:'Diktatur, Verfolgung, Krieg und Völkermord: das dunkelste Kapitel der deutschen Geschichte – und warum wir uns erinnern.',
   beginn:'Mit der Ernennung Hitlers zum Reichskanzler am 30. Januar 1933 beginnt der Umbau zur **Diktatur**.',
   ende:'Mit der **bedingungslosen Kapitulation** der Wehrmacht am 8. Mai 1945 endet der Krieg in Europa.',
+  mira:'Diese Epoche ist anders als die anderen. Hier geht es um Verbrechen, die Menschen anderen Menschen angetan haben – geplant, mitten in Europa, auch in unseren Dörfern und Städten. Wir schauen genau hin: Wie konnte das geschehen? Wer hat mitgemacht, wer hat weggesehen, wer hat sich gewehrt? Nimm dir Zeit. Und wenn dich etwas sehr beschäftigt, sprich mit deiner Lehrkraft oder mit jemandem, dem du vertraust.',
+  miraStimmung:'ernst',
   abschnitte:[
     {id:'diktatur', titel:'Die Diktatur', zeitText:'1933 – 1939', themen:[
       T('ns-macht',1933,'1933/34','Die Errichtung der Diktatur','Reichstagsbrand, Ermächtigungsgesetz, Gleichschaltung.'),

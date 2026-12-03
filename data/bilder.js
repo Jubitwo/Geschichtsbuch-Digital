@@ -800,6 +800,96 @@ GB.bilder =
   "suche": "Wahlplakate 1932 Reichstagswahl Berlin",
   "alt": "Schwarz-Weiß-Foto einer Litfaßsäule mit Plakaten, davor Passanten",
   "titel": "**Wahlplakate an einer Litfaßsäule in Berlin** (um 1930). Foto: Carl Weinrother, Bundesarchiv."
+ },
+ "ermaechtigungsgesetz": {
+  "datei": "Bundesarchiv Bild 102-14439, Berlin, Reichstagssitzung, Rede Adolf Hitler.jpg",
+  "suche": "Krolloper 23. März 1933 Reichstagssitzung Ermächtigungsgesetz",
+  "alt": "Schwarz-Weiß-Foto eines Sitzungssaals mit Hakenkreuzfahne",
+  "titel": "**Reichstagssitzung in der Krolloper** am 23. März 1933, bei der das Ermächtigungsgesetz beschlossen wurde. Bundesarchiv."
+ },
+ "buecherverbrennung": {
+  "datei": "Bundesarchiv Bild 102-14597, Berlin, Opernplatz, Bücherverbrennung.jpg",
+  "suche": "Bücherverbrennung 10. Mai 1933 Opernplatz Berlin",
+  "alt": "Schwarz-Weiß-Foto: Menschen stehen um ein großes Feuer",
+  "titel": "**Bücherverbrennung** auf dem Berliner Opernplatz am 10. Mai 1933. Bundesarchiv."
+ },
+ "hitlerjugend": {
+  "datei": "Bundesarchiv Bild 133-075, Hitlerjugend.jpg",
+  "suche": "Hitlerjugend Marsch Fahnen Bundesarchiv",
+  "alt": "Schwarz-Weiß-Foto marschierender Jugendlicher in Uniform",
+  "titel": "**Marschierende Hitlerjugend** in den 1930er-Jahren. Bundesarchiv."
+ },
+ "volksempfaenger": {
+  "datei": "Volksempfänger VE 301 W.jpg",
+  "suche": "Volksempfänger VE 301 Radio",
+  "alt": "Altes schwarzes Radiogerät aus Bakelit",
+  "titel": "**Volksempfänger VE 301** – das billige Radio für die NS-Propaganda (Museumsstück)."
+ },
+ "boykott_1933": {
+  "datei": "Bundesarchiv Bild 102-14468, Berlin, NS-Boykott gegen jüdische Geschäfte.jpg",
+  "suche": "Boykott jüdischer Geschäfte 1. April 1933 SA Schild",
+  "alt": "Schwarz-Weiß-Foto: SA-Männer mit Schildern vor einem Geschäft",
+  "titel": "**SA-Männer vor einem jüdischen Geschäft** beim Boykott am 1. April 1933 in Berlin. Bundesarchiv."
+ },
+ "synagoge_1938": {
+  "datei": "Siegen Synagoge 1938.jpg",
+  "suche": "brennende Synagoge November 1938 Foto",
+  "alt": "Schwarz-Weiß-Foto einer brennenden Synagoge",
+  "titel": "**Brennende Synagoge** während der Novemberpogrome 1938."
+ },
+ "polen_1939": {
+  "datei": "Bundesarchiv Bild 183-51909-0003, Polen, Schlagbaum, Grenzübergang.jpg",
+  "suche": "1. September 1939 Wehrmacht Schlagbaum Polen",
+  "alt": "Schwarz-Weiß-Foto: Soldaten reißen einen Grenzbalken nieder",
+  "titel": "**Deutsche Soldaten entfernen einen polnischen Grenzschlagbaum** (Propagandafoto, September 1939). Bundesarchiv."
+ },
+ "stalingrad": {
+  "datei": "Bundesarchiv Bild 183-E0406-0022-011, Russland, Kesselschlacht Stalingrad.jpg",
+  "suche": "Stalingrad 1943 Ruinen Soldaten",
+  "alt": "Schwarz-Weiß-Foto zerstörter Häuser in Stalingrad",
+  "titel": "**Stalingrad 1942/43** – Ruinen der umkämpften Stadt. Bundesarchiv."
+ },
+ "auschwitz_tor": {
+  "datei": "Auschwitz-Birkenau main track.JPG",
+  "suche": "Auschwitz Birkenau Torhaus Gleis",
+  "alt": "Langes Backsteingebäude mit Torbogen, auf das Bahngleise zuführen",
+  "titel": "**Das Torhaus von Auschwitz-Birkenau** (heutiges Foto). Durch dieses Tor fuhren die Deportationszüge."
+ },
+ "grafeneck": {
+  "datei": "Gedenkstätte Grafeneck.jpg",
+  "suche": "Gedenkstätte Grafeneck Gomadingen",
+  "alt": "Gedenkstätte mit Steintafeln und Bäumen",
+  "titel": "**Gedenkstätte Grafeneck** bei Gomadingen auf der Schwäbischen Alb."
+ },
+ "elser": {
+  "datei": "Georg Elser.jpg",
+  "suche": "Georg Elser Foto",
+  "alt": "Schwarz-Weiß-Porträt eines jungen Mannes",
+  "titel": "**Georg Elser** (1903–1945) aus Königsbronn."
+ },
+ "stauffenberg": {
+  "datei": "Claus von Stauffenberg (1907-1944).jpg",
+  "suche": "Claus Schenk Graf von Stauffenberg Porträt",
+  "alt": "Schwarz-Weiß-Porträt eines Offiziers",
+  "titel": "**Claus Schenk Graf von Stauffenberg** (1907–1944)."
+ },
+ "scholl_denkmal": {
+  "datei": "Denkmal Weiße Rose München.jpg",
+  "suche": "Weiße Rose Denkmal Geschwister-Scholl-Platz Flugblätter Boden",
+  "alt": "In den Boden eingelassene Nachbildungen von Flugblättern",
+  "titel": "**Denkmal für die Weiße Rose** vor der Ludwig-Maximilians-Universität München: Flugblätter, in das Pflaster eingelassen."
+ },
+ "kapitulation": {
+  "datei": "Bundesarchiv Bild 183-R77799, Berlin-Karlshorst, Kapitulation, Keitel.jpg",
+  "suche": "Keitel Unterzeichnung Kapitulation Karlshorst 1945",
+  "alt": "Schwarz-Weiß-Foto: Ein Offizier unterzeichnet ein Dokument an einem Tisch",
+  "titel": "**Unterzeichnung der bedingungslosen Kapitulation** in Berlin-Karlshorst, Nacht zum 9. Mai 1945. Bundesarchiv."
+ },
+ "stuttgart_1945": {
+  "datei": "Stuttgart 1945.jpg",
+  "suche": "Stuttgart 1945 zerstörte Innenstadt Luftaufnahme",
+  "alt": "Schwarz-Weiß-Foto einer zerstörten Stadt",
+  "titel": "**Die zerstörte Stuttgarter Innenstadt** 1945."
  }
 }
 ;
