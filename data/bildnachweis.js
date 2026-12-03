@@ -768,5 +768,141 @@ GB.credits = {
   "urheber": "Nathaniel Currier",
   "lizenz": "Public domain",
   "lizenzUrl": ""
+ },
+ "bastille": {
+  "lokal": "img/bastille.jpg",
+  "datei": "Anonymous - Prise de la Bastille.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg",
+  "urheber": "unbekannter Maler",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "menschenrechte_1789": {
+  "lokal": "img/menschenrechte_1789.jpg",
+  "datei": "Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+  "urheber": "Jean-Jacques-François Le Barbier",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "napoleon_alpen": {
+  "lokal": "img/napoleon_alpen.jpg",
+  "datei": "David - Napoleon crossing the Alps - Malmaison1.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg",
+  "urheber": "Jacques-Louis David",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "code_civil": {
+  "lokal": "img/code_civil.jpg",
+  "datei": "Code civil avec les discours, 1803.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Code_civil_avec_les_discours,_1803.jpg",
+  "urheber": "unbekannter Grafiker",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "wiener_kongress": {
+  "lokal": "img/wiener_kongress.png",
+  "datei": "Congress of Vienna.PNG",
+  "seite": "https://commons.wikimedia.org/wiki/File:Congress_of_Vienna.PNG",
+  "urheber": "nach Jean-Baptiste Isabey",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "hambacher_fest": {
+  "lokal": "img/hambacher_fest.jpg",
+  "datei": "Hambacher Fest 1832.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Hambacher_Fest_1832.jpg",
+  "urheber": "Erhard Joseph Brenzinger",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "paulskirche": {
+  "lokal": "img/paulskirche.jpg",
+  "datei": "Bilderrevolution0408.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bilderrevolution0408.jpg",
+  "urheber": "unbekannter Lithograf (1848)",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "hecker": {
+  "lokal": "img/hecker.jpg",
+  "datei": "Friedrich Hecker.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Friedrich_Hecker.jpg",
+  "urheber": "unbekannter Fotograf",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kaiserproklamation": {
+  "lokal": "img/kaiserproklamation.jpg",
+  "datei": "Wernerprokla.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg",
+  "urheber": "Anton von Werner",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "bismarck": {
+  "lokal": "img/bismarck.jpg",
+  "datei": "Bundesarchiv Bild 146-2005-0057, Otto von Bismarck.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0057,_Otto_von_Bismarck.jpg",
+  "urheber": "Jacques Pilartz",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "dampfmaschine": {
+  "lokal": "img/dampfmaschine.jpg",
+  "datei": "Maquina vapor Watt ETSIIM.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
+  "urheber": "Nicolás Pérez",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "benz_motorwagen": {
+  "lokal": "img/benz_motorwagen.jpg",
+  "datei": "Benz Patent Motorwagen 1886.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Benz_Patent_Motorwagen_1886.jpg",
+  "urheber": "Stas Kozlovskiy",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kinderarbeit": {
+  "lokal": "img/kinderarbeit.jpg",
+  "datei": "Lewis Hine - Addie Card, 12 years. Spinner in North Pownal Cotton Mill MET DP262027.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_-_Addie_Card,_12_years._Spinner_in_North_Pownal_Cotton_Mill_MET_DP262027.jpg",
+  "urheber": "Lewis Hine",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "koepenick": {
+  "lokal": "img/koepenick.jpg",
+  "datei": "Friedrich Wilhelm Voigt, der Hauptmann von Köpenick Pressemiotteilung anagoria.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Voigt,_der_Hauptmann_von_K%C3%B6penick_Pressemiotteilung_anagoria.jpg",
+  "urheber": "Anagoria",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "wilhelm2": {
+  "lokal": "img/wilhelm2.jpg",
+  "datei": "Kaiser Wilhelm II of Germany - 1902(cropped).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_II_of_Germany_-_1902(cropped).jpg",
+  "urheber": "Studio of Thomas Heinrich Voigt",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "berliner_konferenz": {
+  "lokal": "img/berliner_konferenz.jpg",
+  "datei": "Kongokonferenz.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+  "urheber": "Adalbert von Roessler",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kolonien_karte": {
+  "lokal": "img/kolonien_karte.png",
+  "datei": "Colonisation 1914.png",
+  "seite": "https://commons.wikimedia.org/wiki/File:Colonisation_1914.png",
+  "urheber": "ArdadN",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
  }
 };

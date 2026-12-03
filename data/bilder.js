@@ -610,13 +610,15 @@ GB.bilder =
   "datei": "Anonymous - Prise de la Bastille.jpg",
   "suche": "Prise de la Bastille 1789 painting Carnavalet",
   "alt": "Gemälde: Rauch über einer Festung, Menschenmenge greift an",
-  "titel": "**Sturm auf die Bastille am 14. Juli 1789** – zeitgenössisches Gemälde, Musée Carnavalet, Paris."
+  "titel": "**Sturm auf die Bastille am 14. Juli 1789** – zeitgenössisches Gemälde, Musée Carnavalet, Paris.",
+  "urheber": "unbekannter Maler"
  },
  "menschenrechte_1789": {
   "datei": "Declaration of the Rights of Man and of the Citizen in 1789.jpg",
   "suche": "Déclaration des droits de l homme 1789 Le Barbier",
   "alt": "Gemälde einer Tafel mit dem Text der Menschenrechtserklärung",
-  "titel": "**Die Erklärung der Menschen- und Bürgerrechte** von 1789, Gemälde von Jean-Jacques-François Le Barbier, Musée Carnavalet."
+  "titel": "**Die Erklärung der Menschen- und Bürgerrechte** von 1789, Gemälde von Jean-Jacques-François Le Barbier, Musée Carnavalet.",
+  "urheber": "Jean-Jacques-François Le Barbier"
  },
  "napoleon_alpen": {
   "datei": "Jacques-Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg",
@@ -628,25 +630,15 @@ GB.bilder =
   "datei": "Code civil 1804.png",
   "suche": "Code civil des Français 1804 title page",
   "alt": "Titelseite eines alten französischen Gesetzbuchs",
-  "titel": "**Titelseite des Code civil** (1804)."
- },
- "koenig_friedrich": {
-  "datei": "Friedrich I. (Württemberg).jpg",
-  "suche": "König Friedrich I. von Württemberg Gemälde",
-  "alt": "Gemaltes Porträt eines beleibten Königs in Uniform",
-  "titel": "**König Friedrich I. von Württemberg** (reg. 1797–1816), Gemälde von Johann Baptist Seele."
- },
- "karte_suedwesten_1810": {
-  "datei": "Map-WK-1810.svg",
-  "suche": "Karte Baden Württemberg Hohenzollern 1810",
-  "alt": "Historische Karte der Staaten im Südwesten Deutschlands",
-  "titel": "**Der Südwesten nach der Neuordnung** – Karte der Staaten Baden, Württemberg und Hohenzollern (um 1810)."
+  "titel": "**„Recueil des lois composant le Code civil“** – Sammlung der Gesetze des Code civil, erste Ausgabe (Paris, 1803/04).",
+  "urheber": "unbekannter Grafiker"
  },
  "wiener_kongress": {
   "datei": "Congress of Vienna.PNG",
   "suche": "Congress of Vienna Isabey",
   "alt": "Zeichnung einer Versammlung vornehm gekleideter Herren",
-  "titel": "**Der Wiener Kongress** – nach einer Zeichnung von Jean-Baptiste Isabey (1815)."
+  "titel": "**Der Wiener Kongress** – nach einer Zeichnung von Jean-Baptiste Isabey (1815).",
+  "urheber": "nach Jean-Baptiste Isabey"
  },
  "hambacher_fest": {
   "datei": "Hambacher Fest 1832.jpg",
@@ -658,13 +650,15 @@ GB.bilder =
   "datei": "Nationalversammlung in der Paulskirche 1848.jpg",
   "suche": "Nationalversammlung Paulskirche 1848 Lithographie",
   "alt": "Bild eines runden Saals voller Abgeordneter",
-  "titel": "**Die Nationalversammlung in der Frankfurter Paulskirche** 1848 – zeitgenössische Lithografie."
+  "titel": "**Die Nationalversammlung in der Frankfurter Paulskirche** 1848 – zeitgenössische Lithografie.",
+  "urheber": "unbekannter Lithograf (1848)"
  },
  "hecker": {
   "datei": "Friedrich Hecker.jpg",
   "suche": "Friedrich Hecker 1848 portrait",
   "alt": "Porträt eines Mannes mit Bart und breitem Hut",
-  "titel": "**Friedrich Hecker** (1811–1881), Anführer des badischen Aufstands 1848."
+  "titel": "**Friedrich Hecker** (1811–1881), Anführer des badischen Aufstands 1848.",
+  "urheber": "unbekannter Fotograf"
  },
  "kaiserproklamation": {
   "datei": "Wernerprokla.jpg",
@@ -696,17 +690,11 @@ GB.bilder =
   "alt": "Schwarz-Weiß-Foto eines Mädchens an einer Spinnmaschine",
   "titel": "**Addie Card, 12 Jahre alt, Spinnerin in einer Baumwollfabrik** – Foto von Lewis Hine (USA, 1910). Library of Congress."
  },
- "arbeiterwohnung": {
-  "datei": "Heinrich Zille Wohnungsnot.jpg",
-  "suche": "Berliner Hinterhof Mietskaserne um 1900 Foto",
-  "alt": "Foto eines engen Hinterhofs zwischen hohen Mietshäusern",
-  "titel": "**Hinterhof einer Berliner Mietskaserne** um 1900."
- },
  "koepenick": {
   "datei": "Wilhelm Voigt.jpg",
   "suche": "Hauptmann von Köpenick Wilhelm Voigt",
-  "alt": "Foto eines älteren Mannes in Offiziersuniform",
-  "titel": "**Wilhelm Voigt**, der „Hauptmann von Köpenick“, in Uniform (Foto nach 1906)."
+  "alt": "Alte Zeitungsseite mit großer Überschrift",
+  "titel": "**Extrablatt des „Berliner Lokal-Anzeigers“** von 1906: „Der Köpenicker Kassenräuber ergriffen“."
  },
  "wilhelm2": {
   "datei": "Kaiser Wilhelm II. of Germany - 1902.jpg",
@@ -725,6 +713,12 @@ GB.bilder =
   "suche": "colonial empires 1914 map",
   "alt": "Weltkarte mit den Kolonialreichen in verschiedenen Farben",
   "titel": "**Die Kolonialreiche um 1914** – Weltkarte."
+ },
+ "karte_suedwesten_1875": {
+  "datei": "Wandkarte von Süd-West-Deutschland.jpg",
+  "suche": "Wandkarte von Süd-West-Deutschland Moehl",
+  "alt": "Alte Wandkarte von Südwestdeutschland mit farbig abgegrenzten Ländern",
+  "titel": "**Wandkarte von Südwestdeutschland** (Heinrich Moehl, 1875): Königreich Württemberg, Großherzogtum Baden, Hohenzollern (preußisch), Bayern und Elsass-Lothringen."
  }
 }
 ;

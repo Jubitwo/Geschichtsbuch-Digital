@@ -193,7 +193,7 @@ GB.themen['rv-napoleon'] = {
 
 GB.themen['rv-bw'] = {
   mira:'Schau mal auf eine Karte von 1790: Im Südwesten gab es über 600 Herrschaften – Klöster, Reichsstädte, Ritter, Grafen, Österreich. Nur 16 Jahre später gab es im Wesentlichen zwei Staaten: <b>Baden</b> und <b>Württemberg</b> – und dazu die beiden Fürstentümer <b>Hohenzollern</b>. Das war eine der größten Umwälzungen unserer Landesgeschichte.',
-  bilder:['koenig_friedrich','karte_suedwesten_1810'],
+  bilder:['karte_suedwesten_1875'],
   text:[
     '## Ein Flickenteppich',
     'Um 1790 war der Südwesten Deutschlands ein **Flickenteppich**. Neben dem **Herzogtum Württemberg** und der **Markgrafschaft Baden** gab es zahlreiche **Reichsstädte** (z. B. Ulm, Esslingen, Reutlingen, Biberach, Ravensburg), mächtige **Klöster** wie Weingarten, Salem oder Ochsenhausen, Gebiete **Österreichs** (Vorderösterreich mit Freiburg, Teile Oberschwabens), die Fürsten von **Fürstenberg** in Donaueschingen, die **Hohenzollern** in Sigmaringen und Hechingen sowie viele **Reichsritter** mit nur einem Dorf.',
@@ -228,8 +228,8 @@ GB.themen['rv-bw'] = {
   ],
   quelle:{
     titel:'Karte: Der Südwesten nach der Neuordnung',
-    bild:'karte_suedwesten_1810',
-    einleitung:'Die Karte zeigt die Staaten im Südwesten Deutschlands nach der Neuordnung durch Napoleon.',
+    bild:'karte_suedwesten_1875',
+    einleitung:'Die Wandkarte stammt aus dem Jahr 1875. Die Grenzen von Baden, Württemberg und Hohenzollern sind aber noch dieselben wie nach der Neuordnung durch Napoleon (1806/1810). Neu ist 1875 nur Elsass-Lothringen, das nach 1871 zum Deutschen Reich gehörte.',
     fragen:['Welche Staaten erkennst du auf der Karte?', 'Suche deinen Wohnort: Zu welchem Staat gehörte er nach 1806?', 'Welche Gebiete hatten vorher zu Österreich gehört?', 'Vergleiche mit einer heutigen Karte von Baden-Württemberg: Was ist gleich geblieben?'],
     hilfe:'Großherzogtum Baden (langgestreckt am Rhein), Königreich Württemberg (Mitte und Osten), Hohenzollern (kleine Gebiete um Sigmaringen und Hechingen), Bayern im Osten. Vorderösterreich: Breisgau mit Freiburg, Teile Oberschwabens. Die heutigen Grenzen von BW entsprechen im Wesentlichen der Summe dieser drei Staaten.'
   },

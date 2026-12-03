@@ -102,7 +102,7 @@ GB.themen['rv-industrie'] = {
 GB.themen['rv-sozial'] = {
   mira:'Ein zehnjähriges Kind steht zwölf Stunden an einer Spinnmaschine. Eine Familie mit sechs Kindern wohnt in einem einzigen feuchten Kellerraum. Wer krank wird, verliert seine Arbeit – und hat nichts mehr. Wie konnte man diese Not lösen? Das war die große <b>Soziale Frage</b> des 19. Jahrhunderts.',
   miraStimmung:'ernst',
-  bilder:['kinderarbeit','arbeiterwohnung'],
+  bilder:['kinderarbeit'],
   text:[
     '## Vom Land in die Stadt',
     'Im 19. Jahrhundert wuchs die Bevölkerung Deutschlands stark – von etwa 25 Millionen (1815) auf über 60 Millionen (1910). Auf dem Land gab es nicht genug Arbeit. Millionen Menschen zogen deshalb in die Städte, wo neue Fabriken Arbeiter suchten (**Landflucht**, **Verstädterung**). Andere wanderten aus, besonders nach Amerika. Städte wie Berlin, Essen oder Mannheim wuchsen rasant – viel schneller, als Wohnungen, Wasserleitungen und Kanalisation gebaut werden konnten.',
