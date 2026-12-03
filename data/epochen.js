@@ -132,11 +132,12 @@ GB.epochen = [
   ]
 },
 {
-  id:'fruehneuzeit', titel:'Frühe Neuzeit', farbe:'#5f8a5a', von:1450, bis:1789,
+  id:'fruehneuzeit', datei:['themen-fn.js','themen-fn-2.js','themen-fn-3.js','themen-fn-4.js'], titel:'Frühe Neuzeit', farbe:'#5f8a5a', von:1450, bis:1789,
   zeitText:'ca. 1450/1500 – 1789',
   kurz:'Entdeckungen, Reformation und Aufklärung: Europa sieht sich und die Welt mit neuen Augen – mit schweren Folgen für andere Kontinente.',
   beginn:'Buchdruck, Renaissance, Entdeckungsfahrten und Reformation brechen das mittelalterliche Weltbild auf.',
   ende:'Die Ideen der **Aufklärung** führen zu Revolutionen: 1776 in Amerika, **1789 in Frankreich**.',
+  mira:'Jetzt wird die Welt größer – und Europa unruhig. Mit dem Buchdruck verbreiten sich Ideen schneller als je zuvor, Schiffe erreichen neue Kontinente, die Kirche spaltet sich. Und bei uns in Oberschwaben schreiben Bauern 1525 Forderungen auf, die nach Freiheitsrechten klingen. Achte darauf, wer bei all dem gewinnt – und wer den Preis zahlt.',
   abschnitte:[
     {id:'aufbruch', titel:'Aufbruch in eine neue Zeit', zeitText:'ca. 1450 – 1550', themen:[
       T('fn-renaissance',1450,'ca. 1400 – 1600','Renaissance und Humanismus','Der Mensch im Mittelpunkt: Kunst, Wissenschaft und der Buchdruck.'),

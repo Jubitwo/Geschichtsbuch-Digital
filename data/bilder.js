@@ -490,6 +490,114 @@ GB.bilder =
   "suche": "Genghis Khan portrait National Palace Museum",
   "alt": "Chinesisches Porträt eines Herrschers mit weißem Bart",
   "titel": "**Dschingis Khan** – chinesisches Porträt aus dem 14. Jahrhundert (National Palace Museum, Taipeh)."
+ },
+ "gutenbergbibel": {
+  "datei": "Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+  "suche": "Gutenberg Bible Lenox copy",
+  "alt": "Aufgeschlagene, in Spalten gedruckte Bibel mit verzierten Anfangsbuchstaben",
+  "titel": "**Gutenberg-Bibel** (gedruckt in Mainz um 1454), Exemplar der New York Public Library."
+ },
+ "vitruv": {
+  "datei": "Da Vinci Vitruve Luc Viatour.jpg",
+  "suche": "Vitruvian Man Leonardo",
+  "alt": "Zeichnung eines Mannes mit ausgestreckten Armen in Kreis und Quadrat",
+  "titel": "**Der vitruvianische Mensch** – Zeichnung von Leonardo da Vinci (um 1490), Gallerie dell’Accademia, Venedig."
+ },
+ "waldseemueller": {
+  "datei": "Waldseemuller map 2.jpg",
+  "suche": "Waldseemüller map 1507",
+  "alt": "Alte Weltkarte mit dem Namen America auf dem neuen Kontinent",
+  "titel": "**Weltkarte von Martin Waldseemüller** (1507) – zum ersten Mal steht „America“ auf einer Karte. Library of Congress."
+ },
+ "karavelle": {
+  "datei": "Santa Maria Replica.jpg",
+  "suche": "Santa Maria replica ship Columbus",
+  "alt": "Nachbau eines Segelschiffs aus dem 15. Jahrhundert",
+  "titel": "**Nachbau der „Santa María“**, des Flaggschiffs von Kolumbus (moderner Nachbau)."
+ },
+ "codex_mendoza": {
+  "datei": "Codex Mendoza folio 2r.jpg",
+  "suche": "Codex Mendoza folio 2r Tenochtitlan",
+  "alt": "Bunte aztekische Bilderschrift mit Adler auf einem Kaktus",
+  "titel": "**Codex Mendoza** (um 1541): Gründung von Tenochtitlan, aztekische Bilderhandschrift. Bodleian Library, Oxford."
+ },
+ "machu_picchu": {
+  "datei": "Machu Picchu, Peru.jpg",
+  "suche": "Machu Picchu",
+  "alt": "Ruinen einer Inka-Stadt auf einem Bergrücken",
+  "titel": "**Machu Picchu** – Bergstadt der Inka in Peru (15. Jahrhundert)."
+ },
+ "luther": {
+  "datei": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+  "suche": "Lucas Cranach Martin Luther 1528",
+  "alt": "Gemaltes Porträt eines Mannes in schwarzer Kleidung",
+  "titel": "**Martin Luther** – Gemälde von Lucas Cranach d. Ä. (1528), Kunstsammlungen der Veste Coburg."
+ },
+ "ablassbrief": {
+  "datei": "Ablassbrief.jpg",
+  "suche": "Ablassbrief 1517",
+  "alt": "Gedruckte Urkunde mit Siegel",
+  "titel": "**Ablassbrief** aus der Zeit um 1500."
+ },
+ "zwoelf_artikel": {
+  "datei": "Zwölf Artikel.jpg",
+  "suche": "Zwölf Artikel 1525 Titelblatt",
+  "alt": "Titelblatt einer alten Druckschrift mit Holzschnitt von Bauern",
+  "titel": "**Titelblatt der Zwölf Artikel** (Druck von 1525)."
+ },
+ "callot_galgenbaum": {
+  "datei": "Callot Les Grandes Misères de la guerre 11 La Pendaison.jpg",
+  "suche": "Callot pendaison misères de la guerre",
+  "alt": "Radierung: großer Baum, an dem viele Männer gehängt sind, umringt von Soldaten",
+  "titel": "**Jacques Callot: „Der Galgenbaum“** aus der Serie „Die großen Schrecken des Krieges“ (1633)."
+ },
+ "westfaelischer_friede": {
+  "datei": "Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
+  "suche": "ter Borch ratification treaty Münster 1648",
+  "alt": "Gemälde einer großen Versammlung von Männern, die die Hände zum Schwur heben",
+  "titel": "**Beschwörung des Friedens von Münster** – Gemälde von Gerard ter Borch (1648)."
+ },
+ "ludwig14": {
+  "datei": "Louis XIV of France.jpg",
+  "suche": "Louis XIV Rigaud 1701",
+  "alt": "Prunkvolles Porträt eines Königs im blauen Mantel mit goldenen Lilien",
+  "titel": "**Ludwig XIV.** – Gemälde von Hyacinthe Rigaud (1701), Musée du Louvre."
+ },
+ "ludwigsburg": {
+  "datei": "Ludwigsburg Residenzschloss.jpg",
+  "suche": "Residenzschloss Ludwigsburg",
+  "alt": "Großes Barockschloss mit Gartenanlage",
+  "titel": "**Residenzschloss Ludwigsburg** (erbaut ab 1704)."
+ },
+ "brookes": {
+  "datei": "Slaveshipposter.jpg",
+  "suche": "Brookes slave ship diagram",
+  "alt": "Plan eines Schiffes, in dem dicht an dicht liegende Menschen gezeichnet sind",
+  "titel": "**Plan des Sklavenschiffs „Brookes“** (1788/89), verbreitet von Gegnern des Sklavenhandels. Library of Congress."
+ },
+ "kant": {
+  "datei": "Immanuel Kant (painted portrait).jpg",
+  "suche": "Immanuel Kant portrait",
+  "alt": "Gemaltes Porträt eines Mannes mit gepuderter Perücke",
+  "titel": "**Immanuel Kant** (1724–1804), Gemälde des 18. Jahrhunderts."
+ },
+ "encyclopedie": {
+  "datei": "Encyclopedie de D'Alembert et Diderot - Premiere Page - ENC 1-NA5.jpg",
+  "suche": "Encyclopédie Diderot title page",
+  "alt": "Titelseite eines alten französischen Lexikons",
+  "titel": "**Titelseite der Encyclopédie** von Diderot und d’Alembert (1751)."
+ },
+ "unabhaengigkeitserklaerung": {
+  "datei": "Declaration of Independence (1819), by John Trumbull.jpg",
+  "suche": "Trumbull Declaration of Independence",
+  "alt": "Gemälde: Männer übergeben in einem Saal ein Dokument",
+  "titel": "**„Declaration of Independence“** – Gemälde von John Trumbull (1818), US-Kapitol."
+ },
+ "boston_tea_party": {
+  "datei": "Boston Tea Party Currier colored.jpg",
+  "suche": "Boston Tea Party lithograph Currier",
+  "alt": "Druck: Männer werfen Kisten von einem Schiff ins Wasser",
+  "titel": "**Boston Tea Party** – Lithografie von Nathaniel Currier (1846)."
  }
 }
 ;
