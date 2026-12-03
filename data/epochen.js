@@ -102,10 +102,11 @@ GB.epochen = [
   ]
 },
 {
-  id:'mittelalter', titel:'Mittelalter', farbe:'#9a6b8f', von:476, bis:1500,
+  id:'mittelalter', datei:['themen-ma.js','themen-ma-2.js','themen-ma-3.js','themen-ma-4.js'], titel:'Mittelalter', farbe:'#9a6b8f', von:476, bis:1500,
   zeitText:'ca. 500 – 1500',
   kurz:'Kaiser und Papst, Ritter und Bauern, Klöster und Städte: tausend Jahre zwischen Antike und Neuzeit.',
   beginn:'Nach dem **Ende Westroms** (476) gründen germanische Völker neue Reiche. Das Reich der **Franken** wird das mächtigste.',
+  mira:'Tausend Jahre – und eine Zeit voller Gegensätze: Kaiser und Päpste, Ritter und Bauern, Klöster und Städte, Kreuzzüge und Pest. Und überall bei uns im Südwesten findest du Spuren davon: Burgen auf der Alb, Klöster am Bodensee, Reichsstädte in Oberschwaben.',
   ende:'**Buchdruck** (um 1450), Fall **Konstantinopels** (1453), Fahrt des **Kolumbus** (1492) und **Reformation** (1517) verändern Wissen, Weltbild und Glauben.',
   abschnitte:[
     {id:'fruehma', titel:'Frühmittelalter', zeitText:'ca. 500 – 1050', themen:[

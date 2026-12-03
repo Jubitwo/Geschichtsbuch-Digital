@@ -364,6 +364,132 @@ GB.bilder =
   "suche": "Colossus of Constantine head",
   "alt": "Riesiger marmorner Kopf eines Kaisers",
   "titel": "**Kopf der Kolossalstatue Konstantins** (Kapitolinische Museen, Rom)."
+ },
+ "chlodwig_taufe": {
+  "datei": "Baptism of Clovis.jpg",
+  "suche": "Taufe Chlodwigs Remigius Reims",
+  "alt": "Darstellung der Taufe des Frankenkönigs Chlodwig",
+  "titel": "**Die Taufe Chlodwigs** durch Bischof Remigius in Reims – spätere Darstellung."
+ },
+ "felsendom": {
+  "datei": "Jerusalem-2013-Temple Mount-Dome of the Rock (SE exposure).jpg",
+  "suche": "Dome of the Rock Jerusalem",
+  "alt": "Achteckiger Bau mit goldener Kuppel in Jerusalem",
+  "titel": "**Der Felsendom** in Jerusalem, vollendet 691/692 – eines der ältesten erhaltenen islamischen Bauwerke."
+ },
+ "mezquita": {
+  "datei": "Mezquita de Córdoba - Arcos.jpg",
+  "suche": "Mezquita Cordoba arches",
+  "alt": "Säulenhalle mit rot-weißen Bögen",
+  "titel": "**Die Mezquita in Córdoba**: Säulenwald der einstigen großen Moschee (heute Kathedrale)."
+ },
+ "aachen": {
+  "datei": "Aachener Dom Oktogon.jpg",
+  "suche": "Aachen Cathedral octagon Palatine Chapel",
+  "alt": "Achteckiger Innenraum mit Bögen und Mosaiken",
+  "titel": "**Die Pfalzkapelle Karls des Großen** im Aachener Dom (um 800), UNESCO-Welterbe."
+ },
+ "karl_denar": {
+  "datei": "Charlemagne denier Mayence 812 814.jpg",
+  "suche": "Charlemagne denarius coin",
+  "alt": "Silbermünze mit dem Bild Karls des Großen",
+  "titel": "**Silberdenar Karls des Großen** mit der Aufschrift KAROLUS IMP AUG (Karl, Kaiser, Augustus)."
+ },
+ "sachsenspiegel": {
+  "datei": "Heidelberger Sachsenspiegel Lehnrecht.jpg",
+  "suche": "Heidelberger Sachsenspiegel",
+  "alt": "Mittelalterliche Bilderhandschrift mit Figuren und Text",
+  "titel": "**Heidelberger Sachsenspiegel** (um 1300): Bilder erklären das Recht, auch das Lehnsrecht."
+ },
+ "drei_staende": {
+  "datei": "Lichtenberger Prognosticatio Tu supplex ora.jpg",
+  "suche": "Tu supplex ora tu protege tuque labora",
+  "alt": "Holzschnitt: Christus weist Geistlichen, Adligen und Bauern ihre Aufgaben zu",
+  "titel": "**„Du bete, du schütze, du arbeite!“** – Holzschnitt aus Lichtenbergers „Prognosticatio“ (1488)."
+ },
+ "reichenau": {
+  "datei": "Reichenau Mittelzell Münster.jpg",
+  "suche": "Reichenau Münster Mittelzell",
+  "alt": "Romanische Klosterkirche auf der Insel Reichenau",
+  "titel": "**Münster St. Maria und Markus** auf der Klosterinsel Reichenau (UNESCO-Welterbe)."
+ },
+ "maulbronn": {
+  "datei": "Kloster Maulbronn.jpg",
+  "suche": "Kloster Maulbronn",
+  "alt": "Mittelalterliche Klosteranlage mit Kirche und Gebäuden",
+  "titel": "**Kloster Maulbronn**: eine der am besten erhaltenen Klosteranlagen des Mittelalters (UNESCO-Welterbe)."
+ },
+ "canossa": {
+  "datei": "Hugo-v-cluny heinrich-4 mathilde-v-tuszien cod-vat-lat-4922 1115ad.jpg",
+  "suche": "Heinrich IV Mathilde Canossa Vita Mathildis",
+  "alt": "Mittelalterliche Buchmalerei: kniender König vor Abt und Markgräfin",
+  "titel": "**Heinrich IV. bittet Abt Hugo von Cluny und Mathilde von Tuszien um Vermittlung** (Buchmalerei, um 1115)."
+ },
+ "codex_manesse": {
+  "datei": "Codex Manesse Walther von Klingen.jpg",
+  "suche": "Codex Manesse Turnier",
+  "alt": "Buchmalerei: zwei Ritter im Turnier",
+  "titel": "**Turnierszene aus dem Codex Manesse** (um 1300), Universitätsbibliothek Heidelberg."
+ },
+ "hohenzollern": {
+  "datei": "Burg Hohenzollern ak.jpg",
+  "suche": "Burg Hohenzollern",
+  "alt": "Burg auf einem Bergkegel",
+  "titel": "**Burg Hohenzollern** bei Hechingen: Stammsitz der Zollern, heutiger Bau aus dem 19. Jahrhundert."
+ },
+ "kreuzzug_jerusalem": {
+  "datei": "SiegeofJerusalem.jpg",
+  "suche": "Siege of Jerusalem 1099 miniature",
+  "alt": "Mittelalterliche Buchmalerei einer Belagerung",
+  "titel": "**Die Eroberung Jerusalems 1099** in einer mittelalterlichen Buchmalerei (spätere Darstellung)."
+ },
+ "ulmer_muenster": {
+  "datei": "Ulmer Münster.jpg",
+  "suche": "Ulm Minster",
+  "alt": "Gotische Kirche mit sehr hohem Turm",
+  "titel": "**Das Ulmer Münster**: begonnen 1377, bezahlt von den Bürgern – höchster Kirchturm der Welt."
+ },
+ "freiburg": {
+  "datei": "Freiburg Münster.jpg",
+  "suche": "Freiburger Münster Altstadt",
+  "alt": "Gotisches Münster über der Altstadt von Freiburg",
+  "titel": "**Freiburg im Breisgau**: gegründet 1120, mit dem gotischen Münster."
+ },
+ "worms_friedhof": {
+  "datei": "Worms Heiliger Sand.jpg",
+  "suche": "Heiliger Sand Worms jüdischer Friedhof",
+  "alt": "Alte jüdische Grabsteine auf einem Friedhof",
+  "titel": "**Der „Heilige Sand“ in Worms**: ältester erhaltener jüdischer Friedhof Europas (UNESCO-Welterbe SchUM)."
+ },
+ "pest_tournai": {
+  "datei": "Burying Plague Victims of Tournai.jpg",
+  "suche": "Burying plague victims Tournai",
+  "alt": "Buchmalerei: Menschen tragen Särge zu einem Massengrab",
+  "titel": "**Begräbnis von Pestopfern in Tournai** 1349 (Buchmalerei aus der Chronik des Gilles Li Muisis)."
+ },
+ "kogge": {
+  "datei": "Bremer Kogge.jpg",
+  "suche": "Bremer Kogge Schiffahrtsmuseum",
+  "alt": "Rumpf eines mittelalterlichen Holzschiffs im Museum",
+  "titel": "**Die Bremer Kogge** von 1380 im Deutschen Schiffahrtsmuseum Bremerhaven."
+ },
+ "holstentor": {
+  "datei": "Holstentor Lübeck.jpg",
+  "suche": "Holstentor Lübeck",
+  "alt": "Backsteintor mit zwei runden Türmen",
+  "titel": "**Das Holstentor in Lübeck** (1478), Symbol der „Königin der Hanse“."
+ },
+ "katalanischer_atlas": {
+  "datei": "Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
+  "suche": "Catalan Atlas Mansa Musa",
+  "alt": "Kartenausschnitt mit einem gekrönten Herrscher mit Goldklumpen",
+  "titel": "**Mansa Musa auf dem Katalanischen Atlas** (1375), Bibliothèque nationale de France."
+ },
+ "dschingis": {
+  "datei": "YuanEmperorAlbumGenghisPortrait.jpg",
+  "suche": "Genghis Khan portrait National Palace Museum",
+  "alt": "Chinesisches Porträt eines Herrschers mit weißem Bart",
+  "titel": "**Dschingis Khan** – chinesisches Porträt aus dem 14. Jahrhundert (National Palace Museum, Taipeh)."
  }
 }
 ;

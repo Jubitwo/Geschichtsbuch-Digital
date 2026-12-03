@@ -24,6 +24,7 @@ Der Lernfortschritt wird nur lokal im Browser gespeichert. Es gibt keine Anmeldu
 | Ur- und Frühgeschichte | ✅ ausgearbeitet (12 Themen, 68 digitale Übungen, 50 Blatt-Aufgaben) |
 | Frühe Hochkulturen | ✅ ausgearbeitet (8 Themen inkl. Weltblick Indus/China und Israel) |
 | Antike | ✅ ausgearbeitet (12 Themen, Griechenland und Rom, Limes in BW) |
+| Mittelalter | ✅ ausgearbeitet (14 Themen, u. a. Reichenau, Burgen der Alb, Reichsstädte, Weltblick) |
 | alle weiteren Epochen | 🧩 Gerüst mit Titel und Kurzbeschreibung; wird chronologisch ausgearbeitet |
 
 ## Bilder laden (einmalig und nach jeder neuen Epoche)
