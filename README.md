@@ -30,7 +30,7 @@ Der Lernfortschritt wird nur lokal im Browser gespeichert. Es gibt keine Anmeldu
 | Erster Weltkrieg und Weimarer Republik | ✅ ausgearbeitet (8 Themen, u. a. Karlsruhe 1916, Lenins Zug über Gottmadingen, Ebert aus Heidelberg, Erzberger aus Buttenhausen, Weißenhofsiedlung, Wahlanalyse 1928–1932) |
 | Nationalsozialismus und Zweiter Weltkrieg | ✅ ausgearbeitet (7 Themen, u. a. KZ Heuberg und Oberer Kuhberg, Synagogen in Laupheim, Buttenhausen, Haigerloch, Hechingen, Grafeneck, Gurs, Elser, Scholl, Stauffenberg/Lautlingen, Vichy in Sigmaringen; keine grausamen Bilder) |
 | Geteilte Welt 1945–1990 | ✅ ausgearbeitet (11 Themen, u. a. Zonen im Südwesten, Byrnes-Rede Stuttgart, Gründung Baden-Württembergs mit Hohenzollern, Gastarbeiter auf der Zollernalb, Mutlangen, de Gaulle in Ludwigsburg, Wyhl, Stammheim) |
-| alle weiteren Epochen | 🧩 Gerüst mit Titel und Kurzbeschreibung; wird chronologisch ausgearbeitet |
+| Gegenwart seit 1990 | ✅ ausgearbeitet (10 Themen, u. a. Partnerschaft mit Sachsen, Grenzregion Konstanz/Straßburg, NSU-Mord in Heilbronn, LEA Sigmaringen, Corona in Göppingen/Tübingen, Klima im Südwesten, Ukraine (Stand Ende 2026), Wahlalter 16 bei der Landtagswahl 2026) |
 
 ## Bilder laden (einmalig und nach jeder neuen Epoche)
 

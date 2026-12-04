@@ -217,7 +217,7 @@ GB.themen['gt-wandel'] = {
       'Das Kraftwerk wurde nie gebaut. Wyhl gilt als **Geburtsstunde der deutschen Anti-Atom- und Umweltbewegung**. Freiburg wurde später als „Umwelthauptstadt“ und Solarstadt bekannt. 2023 wurden in Deutschland die letzten Atomkraftwerke abgeschaltet.'
     ]}
   ],
-  region:{titel:'Der Südwesten im Wandel', text:'In **Wyhl** am Kaiserstuhl begann 1975 die Anti-Atom-Bewegung. In **Stuttgart-Stammheim** stand 1975–1977 die erste Generation der RAF vor Gericht; 1977 starben dort Baader, Ensslin und Raspe. In **Karlsruhe** sitzen das **Bundesverfassungsgericht** und der **Bundesgerichtshof**; 1977 wurde dort Generalbundesanwalt Siegfried Buback von der RAF ermordet. **1980** wurde in **Karlsruhe** die Partei **Die Grünen** gegründet. Baden-Württemberg hat seit 2011 einen grünen Ministerpräsidenten (Winfried Kretschmann).'},
+  region:{titel:'Der Südwesten im Wandel', text:'In **Wyhl** am Kaiserstuhl begann 1975 die Anti-Atom-Bewegung. In **Stuttgart-Stammheim** stand 1975–1977 die erste Generation der RAF vor Gericht; 1977 starben dort Baader, Ensslin und Raspe. In **Karlsruhe** sitzen das **Bundesverfassungsgericht** und der **Bundesgerichtshof**; 1977 wurde dort Generalbundesanwalt Siegfried Buback von der RAF ermordet. **1980** wurde in **Karlsruhe** die Partei **Die Grünen** gegründet. Mit **Winfried Kretschmann** stellten die Grünen in Baden-Württemberg 2011–2026 erstmals einen Ministerpräsidenten in Deutschland; seit Mai 2026 regiert **Cem Özdemir** (Grüne).'},
   wusstest:[
     'Brandts Kniefall war nicht geplant; er sagte später: „Ich tat, was Menschen tun, wenn die Sprache versagt.“',
     'Bis 1958 konnte ein Ehemann in der Bundesrepublik das Arbeitsverhältnis seiner Frau ohne ihre Zustimmung kündigen.',

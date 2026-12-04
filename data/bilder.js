@@ -982,6 +982,126 @@ GB.bilder =
   "alt": "Blaue Flagge mit einem Kreis aus zwölf goldenen Sternen",
   "titel": "**Die Europaflagge**: zwölf goldene Sterne auf blauem Grund – Symbol für Einheit und Vollkommenheit (seit 1955 Flagge des Europarats, seit 1985 der Europäischen Gemeinschaften).",
   "urheber": "eigene Zeichnung für diese Lernseite"
+ },
+ "einheit_1990": {
+  "datei": "Bundesarchiv Bild 183-1990-1003-400, Berlin, deutsche Vereinigung, vor dem Reichstag.jpg",
+  "suche": "3. Oktober 1990 Feier Reichstag Deutsche Einheit",
+  "alt": "Foto einer großen feiernden Menschenmenge mit Fahnen vor dem Reichstag",
+  "titel": "**Feier zur Deutschen Einheit** vor dem Reichstagsgebäude in Berlin, 3. Oktober 1990. Bundesarchiv."
+ },
+ "solidaritaet_ost": {
+  "datei": "Leipzig Hauptbahnhof Innenansicht.jpg",
+  "suche": "Leipzig Altstadt saniert Markt",
+  "alt": "Renovierte historische Häuser einer ostdeutschen Innenstadt",
+  "titel": "**Leipzig heute** – sanierte Innenstadt nach dem Aufbau Ost."
+ },
+ "euro_muenzen": {
+  "datei": "Euro coins and banknotes.jpg",
+  "suche": "Euro coins and banknotes",
+  "alt": "Euromünzen und -scheine auf einem Tisch",
+  "titel": "**Euro-Münzen und -Scheine** – seit 2002 Bargeld in Deutschland."
+ },
+ "europaparlament": {
+  "datei": "Strasbourg European Parliament.jpg",
+  "suche": "European Parliament Strasbourg building",
+  "alt": "Modernes Glasgebäude am Wasser",
+  "titel": "**Das Europäische Parlament in Straßburg** – gleich hinter der Grenze zu Baden."
+ },
+ "sarajevo_belagerung": {
+  "datei": "Sarajevo Holiday Inn 1992.jpg",
+  "suche": "Siege of Sarajevo 1992 building destroyed",
+  "alt": "Zerstörtes Hochhaus in einer Stadt",
+  "titel": "**Sarajevo während der Belagerung** (1992–1996)."
+ },
+ "srebrenica_gedenken": {
+  "datei": "Srebrenica Massacre Memorial gravestones 2009 1.jpg",
+  "suche": "Srebrenica Potočari memorial gravestones",
+  "alt": "Viele weiße Grabsteine auf einer grünen Wiese",
+  "titel": "**Gedenkstätte Potočari bei Srebrenica** mit den Gräbern der Opfer von 1995."
+ },
+ "containerschiff": {
+  "datei": "CMA CGM Benjamin Franklin.jpg",
+  "suche": "large container ship port",
+  "alt": "Riesiges Containerschiff beladen mit bunten Containern",
+  "titel": "**Großes Containerschiff** – Motor der Globalisierung."
+ },
+ "www_server": {
+  "datei": "First Web Server.jpg",
+  "suche": "first web server NeXT computer CERN",
+  "alt": "Alter schwarzer Computer mit Aufkleber",
+  "titel": "**Der erste Webserver der Welt** (NeXT-Computer von Tim Berners-Lee, CERN), heute im Museum."
+ },
+ "wtc_memorial": {
+  "datei": "National September 11 Memorial south pool.jpg",
+  "suche": "9/11 Memorial pool New York names",
+  "alt": "Großes quadratisches Wasserbecken mit Namen am Rand, dahinter Hochhäuser",
+  "titel": "**9/11 Memorial in New York** – an der Stelle der zerstörten Türme des World Trade Centers."
+ },
+ "afghanistan_bundeswehr": {
+  "datei": "Bundeswehr ISAF Afghanistan.jpg",
+  "suche": "Bundeswehr ISAF Afghanistan Mazar-i-Sharif",
+  "alt": "Soldaten und Fahrzeuge in einer trockenen Landschaft",
+  "titel": "**Bundeswehr in Afghanistan** (ISAF-Einsatz)."
+ },
+ "fluechtlinge_2015": {
+  "datei": "Refugees Hungary 2015.jpg",
+  "suche": "refugees 2015 Balkan route walking",
+  "alt": "Viele Menschen laufen eine Straße entlang",
+  "titel": "**Geflüchtete auf der Balkanroute** im Spätsommer 2015."
+ },
+ "lea_sigmaringen": {
+  "datei": "Sigmaringen Graf-Stauffenberg-Kaserne.jpg",
+  "suche": "Graf-Stauffenberg-Kaserne Sigmaringen",
+  "alt": "Kasernengebäude in Sigmaringen",
+  "titel": "**Ehemalige Graf-Stauffenberg-Kaserne in Sigmaringen** – seit 2015 Landeserstaufnahmeeinrichtung für Geflüchtete."
+ },
+ "klimastreifen": {
+  "datei": "Warming stripes Germany.png",
+  "suche": "warming stripes Germany Ed Hawkins",
+  "alt": "Senkrechte Streifen, links blau, rechts rot",
+  "titel": "**Klimastreifen für Deutschland** (nach Ed Hawkins): Jeder Streifen ist ein Jahr, blau = kühler, rot = wärmer."
+ },
+ "fridays_for_future": {
+  "datei": "Fridays for Future Berlin 2019.jpg",
+  "suche": "Fridays for Future Demonstration 2019 Deutschland",
+  "alt": "Junge Menschen demonstrieren mit Plakaten",
+  "titel": "**Fridays-for-Future-Demonstration** 2019."
+ },
+ "sars_cov_2": {
+  "datei": "Novel Coronavirus SARS-CoV-2.jpg",
+  "suche": "SARS-CoV-2 electron microscope image",
+  "alt": "Mikroskopaufnahme runder Viruspartikel",
+  "titel": "**Das Coronavirus SARS-CoV-2** unter dem Elektronenmikroskop (NIAID)."
+ },
+ "impfung": {
+  "datei": "COVID-19 vaccination Germany.jpg",
+  "suche": "COVID-19 Impfung Deutschland Impfzentrum",
+  "alt": "Eine Person erhält eine Spritze in den Oberarm",
+  "titel": "**Corona-Impfung** in einem Impfzentrum."
+ },
+ "ukraine_karte": {
+  "datei": "Ukraine map.svg",
+  "suche": "Ukraine map regions Crimea Donbas",
+  "alt": "Karte der Ukraine mit Städten",
+  "titel": "**Karte der Ukraine** mit Hauptstadt Kiew."
+ },
+ "kiew_maidan": {
+  "datei": "Euromaidan Kyiv 2013.jpg",
+  "suche": "Euromaidan Kyiv December 2013 crowd",
+  "alt": "Große Menschenmenge mit Fahnen auf einem Platz",
+  "titel": "**Proteste auf dem Maidan in Kiew** im Winter 2013/14."
+ },
+ "landtag_bw": {
+  "datei": "Landtag von Baden-Württemberg 2016.jpg",
+  "suche": "Landtag Baden-Württemberg Gebäude Stuttgart",
+  "alt": "Modernes flaches Glasgebäude in einem Park",
+  "titel": "**Der Landtag von Baden-Württemberg** in Stuttgart."
+ },
+ "wahlurne": {
+  "datei": "Wahlurne.jpg",
+  "suche": "Wahlurne Wahl Deutschland Stimmzettel",
+  "alt": "Durchsichtige Wahlurne, in die ein Stimmzettel gesteckt wird",
+  "titel": "**Wählen** – die wichtigste Form der Mitbestimmung in der Demokratie."
  }
 }
 ;

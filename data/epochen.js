@@ -255,11 +255,12 @@ GB.epochen = [
   ]
 },
 {
-  id:'gegenwart', titel:'Gegenwart: Deutschland und die Welt seit 1990', farbe:'#3f8f8a', von:1990, bis:2026,
+  id:'gegenwart', datei:['themen-gw.js','themen-gw-2.js','themen-gw-3.js'], titel:'Gegenwart: Deutschland und die Welt seit 1990', farbe:'#3f8f8a', von:1990, bis:2026,
   zeitText:'1990 – heute',
   kurz:'Ein vereintes Deutschland in Europa, Globalisierung und digitale Welt – und große Aufgaben für deine Generation.',
   beginn:'Mit der **Deutschen Einheit** und dem Ende der Sowjetunion (1991) endet der Kalte Krieg.',
   ende:'Diese Epoche ist noch nicht zu Ende – du lebst mittendrin und schreibst sie mit.',
+  mira:'Willkommen in deiner eigenen Zeit! Alles, was jetzt kommt, haben deine Eltern erlebt – und vieles erlebst du selbst: Smartphones, Corona, Klimawandel, Krieg in Europa. Geschichte ist nicht nur das, was lange her ist. Sie passiert jetzt. Und am Ende fragen wir: Was nimmst du aus sieben Millionen Jahren mit?',
   abschnitte:[
     {id:'einheit', titel:'Ein Land, ein Kontinent', zeitText:'seit 1990', themen:[
       T('gw-einheit',1990,'1990','Die Deutsche Einheit','Wiedervereinigung, Aufbau Ost und Unterschiede bis heute.'),
