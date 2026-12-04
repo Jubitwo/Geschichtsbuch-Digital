@@ -188,7 +188,7 @@ GB.themen['gw-terror'] = {
 
 GB.themen['gw-migration'] = {
   mira:'Im Sommer 2015 kommen innerhalb weniger Monate Hunderttausende Menschen nach Deutschland, die vor Krieg in Syrien, Afghanistan und dem Irak fliehen. In Sigmaringen wird eine Kaserne zur Erstaufnahmestelle. Viele Freiwillige helfen. Seitdem wird heftig diskutiert: Wie viele Menschen kann ein Land aufnehmen – und wie gelingt Integration? Klar ist: Migration gehörte schon immer zur Geschichte.',
-  bilder:['fluechtlinge_2015','lea_sigmaringen'],
+  bilder:['lea_sigmaringen'],
   text:[
     '## Menschen in Bewegung',
     '**Migration** – das Wandern von Menschen – gibt es, seit es Menschen gibt. Du hast in diesem Geschichtsbuch viele Beispiele kennengelernt: von den ersten Menschen aus Afrika über die Völkerwanderung, Hugenotten und Waldenser, Auswanderer nach Amerika, Vertriebene nach 1945 bis zu den Gastarbeitern. Menschen verlassen ihre Heimat aus vielen Gründen: wegen **Krieg** und **Verfolgung** (Flucht), aus **Armut**, für **Arbeit** oder **Ausbildung**, wegen **Familie** – und zunehmend wegen **Klimaveränderungen**.',
@@ -222,7 +222,6 @@ GB.themen['gw-migration'] = {
   ],
   quelle:{
     titel:'Asylanträge in Deutschland',
-    bild:'fluechtlinge_2015',
     einleitung:'Erstanträge auf Asyl in Deutschland (gerundet, Bundesamt für Migration und Flüchtlinge): 2010: 41.000 · 2014: 173.000 · 2015: 442.000 · 2016: 722.000 · 2019: 142.000 · 2023: 329.000 · 2024: 230.000. Hinweis: Geflüchtete aus der Ukraine stellen meist keinen Asylantrag, weil sie direkt Schutz erhalten; sie sind hier nicht enthalten. 2015 wurden viele Menschen erst 2016 als Antragsteller erfasst.',
     fragen:['Beschreibe die Entwicklung.', 'Warum ist die Zahl der Anträge 2016 höher als 2015, obwohl die meisten Menschen 2015 kamen?', 'Welche Ereignisse in der Welt spiegeln sich in den Zahlen?', 'Warum sind solche Zahlen allein nicht genug, um die Situation zu verstehen?'],
     hilfe:'Starker Anstieg 2014–2016, dann Rückgang, erneuter Anstieg 2023, 2024 wieder weniger. Viele konnten ihren Antrag wegen Überlastung der Behörden erst 2016 stellen. Kriege in Syrien, Afghanistan, Irak; später Türkei, Afghanistan (2021), andere Krisen. Zahlen sagen nichts über Schicksale, Gründe, Integration, Bleiberecht, Arbeit; man braucht Hintergründe und Einzelgeschichten.'

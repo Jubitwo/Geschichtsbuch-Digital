@@ -986,50 +986,52 @@ GB.bilder =
  "einheit_1990": {
   "datei": "Bundesarchiv Bild 183-1990-1003-400, Berlin, deutsche Vereinigung, vor dem Reichstag.jpg",
   "suche": "3. Oktober 1990 Feier Reichstag Deutsche Einheit",
-  "alt": "Foto einer großen feiernden Menschenmenge mit Fahnen vor dem Reichstag",
-  "titel": "**Feier zur Deutschen Einheit** vor dem Reichstagsgebäude in Berlin, 3. Oktober 1990. Bundesarchiv."
+  "alt": "Menschenmenge mit schwarz-rot-goldenen Fahnen vor dem beleuchteten Reichstag",
+  "titel": "**Feier zur Deutschen Einheit** vor dem Reichstagsgebäude in Berlin, Nacht zum 3. Oktober 1990. Foto: Peer Grimm, Bundesarchiv."
  },
  "solidaritaet_ost": {
   "datei": "Leipzig Hauptbahnhof Innenansicht.jpg",
   "suche": "Leipzig Altstadt saniert Markt",
-  "alt": "Renovierte historische Häuser einer ostdeutschen Innenstadt",
-  "titel": "**Leipzig heute** – sanierte Innenstadt nach dem Aufbau Ost."
+  "alt": "Neugotisches Kirchenportal aus Sandstein",
+  "titel": "**Peterskirche in Leipzig** – nach 1990 wurden in ostdeutschen Städten viele historische Gebäude saniert (Aufbau Ost)."
  },
  "euro_muenzen": {
   "datei": "Euro coins and banknotes.jpg",
   "suche": "Euro coins and banknotes",
-  "alt": "Euromünzen und -scheine auf einem Tisch",
-  "titel": "**Euro-Münzen und -Scheine** – seit 2002 Bargeld in Deutschland."
+  "alt": "Euromünzen auf Geldscheinen",
+  "titel": "**Euro-Münzen und -Scheine** – seit 2002 Bargeld in Deutschland.",
+  "urheber": "Avij (Wikimedia Commons)"
  },
  "europaparlament": {
   "datei": "Strasbourg European Parliament.jpg",
   "suche": "European Parliament Strasbourg building",
-  "alt": "Modernes Glasgebäude am Wasser",
-  "titel": "**Das Europäische Parlament in Straßburg** – gleich hinter der Grenze zu Baden."
+  "alt": "Großer halbrunder Sitzungssaal mit vielen Abgeordnetenplätzen",
+  "titel": "**Plenarsaal des Europäischen Parlaments in Straßburg** – gleich hinter der Grenze zu Baden."
  },
  "sarajevo_belagerung": {
   "datei": "Sarajevo Holiday Inn 1992.jpg",
   "suche": "Siege of Sarajevo 1992 building destroyed",
-  "alt": "Zerstörtes Hochhaus in einer Stadt",
-  "titel": "**Sarajevo während der Belagerung** (1992–1996)."
+  "alt": "Hochhausfassade mit zerschossenen Fenstern und der Aufschrift Jugobanka",
+  "titel": "**Zerstörtes Bankgebäude in Sarajevo** – Spuren der Belagerung 1992–1996."
  },
  "srebrenica_gedenken": {
   "datei": "Srebrenica Massacre Memorial gravestones 2009 1.jpg",
   "suche": "Srebrenica Potočari memorial gravestones",
-  "alt": "Viele weiße Grabsteine auf einer grünen Wiese",
-  "titel": "**Gedenkstätte Potočari bei Srebrenica** mit den Gräbern der Opfer von 1995."
+  "alt": "Viele weiße Grabsteine auf einer Wiese vor Hügeln",
+  "titel": "**Gedenkstätte Potočari bei Srebrenica** mit den Gräbern der Opfer des Völkermords von 1995."
  },
  "containerschiff": {
   "datei": "CMA CGM Benjamin Franklin.jpg",
   "suche": "large container ship port",
-  "alt": "Riesiges Containerschiff beladen mit bunten Containern",
-  "titel": "**Großes Containerschiff** – Motor der Globalisierung."
+  "alt": "Großes, voll beladenes Containerschiff auf dem Meer",
+  "titel": "**Containerschiff auf See** – Motor der Globalisierung."
  },
  "www_server": {
   "datei": "First Web Server.jpg",
   "suche": "first web server NeXT computer CERN",
   "alt": "Alter schwarzer Computer mit Aufkleber",
-  "titel": "**Der erste Webserver der Welt** (NeXT-Computer von Tim Berners-Lee, CERN), heute im Museum."
+  "titel": "**Der erste Webserver der Welt** (NeXT-Computer von Tim Berners-Lee, CERN), heute im Museum.",
+  "urheber": "Coolcaesar (Wikimedia Commons)"
  },
  "wtc_memorial": {
   "datei": "National September 11 Memorial south pool.jpg",
@@ -1040,62 +1042,60 @@ GB.bilder =
  "afghanistan_bundeswehr": {
   "datei": "Bundeswehr ISAF Afghanistan.jpg",
   "suche": "Bundeswehr ISAF Afghanistan Mazar-i-Sharif",
-  "alt": "Soldaten und Fahrzeuge in einer trockenen Landschaft",
-  "titel": "**Bundeswehr in Afghanistan** (ISAF-Einsatz)."
- },
- "fluechtlinge_2015": {
-  "datei": "Refugees Hungary 2015.jpg",
-  "suche": "refugees 2015 Balkan route walking",
-  "alt": "Viele Menschen laufen eine Straße entlang",
-  "titel": "**Geflüchtete auf der Balkanroute** im Spätsommer 2015."
+  "alt": "Militärlastwagen in einem großen Transportflugzeug",
+  "titel": "**Bundeswehr-Fahrzeug wird für den ISAF-Einsatz in Nordafghanistan verladen** (29. Einsatzkontingent).",
+  "urheber": "Bundeswehr"
  },
  "lea_sigmaringen": {
   "datei": "Sigmaringen Graf-Stauffenberg-Kaserne.jpg",
   "suche": "Graf-Stauffenberg-Kaserne Sigmaringen",
-  "alt": "Kasernengebäude in Sigmaringen",
-  "titel": "**Ehemalige Graf-Stauffenberg-Kaserne in Sigmaringen** – seit 2015 Landeserstaufnahmeeinrichtung für Geflüchtete."
+  "alt": "Kasernentor mit Pförtnerhaus und Straße",
+  "titel": "**Einfahrt der ehemaligen Graf-Stauffenberg-Kaserne in Sigmaringen** – seit 2015 Landeserstaufnahmeeinrichtung für Geflüchtete."
  },
  "klimastreifen": {
   "datei": "Warming stripes Germany.png",
   "suche": "warming stripes Germany Ed Hawkins",
-  "alt": "Senkrechte Streifen, links blau, rechts rot",
-  "titel": "**Klimastreifen für Deutschland** (nach Ed Hawkins): Jeder Streifen ist ein Jahr, blau = kühler, rot = wärmer."
+  "alt": "Mehrere Reihen senkrechter Streifen, links blau, rechts rot",
+  "titel": "**Klimastreifen nach Ed Hawkins** für mehrere Regionen (bis 2017): Jeder Streifen ist ein Jahr, blau = kühler, rot = wärmer als der Durchschnitt."
  },
  "fridays_for_future": {
   "datei": "Fridays for Future Berlin 2019.jpg",
   "suche": "Fridays for Future Demonstration 2019 Deutschland",
-  "alt": "Junge Menschen demonstrieren mit Plakaten",
-  "titel": "**Fridays-for-Future-Demonstration** 2019."
+  "alt": "Junge Menschen demonstrieren mit selbstgemalten Plakaten",
+  "titel": "**Fridays-for-Future-Demonstration in Hamburg** am 1. März 2019.",
+  "urheber": "C.Suthorn (Wikimedia Commons)"
  },
  "sars_cov_2": {
   "datei": "Novel Coronavirus SARS-CoV-2.jpg",
   "suche": "SARS-CoV-2 electron microscope image",
   "alt": "Mikroskopaufnahme runder Viruspartikel",
-  "titel": "**Das Coronavirus SARS-CoV-2** unter dem Elektronenmikroskop (NIAID)."
+  "titel": "**Das Coronavirus SARS-CoV-2** unter dem Elektronenmikroskop (NIAID).",
+  "urheber": "NIAID-RML"
  },
  "impfung": {
   "datei": "COVID-19 vaccination Germany.jpg",
   "suche": "COVID-19 Impfung Deutschland Impfzentrum",
-  "alt": "Eine Person erhält eine Spritze in den Oberarm",
-  "titel": "**Corona-Impfung** in einem Impfzentrum."
+  "alt": "Porträt eines Mannes in grüner Klinikkleidung mit Druckstellen im Gesicht",
+  "titel": "**Ein Krankenpfleger in Italien während der Pandemie** (2020) – die Druckstellen der Schutzmaske zeigen die Belastung des Personals. Foto aus der Serie von Alberto Giuliani."
  },
  "ukraine_karte": {
   "datei": "Ukraine map.svg",
   "suche": "Ukraine map regions Crimea Donbas",
-  "alt": "Karte der Ukraine mit Städten",
-  "titel": "**Karte der Ukraine** mit Hauptstadt Kiew."
+  "alt": "Ein Mann in olivgrünem Pullover spricht an einem Rednerpult vor einer ukrainischen Fahne",
+  "titel": "**Der ukrainische Präsident Wolodymyr Selenskyj** bei einer Videoansprache 2022.",
+  "urheber": "Präsidialamt der Ukraine"
  },
  "kiew_maidan": {
   "datei": "Euromaidan Kyiv 2013.jpg",
   "suche": "Euromaidan Kyiv December 2013 crowd",
-  "alt": "Große Menschenmenge mit Fahnen auf einem Platz",
-  "titel": "**Proteste auf dem Maidan in Kiew** im Winter 2013/14."
+  "alt": "Panoramafoto eines Platzes voller Menschen mit Fahnen",
+  "titel": "**Proteste auf dem Maidan in Kiew** am 8. Dezember 2013."
  },
  "landtag_bw": {
   "datei": "Landtag von Baden-Württemberg 2016.jpg",
   "suche": "Landtag Baden-Württemberg Gebäude Stuttgart",
-  "alt": "Modernes flaches Glasgebäude in einem Park",
-  "titel": "**Der Landtag von Baden-Württemberg** in Stuttgart."
+  "alt": "Flaches Glasgebäude neben einem Barockschloss",
+  "titel": "**Der Landtag von Baden-Württemberg** (rechts) neben dem Neuen Schloss in Stuttgart."
  },
  "wahlurne": {
   "datei": "Wahlurne.jpg",

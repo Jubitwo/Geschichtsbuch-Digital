@@ -37,9 +37,9 @@ GB.themen['gw-klima'] = {
     'Auch Geschichte hilft: Klimaschwankungen wie die „Kleine Eiszeit“ (ca. 1300–1850) führten zu Missernten und Hunger – das siehst du an vielen Stellen in diesem Buch.'
   ],
   quelle:{
-    titel:'Die Klimastreifen für Deutschland',
+    titel:'Die Klimastreifen',
     bild:'klimastreifen',
-    einleitung:'Jeder senkrechte Streifen steht für ein Jahr (von 1881 bis heute). Blau = kühler, Rot = wärmer als der langjährige Durchschnitt. Je dunkler, desto größer die Abweichung.',
+    einleitung:'Jeder senkrechte Streifen steht für ein Jahr. Blau = kühler, Rot = wärmer als der langjährige Durchschnitt. Je dunkler, desto größer die Abweichung. Das Bild zeigt Streifen für mehrere Regionen bis 2017; die aktuellen Streifen für Deutschland und Baden-Württemberg findest du auf showyourstripes.info.',
     fragen:['Beschreibe, was du siehst (Farben am Anfang und am Ende).', 'Ab wann werden die roten Streifen häufiger?', 'Welche Ereignisse aus der Geschichte (Industrialisierung, Wirtschaftswunder) passen zu dieser Entwicklung?', 'Warum ist diese Darstellung so wirkungsvoll?'],
     hilfe:'Links überwiegend blau, rechts fast nur rot, besonders dunkelrot in den letzten Jahrzehnten. Ab etwa 1980/1990 deutlich mehr Rot. Industrialisierung (Kohle), Wirtschaftswunder (Autos, Konsum, Öl), Globalisierung – steigender Ausstoß von CO₂. Wirkung: einfach, ohne Zahlen verständlich, eindrucksvoll, weltweit vergleichbar.'
   },
@@ -219,7 +219,6 @@ GB.themen['gw-ukraine'] = {
   ],
   quelle:{
     titel:'Die Charta der Vereinten Nationen',
-    bild:'ukraine_karte',
     text:'Art. 2 (4): Alle Mitglieder unterlassen in ihren internationalen Beziehungen jede gegen die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt. … Art. 51: Diese Charta beeinträchtigt im Falle eines bewaffneten Angriffs gegen ein Mitglied der Vereinten Nationen keineswegs das naturgegebene Recht zur individuellen oder kollektiven Selbstverteidigung …',
     herkunft:'Charta der Vereinten Nationen vom 26. Juni 1945, Art. 2 Abs. 4 und Art. 51; amtliche deutsche Übersetzung, gekürzt.',
     fragen:['Was verbietet Artikel 2 Absatz 4?', 'Was erlaubt Artikel 51?', 'Wende die beiden Artikel auf den russischen Angriff von 2022 an.', 'Warum ist es so wichtig, dass Grenzen nicht mit Gewalt verschoben werden dürfen? Denke an die Geschichte in diesem Buch.'],

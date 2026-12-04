@@ -1232,5 +1232,157 @@ GB.credits = {
   "urheber": "eigene Zeichnung für diese Lernseite (Motiv gemeinfrei)",
   "lizenz": "gemeinfrei",
   "lizenzUrl": ""
+ },
+ "einheit_1990": {
+  "lokal": "img/einheit_1990.jpg",
+  "datei": "Bundesarchiv Bild 183-1990-1003-400, Berlin, deutsche Vereinigung, vor dem Reichstag.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-1003-400,_Berlin,_deutsche_Vereinigung,_vor_dem_Reichstag.jpg",
+  "urheber": "Peer Grimm",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "solidaritaet_ost": {
+  "lokal": "img/solidaritaet_ost.jpg",
+  "datei": "Leipzig Peterskirche portal.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Leipzig_Peterskirche_portal.jpg",
+  "urheber": "Palauenc05",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "euro_muenzen": {
+  "lokal": "img/euro_muenzen.jpg",
+  "datei": "Euro coins and banknotes.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg",
+  "urheber": "Avij (Wikimedia Commons)",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "europaparlament": {
+  "lokal": "img/europaparlament.jpg",
+  "datei": "European Parliament Strasbourg Hemicycle - Diliff.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+  "urheber": "Diliff",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "sarajevo_belagerung": {
+  "lokal": "img/sarajevo_belagerung.jpg",
+  "datei": "Sarajevo siege windows destroyed.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Sarajevo_siege_windows_destroyed.jpg",
+  "urheber": "Christian Maréchal",
+  "lizenz": "CC BY 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "srebrenica_gedenken": {
+  "lokal": "img/srebrenica_gedenken.jpg",
+  "datei": "Srebrenica massacre memorial gravestones 2009 3.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Srebrenica_massacre_memorial_gravestones_2009_3.jpg",
+  "urheber": "Michael Büker",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "containerschiff": {
+  "lokal": "img/containerschiff.jpg",
+  "datei": "Large boat - geograph.org.uk - 4386963.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Large_boat_-_geograph.org.uk_-_4386963.jpg",
+  "urheber": "Hamish Griffin",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "www_server": {
+  "lokal": "img/www_server.jpg",
+  "datei": "First Web Server.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+  "urheber": "Coolcaesar (Wikimedia Commons)",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "wtc_memorial": {
+  "lokal": "img/wtc_memorial.jpg",
+  "datei": "New York - National September 11 Memorial South Pool - April 2012 - 9693C.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:New_York_-_National_September_11_Memorial_South_Pool_-_April_2012_-_9693C.jpg",
+  "urheber": "NormanB",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "afghanistan_bundeswehr": {
+  "lokal": "img/afghanistan_bundeswehr.jpg",
+  "datei": "ISAF Einsatz - 29. Deutsches Einsatzkontingent, RC North.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:ISAF_Einsatz_-_29._Deutsches_Einsatzkontingent,_RC_North.jpg",
+  "urheber": "Bundeswehr",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "lea_sigmaringen": {
+  "lokal": "img/lea_sigmaringen.jpg",
+  "datei": "Graf-Stauffenberg-Kaserne Sigmaringen.JPG",
+  "seite": "https://commons.wikimedia.org/wiki/File:Graf-Stauffenberg-Kaserne_Sigmaringen.JPG",
+  "urheber": "Zollernalb",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "klimastreifen": {
+  "lokal": "img/klimastreifen.png",
+  "datei": "Code barre climat ou ou 'warming stripes Ed Hawkins ccbysa4.png",
+  "seite": "https://commons.wikimedia.org/wiki/File:Code_barre_climat_ou_ou_%27warming_stripes_Ed_Hawkins_ccbysa4.png",
+  "urheber": "Lamiot",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "fridays_for_future": {
+  "lokal": "img/fridays_for_future.jpg",
+  "datei": "FridaysForFuture Hamburg 2019-03-01 07.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:FridaysForFuture_Hamburg_2019-03-01_07.jpg",
+  "urheber": "C.Suthorn (Wikimedia Commons)",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "sars_cov_2": {
+  "lokal": "img/sars_cov_2.jpg",
+  "datei": "Novel Coronavirus SARS-CoV-2.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2.jpg",
+  "urheber": "NIAID-RML",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "impfung": {
+  "lokal": "img/impfung.jpg",
+  "datei": "Covid-19 San Salvatore 01.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Covid-19_San_Salvatore_01.jpg",
+  "urheber": "Alberto Giuliani",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ukraine_karte": {
+  "lokal": "img/ukraine_karte.jpg",
+  "datei": "For every act of terrorism by Russian troops on the territory of Ukraine there will be an international tribunal - address by President Volodymyr Zelenskyy. (51940800012).jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:For_every_act_of_terrorism_by_Russian_troops_on_the_territory_of_Ukraine_there_will_be_an_international_tribunal_-_address_by_President_Volodymyr_Zelenskyy._(51940800012).jpg",
+  "urheber": "Präsidialamt der Ukraine",
+  "lizenz": "Public domain",
+  "lizenzUrl": ""
+ },
+ "kiew_maidan": {
+  "lokal": "img/kiew_maidan.jpg",
+  "datei": "Panoramic view of Euromaidan, December 8, 2013.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Euromaidan,_December_8,_2013.jpg",
+  "urheber": "Alexander Solovyov",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "landtag_bw": {
+  "lokal": "img/landtag_bw.jpg",
+  "datei": "Landappbw 572111 1817 Neues Schloss und Landtag Stuttgart.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Landappbw_572111_1817_Neues_Schloss_und_Landtag_Stuttgart.jpg",
+  "urheber": "Martin Hahn",
+  "lizenz": "CC0",
+  "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "wahlurne": {
+  "lokal": "img/wahlurne.jpg",
+  "datei": "Wahlurne.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Wahlurne.jpg",
+  "urheber": "Zdaarau",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };
